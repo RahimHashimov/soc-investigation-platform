@@ -1,105 +1,140 @@
 # SOC Investigation Platform
 
-**Security automation, detection engineering and evidence-correlation for Splunk SIEM.**
-
-Independent cybersecurity engineering project by **Rahim Hashimov**. An investigation service that translates SIEM detections into traceable case records by collecting bounded telemetry, correlating entities and sessions, assessing security control outcomes and preserving findings for analyst review.
-
+[![CI](https://github.com/RahimHashimov/soc-investigation-platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RahimHashimov/soc-investigation-platform/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-blue)](LICENSE)
 
-`Python 3.11+` · `Flask` · `Splunk REST API` · `FortiGate IPS` · `Trend Micro Vision One` · `Windows Security` · `SQLite` · `NetworkX` · `scikit-learn` · `Prometheus` · `pytest`
+I'm developing this project to automate parts of the SOC investigation process using Python, Flask and Splunk. My goal is to reduce repetitive work during alert triage while keeping the evidence available for an analyst to review before making a decision.
 
-## v6.0 release candidate — endpoint evidence and ticket automation
+I started with network and endpoint alert investigations and gradually added FortiGate session correlation, behavioral analysis, threat intelligence, evidence graphs and local ticket management. Alongside the automation, I document the investigations themselves, including the SPL queries, findings and limitations of the available logs.
 
-Extends the existing v5.2 investigations, behavioral analytics and durable case infrastructure with a bounded historical Sysmon investigation, process-guid correlation, typed IOC candidates and a local analyst ticket journal. Independent offline review of the imported archive matched the user's Splunk IOC export: **2,497 events, 36 process creations, 5 corroborated parent-child links, 28 distinct candidates and 47 IOC observations**.
+**Technologies:** Python 3.11+, Flask, Splunk REST API, FortiGate IPS, Trend Micro Vision One, Windows Security, Sysmon, SQLite, NetworkX, scikit-learn, Prometheus and pytest.
 
-[Incident ticket and findings](docs/malware-incident-ticket.md) · [Endpoint integration and troubleshooting](docs/malware-endpoint-integration.md) · [API walkthrough and acceptance](docs/malware-api-walkthrough.md) · [Evidence validation](evidence/malware/archive-audit.json)
+## What the platform does
 
-The investigation uses historical malware-execution telemetry imported into the lab, not a live infection. Case snapshots are first-write immutable; authenticated analyst notes, status updates and explicitly authorized provider observations are appended separately in SQLite. No live provider reputation result, production incident response, live REST acceptance or external ITSM integration is claimed. Seven offline core tests passed; the HTTP/full-regression tests and live connection remain pending local acceptance.
+- Collects relevant SIEM events using predefined SPL queries and time windows.
+- Correlates firewall sessions, network connections and endpoint activity.
+- Extracts IOC candidates and supports optional VirusTotal and AbuseIPDB lookups.
+- Generates investigation reports, timelines, evidence graphs and local incident tickets.
+- Stores case evidence separately from analyst notes and enrichment results.
+- Runs background investigations through a persistent job queue.
+- Uses behavioral analytics to identify activity that deserves further investigation.
 
-## Featured investigation | DMZ web-service threat activity
+## FortiGate investigation: suspicious activity against a DMZ web service
 
 ![FortiGate network investigation](docs/assets/fortigate-campaign.png)
 
-Analysis of 190 records exported from Splunk across FortiGate UTM and traffic telemetry. The investigation correlates IPS detections with corresponding traffic summaries, resolves destination NAT, validates session lifetime, reconstructs the event chronology and assesses server-originated network activity.
+For this investigation, I worked with 190 FortiGate UTM and traffic records exported from Splunk. I wanted to determine whether the IPS detections were associated with blocked sessions and whether there was any relevant outbound activity from the targeted server.
 
-| Evidence metric | Observed result |
+I correlated the records using session IDs, firewall policies, source addresses, translated destinations and session lifetimes. I also separated unrelated DNS activity from the investigation.
+
+| Finding | Result |
 |---|---:|
-| IPS detections / distinct sources | 57 / 40 |
+| IPS detections / unique sources | 57 / 40 |
 | Critical / high severity signatures | 32 / 1 |
-| Corroborated dropped IPS + blocked UTM outcomes | 56 |
+| Corroborated blocked outcomes | 56 |
 | IPS-to-traffic association coverage | 98.25% (56/57) |
 | ThinkPHP RCE signature detections / sources | 29 / 21 |
 | Server-originated traffic records / sessions | 19 / 9 |
-| Server-originated WAN rows in export | 0 |
-| DNS records excluded from unrelated asset | 58 |
+| Server-originated WAN records in the export | 0 |
+| Unrelated DNS records excluded | 58 |
 
-**Key finding:** the traffic lifecycle action and IPS security disposition differ. A recorded connection close is not an allowed threat; 56 associated traffic records report `utmaction=block`. The remaining scanner event is an evidence gap, not an indication of policy bypass. Host compromise is undetermined without application and endpoint corroboration.
+One important finding was that the firewall traffic action and the IPS action need to be interpreted separately. A session recorded as closed does not necessarily mean that the attack was allowed. In 56 associated traffic records, `utmaction=block` corroborated the IPS drop. One detection could not be matched to a traffic record. I would need application and endpoint evidence before determining whether the host was compromised.
 
-[Case report and incident-response handoff](docs/fortigate-campaign.md) · [Investigation findings (JSON)](evidence/fortigate/campaign.json) · [Event timeline (CSV)](evidence/fortigate/timeline.csv) · [Sanitized source projection](evidence/fortigate/normalized.json)
+[Full investigation and incident-response handoff](docs/fortigate-campaign.md) | [JSON report](evidence/fortigate/campaign.json) | [CSV timeline](evidence/fortigate/timeline.csv) | [Normalized evidence](evidence/fortigate/normalized.json)
 
-## Evidence graph and extended engineering
+### Evidence graph
 
-The normalized investigation is also represented as a **240-node, 550-edge** evidence graph with 56 validated session associations and two separate components. The DNS records remain disconnected from the DMZ investigation rather than being joined by time alone. [Graph data](evidence/graph/graph.json) · [GraphML](evidence/graph/graph.graphml) · [Graph summary](evidence/graph/graph_summary.json).
+I used NetworkX to represent the relationships between the events, sessions and other entities. The resulting graph contains 240 nodes, 550 edges and 56 validated session associations. It has two separate components because unrelated DNS activity was not connected to the DMZ investigation based on timing alone. The graph shows observed relationships, not a proven attack chain.
 
-| Capability | Implementation / validation |
-|---|---|
-| Evidence graph | NetworkX, deterministic graph derived from the captured dataset; reviewed supplemental source mappings supported |
-| Threat intelligence | Opt-in VirusTotal and AbuseIPDB IP reputation, TTL cache, request/response validation and quota handling; isolated tests, no live provider observation claimed |
-| Background processing | Durable single-host job queue; concurrent transactional claims, retry backoff, lease expiry and fenced completion; worker integration tests |
-| ML analytics | Isolation Forest vs robust-deviation comparator, temporal training/calibration/test split and label-gated evaluation; executed on 4,841 real entity-hour observations; 1,034 held-out rows, label-based metrics unavailable |
-| Operations | Actual local Gunicorn HTTP + separate worker and restart acceptance passed; Docker/Prometheus/Grafana runtime pending |
-| Transport validation | Actual loopback TLS and simulated export protocol acceptance/rejection; bounded live Splunk REST acceptance CLI provided, real endpoint pending |
+[Graph data](evidence/graph/graph.json) | [GraphML](evidence/graph/graph.graphml) | [Graph summary](evidence/graph/graph_summary.json)
 
-[Extended engineering and operations](docs/engineering-release.md) · [Behavioral evaluation methodology](docs/behavioral-analytics.md) · [Real telemetry readiness audit](evidence/behavior/baseline-audit.json) · [Measured holdout results](evidence/behavior/holdout-evaluation.json)
+## Endpoint investigation and ticket management (v6.0 RC)
 
-## Behavioral anomaly detection | historical firewall telemetry
+In the latest release candidate, I added an investigation workflow for historical Sysmon malware-execution telemetry imported into my lab. The workflow correlates process GUIDs, examines parent-child relationships, extracts IOC candidates and generates a local incident ticket.
+
+The archive review matched the Splunk IOC export:
+
+| Evidence | Count |
+|---|---:|
+| Events | 2,497 |
+| Process creations | 36 |
+| Corroborated parent-child links | 5 |
+| Distinct IOC candidates | 28 |
+| IOC observations | 47 |
+
+The original case snapshot is kept unchanged. Analyst notes, severity and status updates, and authorized reputation lookups are stored separately in SQLite. This allows me to review how a case develops without overwriting the original findings.
+
+[Incident ticket](docs/malware-incident-ticket.md) | [Endpoint integration](docs/malware-endpoint-integration.md) | [API walkthrough](docs/malware-api-walkthrough.md) | [Archive validation](evidence/malware/archive-audit.json)
+
+## Behavioral anomaly detection
 
 ![Holdout anomaly evaluation](docs/assets/behavioral-evaluation.png)
 
-Four Splunk feature exports represented **965,194 selected firewall records, 4,841 entity-hours and 29 network entities** across 12 days. The two chronological models were calibrated without held-out data; Isolation Forest flagged 27 of 1,034 test rows, compared with seven for median deviation. Seventeen of the Isolation Forest flags concerned previously unseen entities, motivating explicit cold-start handling and asset-role baselining. These are anomaly candidates, not independently labeled incident detections. A subsequent one-hour Splunk traffic pivot reconciled **all six features** of the highest-ranked candidate, with 245 grouped rows and no duplicate keys. A subsequent session-context audit reconciled four earlier cumulative counter snapshots and six SSL/traffic associations. The SSL-associated traffic contributed only about 0.001% of the candidate’s received bytes. No malicious/benign disposition has been assigned.
+I wanted to explore how behavioral analytics could complement rule-based detections. I compared Isolation Forest with a median-deviation baseline using four Splunk feature exports covering 965,194 selected firewall records, 4,841 entity-hours and 29 network entities over 12 days.
 
-[Experiment design and measured outcomes](docs/behavioral-analytics.md) · [Candidate review and 6/6 feature reconciliation](docs/anomaly-review.md) · [Session context audit](evidence/behavior/session-context-audit.json) · [Executed runtime acceptance and live REST procedure](docs/runtime-acceptance.md)
+I split the data chronologically into training, calibration and test sets to avoid using future observations during model calibration. On the 1,034 held-out rows, Isolation Forest flagged 27 candidates and median deviation flagged seven. Seventeen Isolation Forest flags involved previously unseen entities, which highlighted the need for cold-start handling and asset-specific baselines.
 
-## XDR context | endpoint-to-Workbench evidence correlation
+I then investigated the highest-ranked candidate in Splunk. A one-hour traffic pivot reproduced all six features using 245 grouped rows with no duplicate keys. A separate session audit reconciled four cumulative counter snapshots and six SSL/traffic associations. SSL-associated traffic accounted for approximately 0.001% of the candidate's received bytes.
 
-A subsequent bounded Splunk investigation correlated **22 OAT records and 16 Workbench records**. Exact event UUID matching reduced the OAT export to three underlying events and 16 event–detection pairs; four unique Workbench alerts (12 distinct snapshot versions) reference all three events and share one incident ID in their latest snapshots. The observed endpoint detections include PowerShell download and possible credential-dumping indicators, including an Atomic Red Team indicator. The original hashed endpoint identifier was missing; IP-scoped OAT selection and exact event-to-alert associations are documented separately from incomplete endpoint-GUID validation. Neither the network-to-process causal link, successful credential dumping, nor authorization of simulation activity has been established.
+These are anomaly candidates, not confirmed incidents. The dataset does not have the labels needed to measure detection accuracy or assign a malicious/benign verdict.
 
-[Case correlation and validation](docs/xdr-context.md) · [Measured XDR audit](evidence/behavior/xdr-context-audit.json)
+[Methodology](docs/behavioral-analytics.md) | [Candidate investigation](docs/anomaly-review.md) | [Session audit](evidence/behavior/session-context-audit.json) | [Baseline audit](evidence/behavior/baseline-audit.json) | [Holdout results](evidence/behavior/holdout-evaluation.json)
+
+## Trend Micro Vision One / XDR investigation
+
+I also investigated 22 Observed Attack Techniques (OAT) records and 16 Workbench records in Splunk. Matching event UUIDs identified three underlying events, 16 event–detection pairs and four unique Workbench alerts with 12 distinct snapshot versions. The latest snapshots share one incident ID.
+
+The detections included PowerShell download activity, possible credential dumping and an Atomic Red Team indicator. The original hashed endpoint identifier was missing, so I used IP-scoped OAT selection and exact event-to-alert associations, keeping the endpoint identity limitation documented. The available evidence does not establish successful credential dumping, authorization of simulation activity or a causal link to the network investigation.
+
+[XDR investigation](docs/xdr-context.md) | [Correlation audit](evidence/behavior/xdr-context-audit.json)
 
 ## Architecture
 
 ![Security investigation service architecture](docs/assets/architecture.png)
 
-| Engineering capability | Implementation |
+The Flask API receives an alert or investigation request. The Splunk connector retrieves events within the requested scope, and the investigation modules normalize and correlate them before generating a case report. The API and worker use SQLite for case storage and background jobs.
+
+| Component | Implementation |
 |---|---|
-| Evidence acquisition | Fixed SPL templates, explicit event-time boundaries, result limits and TLS-aware Splunk REST connector |
-| Normalization | FortiGate key/value parser, consistent case-local identifiers, source-row references and hashes |
-| Correlation | Device, VDOM, session, source tuple, firewall policy, translated destination/port and lifetime validation |
-| Detection engineering | Versioned SPL definitions and deterministic, evidence-linked campaign detections |
-| Traffic analysis | Deduplicated session accounting, control outcome comparison, outbound scope and evidence gaps |
-| Endpoint context | Windows 4688 process ancestry, integrity context and conservative PID-based association |
-| Case management | Authenticated API, first-write case snapshots, duplicate handling, SQLite persistence |
-| Reliability | Validation, failure-path coverage, deterministic replay and CI regression workflow |
+| SIEM integration | Splunk REST API, fixed SPL templates, TLS, time and result limits |
+| Network investigation | FortiGate normalization, DNAT-aware session matching, traffic accounting and control outcomes |
+| Endpoint investigation | Windows 4688 process ancestry, Sysmon GUID correlation and IOC extraction |
+| Detection engineering | Versioned SPL rules and evidence-linked campaign detections |
+| Threat intelligence | Opt-in VirusTotal and AbuseIPDB lookups, TTL cache, response validation and quota handling |
+| Background jobs | Transactional claims, retry backoff, lease expiry and fenced completion |
+| Case management | Authenticated API, duplicate handling, immutable initial snapshots and separate analyst journal |
+| Monitoring | Prometheus metrics, Grafana provisioning and Docker configuration |
 
-[Architecture and security decisions](docs/architecture-and-security.md) · [Detection specifications](detection-rules/README.md) · [Integration reference](docs/fortigate-integration.md)
+[Architecture and security decisions](docs/architecture-and-security.md) | [Detection rules](detection-rules/README.md) | [FortiGate integration](docs/fortigate-integration.md) | [Engineering notes](docs/engineering-release.md)
 
-## Validation and reproducibility
+## Running the tests and reproducing the investigations
 
-89 automated tests passed on Python 3.12 for the prior release. The session-context extension passed two additional unittest methods (including 11 invalid-input subcases) and reproduced the measured accounting and SSL results from the private exports. The XDR extension passed four additional unittest methods (including 13 invalid-input subcases) and reproduced its measured output byte-for-byte from private exports. The full regression suite has not been rerun after these extensions. The suite covers actual export replay, DNAT-aware session matching, ambiguous and reused identifiers, conflicting IPS/traffic actions, API authorization, TLS handling, input validation, persistence and upstream search failures. Checked-in campaign results and chronological evidence reproduce deterministically. Small controlled network and endpoint samples are retained under the test suite as regression references, not featured incident case studies.
+Use Python 3.11 or 3.12. I use a virtual environment for local development.
 
 ```bash
 python -m pip install -r requirements-dev.txt
 python -m pytest -q
-python -m tools.fortigate_campaign --normalized evidence/fortigate/normalized.json --out data/fortigate
+```
+
+My latest local run on Python 3.12 completed with **104 passed tests and 24 passed subtests**, with no failures or skips. OpenSSL needs to be available on PATH for the HTTPS integration test.
+
+GitHub Actions runs the regression suite on Python 3.11 and 3.12 and compares the generated reports against the committed reference files. See the [workflow runs](https://github.com/RahimHashimov/soc-investigation-platform/actions) for the current CI status.
+
+To reproduce the investigation outputs locally:
+
+```bash
 python -m tools.replay_cases --out data/replay
+python -m tools.fortigate_campaign --normalized evidence/fortigate/normalized.json --out data/fortigate
 python -m tools.investigation_graph --normalized evidence/fortigate/normalized.json --out data/graph
 ```
 
-The GitHub Actions definition specifies tests on Python 3.11 and 3.12 with evidence comparison; remote CI execution is pending. The campaign dataset is based on exported telemetry; the operator-executed behavioral feature replay has real CSV evidence; live execution of the upgraded REST integration and other SPL rules remains an acceptance-validation item. Association coverage is a data-quality metric, not a measure of attack prevention, detection accuracy or model performance.
+All six reference JSON and CSV artifacts matched the generated files byte for byte in my latest local validation. During CI troubleshooting, I fixed SQLite connection cleanup on Windows and standardized JSON and CSV line endings so the outputs are consistent across Windows and Linux.
 
-[Validation methodology and provenance](docs/validation.md)
+The tests cover API authorization, input validation, session correlation, reused identifiers, conflicting firewall actions, persistence, TLS and upstream search failures. Local Gunicorn HTTP, worker and restart checks have also been completed.
 
-## API contract
+[Validation methodology](docs/validation.md) | [Runtime acceptance](docs/runtime-acceptance.md)
+
+## API endpoints
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -118,7 +153,7 @@ The GitHub Actions definition specifies tests on Python 3.11 and 3.12 with evide
 | GET | `/malware/cases/{case_id}/enrichment` | Read separately persisted enrichment observations |
 | GET | `/metrics` | Authenticated queue and API telemetry |
 
-New cases return HTTP 201; duplicate case snapshots return HTTP 200. Validation, authentication, payload-size and upstream-search failures return explicit errors rather than incomplete evidence presented as successful analysis. Bearer authentication is required for campaign submission and case retrieval. The service defaults to read-only SIEM integration and does not execute containment actions.
+New cases return HTTP 201 and duplicate cases return HTTP 200. The API handles authentication, invalid input, payload limits and Splunk search errors. Campaign submission and case retrieval require a bearer token. The Splunk integration is read-only and does not perform containment actions.
 
 ## Repository structure
 
@@ -146,10 +181,11 @@ tools/                   Evidence replay and report generation
 .github/workflows/       CI validation
 ```
 
-## Operational boundary
+## Current limitations and next steps
 
-The release is an independent portfolio implementation, not a claim of production deployment. Public evidence retains correlation attributes, timestamps, vendor signature text and provenance references; original raw exports and infrastructure identifiers remain private. Production deployment requires authenticated transport, least-privilege SIEM access, job quotas, access-controlled storage and live acceptance validation. Deterministic detection and behavioral anomaly scoring are separate; externally sourced reputation, labeled ML results and production deployment are pending acceptance.
+This is an independent portfolio project rather than a production deployment. The investigations use exported telemetry and historical lab data. The repository is intended to contain sanitized evidence, with original raw exports and infrastructure identifiers kept private.
 
+I still need to complete live acceptance of the upgraded Splunk REST integration, live reputation-provider validation and Docker/Prometheus/Grafana runtime checks. The local ticket journal is not connected to an external ITSM system. The service does not automatically block indicators or isolate endpoints.
 
 ## License and attribution
 
