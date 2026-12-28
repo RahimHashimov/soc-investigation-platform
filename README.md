@@ -21,7 +21,22 @@ I started with network and endpoint alert investigations and gradually added For
 
 ## FortiGate investigation: suspicious activity against a DMZ web service
 
-![FortiGate network investigation](docs/assets/fortigate-campaign.png)
+```mermaid
+flowchart TD
+    A["190 normalized FortiGate records"] --> B["57 IPS detections"]
+    A --> C["56 inbound traffic records"]
+    A --> D["19 server-originated records"]
+    A --> E["58 unrelated DNS records"]
+    B --> F["Match sessions and validate DNAT, policy and timing"]
+    C --> F
+    F --> G["56 corroborated blocks (98.25% matched)"]
+    F --> H["1 unmatched IPS event"]
+    D --> I["9 sessions; no WAN rows observed"]
+    E --> J["Excluded from campaign context"]
+    G --> K["Host compromise not established"]
+    H --> K
+    I --> K
+```
 
 For this investigation, I worked with 190 FortiGate UTM and traffic records exported from Splunk. I wanted to determine whether the IPS detections were associated with blocked sessions and whether there was any relevant outbound activity from the targeted server.
 
@@ -68,11 +83,16 @@ The original case snapshot is kept unchanged. Analyst notes, severity and status
 
 ## Behavioral anomaly detection
 
-![Holdout anomaly evaluation](docs/assets/behavioral-evaluation.png)
-
 I wanted to explore how behavioral analytics could complement rule-based detections. I compared Isolation Forest with a median-deviation baseline using four Splunk feature exports covering 965,194 selected firewall records, 4,841 entity-hours and 29 network entities over 12 days.
 
 I split the data chronologically into training, calibration and test sets to avoid using future observations during model calibration. On the 1,034 held-out rows, Isolation Forest flagged 27 candidates and median deviation flagged seven. Seventeen Isolation Forest flags involved previously unseen entities, which highlighted the need for cold-start handling and asset-specific baselines.
+
+| Method | Flagged rows | Share of 1,034 test rows |
+|---|---:|---:|
+| Isolation Forest | 27 | 2.61% |
+| Median deviation | 7 | 0.68% |
+
+Of the 27 Isolation Forest flags, 17 involved previously unseen entities and 10 involved previously seen entities.
 
 I then investigated the highest-ranked candidate in Splunk. A one-hour traffic pivot reproduced all six features using 245 grouped rows with no duplicate keys. A separate session audit reconciled four cumulative counter snapshots and six SSL/traffic associations. SSL-associated traffic accounted for approximately 0.001% of the candidate's received bytes.
 
@@ -90,7 +110,23 @@ The detections included PowerShell download activity, possible credential dumpin
 
 ## Architecture
 
-![Security investigation service architecture](docs/assets/architecture.png)
+```mermaid
+flowchart TD
+    A["Analyst / SIEM alert"] --> B["Flask API"]
+    B -->|Direct investigation| C["Investigation engine"]
+    B -->|Background job| D["SQLite job queue / worker"]
+    D --> C
+    C --> E["Splunk REST client"]
+    E <-->|Bounded SPL over HTTPS| F["Splunk SIEM"]
+    C --> G["Case snapshots in SQLite"]
+    C --> H["NetworkX evidence graph"]
+    B -->|Opt-in lookup| I["IOC reputation client"]
+    I <--> J["VirusTotal / AbuseIPDB"]
+    I --> K["Enrichment journal"]
+    B --> L["Analyst ticket journal"]
+    G --> M["Case reports"]
+    H --> N["Graph JSON / GraphML"]
+```
 
 The Flask API receives an alert or investigation request. The Splunk connector retrieves events within the requested scope, and the investigation modules normalize and correlate them before generating a case report. The API and worker use SQLite for case storage and background jobs.
 
