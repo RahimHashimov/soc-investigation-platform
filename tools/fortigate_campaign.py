@@ -11,7 +11,7 @@ from soc.fortigate.correlate import campaign_report
 
 
 def write_json(path, obj):
-    path.write_text(json.dumps(obj, indent=2, sort_keys=True)+'\n', encoding='utf-8')
+    path.write_text(json.dumps(obj, indent=2, sort_keys=True)+'\n', encoding='utf-8', newline='\n')
 
 
 def main():
@@ -34,8 +34,16 @@ def main():
     write_json(a.out/'normalized.json',dataset)
     write_json(a.out/'campaign.json',report)
     header=['time','evidence_ref','type','session','src','dst','action','signature','utm_action']
-    with (a.out/'timeline.csv').open('w',newline='',encoding='utf-8') as f:
-        w=csv.DictWriter(f, fieldnames=header);w.writeheader();w.writerows(report['timeline'])
+    with (a.out / 'timeline.csv').open(
+        'w', newline='', encoding='utf-8'
+    ) as f:
+        w = csv.DictWriter(
+            f,
+            fieldnames=header,
+            lineterminator='\n'
+        )
+        w.writeheader()
+        w.writerows(report['timeline'])
     print(json.dumps(report['findings'],indent=2))
 
 if __name__=='__main__':main()

@@ -22,7 +22,7 @@ def main():
         from datetime import timedelta
         report = investigate(payload, ReplayBackend(), now=anchor + timedelta(minutes=10))
         file = args.out / f"{name}_case.json"
-        file.write_text(json.dumps(report, indent=2) + "\n")
+        file.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
         print(f"{name}: {report['evidence_count']} rows | {report['triage']['priority']} | {file}")
 
 
