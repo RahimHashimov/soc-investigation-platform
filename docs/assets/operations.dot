@@ -1,0 +1,20 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="#0e1828",pad=0.36,nodesep=0.45,ranksep=0.62,fontname="DejaVu Sans",labelloc=t,label="Investigation execution and operational telemetry",fontcolor="#ebf3ff",fontsize=24];
+ node [shape=box,style="rounded,filled",fillcolor="#172b42",color="#3b6b89",fontcolor="#e9f2ff",fontname="DejaVu Sans",fontsize=13,margin="0.24,0.17"];
+ edge [color="#8baacb",fontcolor="#d0e0f1",fontname="DejaVu Sans",fontsize=10,penwidth=1.5];
+ analyst [label="SOC analyst / SIEM relay\nAuthenticated investigation request"];
+ api [label="Flask API / Gunicorn\n/alert · /campaigns · /jobs"];
+ jobs [label="Durable SQLite job queue\nAtomic claims · bounded pending work\nLeases · retry backoff"];
+ worker [label="Background worker(s)\nRead-only search collection"];
+ rest [label="Splunk REST search\nExplicit raw-field extraction\nTLS · event-time scope"];
+ engine [label="Investigation engines\nSession association · evidence graph\nFindings · coverage gaps",fillcolor="#12372e",color="#3cae8c"];
+ cases [label="SQLite case snapshots\nAuthenticated retrieval"];
+ metrics [label="/metrics\nQueue counts · HTTP metrics"];
+ prom [label="Prometheus\nAuthenticated scrape"];
+ grafana [label="Grafana\nOperational dashboard"];
+ enrich [label="Opt-in reputation lookup\nVT / AbuseIPDB · TTL cache",fillcolor="#3c3020",color="#d39e47"];
+ analyst->api;api->jobs [label="queue request"];jobs->worker [label="lease"];worker->rest;rest->engine [label="evidence"];engine->cases;cases->api [constraint=false,style=dashed,label="case retrieval"];
+ api->rest [label="synchronous path",style=dashed];api->metrics;jobs->metrics [style=dashed,label="state counts"];metrics->prom;prom->grafana;
+ api->enrich [label="explicit disclosure consent",style=dashed];
+ {rank=same;jobs;metrics;enrich};{rank=same;worker;prom};{rank=same;rest;grafana};
+}

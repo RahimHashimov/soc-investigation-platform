@@ -1,0 +1,233 @@
+{
+  "assessment": {
+    "disposition": "analyst_review_required",
+    "limitations": "Same XDR platform; exact event UUID association is not independent proof of detection validity. Export scope is operator-asserted; no flow/process join or raw command content supplied.",
+    "network_process_causality": "not_established",
+    "simulation_authorization": "not_established",
+    "successful_credential_dumping": "not_established"
+  },
+  "oat": {
+    "by_sourcetype": {
+      "vision_one:oat": 6,
+      "xdr_oat": 16
+    },
+    "distinct_executable_hashes": 1,
+    "distinct_filter_ids": 14,
+    "distinct_process_ids": 3,
+    "duplicate_event_detection_rows": 6,
+    "events": [
+      {
+        "atomic_red_team_indicator": true,
+        "event_ref": "EVENT-001",
+        "event_time_utc": "2026-12-21T12:02:55.600000+00:00",
+        "mitre_techniques": [
+          "T1027.015",
+          "T1059",
+          "T1059.001",
+          "T1070",
+          "T1070.004",
+          "T1102",
+          "T1105",
+          "T1112",
+          "T1140",
+          "T1560.001",
+          "T1560.002"
+        ],
+        "process_family": "windows_powershell",
+        "raw_rows": 14,
+        "reported_microsoft_windows_signer": true,
+        "reported_signature_valid": true,
+        "severity_counts": {
+          "high": 1,
+          "info": 7,
+          "low": 4
+        },
+        "unique_event_detection_pairs": 12
+      },
+      {
+        "atomic_red_team_indicator": false,
+        "event_ref": "EVENT-002",
+        "event_time_utc": "2026-12-21T12:09:14.695000+00:00",
+        "mitre_techniques": [
+          "T1003",
+          "T1021.003",
+          "T1057",
+          "T1059",
+          "T1059.001",
+          "T1518.001"
+        ],
+        "process_family": "windows_powershell",
+        "raw_rows": 4,
+        "reported_microsoft_windows_signer": true,
+        "reported_signature_valid": true,
+        "severity_counts": {
+          "high": 1,
+          "low": 1
+        },
+        "unique_event_detection_pairs": 2
+      },
+      {
+        "atomic_red_team_indicator": false,
+        "event_ref": "EVENT-003",
+        "event_time_utc": "2026-12-21T12:30:02.700000+00:00",
+        "mitre_techniques": [
+          "T1003",
+          "T1021.003",
+          "T1057",
+          "T1059",
+          "T1059.001",
+          "T1518.001"
+        ],
+        "process_family": "windows_powershell",
+        "raw_rows": 4,
+        "reported_microsoft_windows_signer": true,
+        "reported_signature_valid": true,
+        "severity_counts": {
+          "high": 1,
+          "low": 1
+        },
+        "unique_event_detection_pairs": 2
+      }
+    ],
+    "raw_high_rows": 9,
+    "raw_rows": 22,
+    "unique_event_detection_pairs": 16,
+    "unique_events": 3,
+    "unique_high_pairs": 3,
+    "unique_technique_count": 15
+  },
+  "scope": {
+    "end_exclusive_utc": "2026-12-21T13:00:00+00:00",
+    "endpoint_guid_validation": "incomplete",
+    "missing_endpoint_ref_rows": 22,
+    "observed_distinct_nonempty_endpoint_refs": 0,
+    "operator_asserted_single_asset_scope": true,
+    "start_utc": "2026-12-21T12:00:00+00:00"
+  },
+  "source_sha256": {
+    "oat": "00c8e00398cbcd7f1f798b77113a2b1f279ba9813ef71fa0d5d04551d66bbfef",
+    "workbench": "ee574bea1eb46c7df069bfd688518fac2f8ce11bc934e94083a948b8e34524b1"
+  },
+  "workbench": {
+    "alerts": [
+      {
+        "alert_ref": "ALERT-001",
+        "created_utc": "2026-12-21T12:07:34+00:00",
+        "distinct_snapshot_versions": 4,
+        "event_to_alert_creation_seconds": {
+          "EVENT-001": 278.4
+        },
+        "first_observed_assignment_utc": "2026-12-21T12:08:16+00:00",
+        "incident_ref": "INCIDENT-001",
+        "investigation_result": "No Findings",
+        "investigation_status": "New",
+        "latest_update_utc": "2026-12-21T12:34:55+00:00",
+        "matched_event_refs": [
+          "EVENT-001"
+        ],
+        "mitre_techniques": [
+          "T1059.001"
+        ],
+        "model_category": "powershell_download_cradle",
+        "raw_rows": 5,
+        "score": 57,
+        "severity": "high",
+        "status": "Open",
+        "unmatched_references": 0
+      },
+      {
+        "alert_ref": "ALERT-002",
+        "created_utc": "2026-12-21T12:13:06+00:00",
+        "distinct_snapshot_versions": 3,
+        "event_to_alert_creation_seconds": {
+          "EVENT-002": 231.305
+        },
+        "first_observed_assignment_utc": "2026-12-21T12:17:14+00:00",
+        "incident_ref": "INCIDENT-001",
+        "investigation_result": "No Findings",
+        "investigation_status": "New",
+        "latest_update_utc": "2026-12-21T12:34:55+00:00",
+        "matched_event_refs": [
+          "EVENT-002"
+        ],
+        "mitre_techniques": [
+          "T1003",
+          "T1021.003"
+        ],
+        "model_category": "possible_credential_dumping_amsi",
+        "raw_rows": 4,
+        "score": 63,
+        "severity": "high",
+        "status": "Open",
+        "unmatched_references": 0
+      },
+      {
+        "alert_ref": "ALERT-003",
+        "created_utc": "2026-12-21T12:16:23+00:00",
+        "distinct_snapshot_versions": 3,
+        "event_to_alert_creation_seconds": {
+          "EVENT-002": 428.305
+        },
+        "first_observed_assignment_utc": "2026-12-21T12:17:14+00:00",
+        "incident_ref": "INCIDENT-001",
+        "investigation_result": "No Findings",
+        "investigation_status": "New",
+        "latest_update_utc": "2026-12-21T12:34:55+00:00",
+        "matched_event_refs": [
+          "EVENT-002"
+        ],
+        "mitre_techniques": [
+          "T1003",
+          "T1021.003"
+        ],
+        "model_category": "possible_credential_dumping_heuristic",
+        "raw_rows": 4,
+        "score": 63,
+        "severity": "high",
+        "status": "Open",
+        "unmatched_references": 0
+      },
+      {
+        "alert_ref": "ALERT-004",
+        "created_utc": "2026-12-21T12:34:07+00:00",
+        "distinct_snapshot_versions": 2,
+        "event_to_alert_creation_seconds": {
+          "EVENT-003": 244.3
+        },
+        "first_observed_assignment_utc": "2026-12-21T12:34:55+00:00",
+        "incident_ref": "INCIDENT-001",
+        "investigation_result": "No Findings",
+        "investigation_status": "New",
+        "latest_update_utc": "2026-12-21T12:34:55+00:00",
+        "matched_event_refs": [
+          "EVENT-003"
+        ],
+        "mitre_techniques": [
+          "T1003",
+          "T1021.003"
+        ],
+        "model_category": "possible_credential_dumping_amsi",
+        "raw_rows": 3,
+        "score": 63,
+        "severity": "high",
+        "status": "Open",
+        "unmatched_references": 0
+      }
+    ],
+    "by_sourcetype": {
+      "vision_one:workbench": 4,
+      "xdr_alerts_wb": 12
+    },
+    "distinct_snapshot_versions": 12,
+    "duplicate_version_rows": 4,
+    "latest_alerts_with_incident": 4,
+    "latest_distinct_incidents": 1,
+    "linked_oat_events": 3,
+    "matched_alerts": 4,
+    "raw_rows": 16,
+    "raw_rows_without_incident_id": 8,
+    "unique_alerts": 4,
+    "unlinked_oat_events": 0,
+    "unmatched_distinct_event_references": 0
+  }
+}

@@ -1,0 +1,14 @@
+index=fortinet sourcetype=fortigate_utm
+| rex field=_raw "\bsubtype=\"?(?<fg_subtype>[^\s\"]+)"
+| rex field=_raw "\battack=\"?(?<fg_attack>[^\s\"]+)"
+| rex field=_raw "\bseverity=\"?(?<fg_severity>[^\s\"]+)"
+| rex field=_raw "\bsrcip=\"?(?<fg_srcip>[^\s\"]+)"
+| rex field=_raw "\bdstip=\"?(?<fg_dstip>[^\s\"]+)"
+| rex field=_raw "\baction=\"?(?<fg_action>[^\s\"]+)"
+| rex field=_raw "\battackid=\"?(?<fg_attackid>[^\s\"]+)"
+| rex field=_raw "\bdevid=\"?(?<fg_devid>[^\s\"]+)"
+| rex field=_raw "\bvd=\"?(?<fg_vd>[^\s\"]+)"
+| where fg_subtype="ips" AND like(fg_attack,"%Remote.Code.Execution%") AND fg_severity IN ("critical","high")
+| stats count as detection_events dc(fg_srcip) as distinct_sources min(_time) as first_seen max(_time) as last_seen values(fg_action) as ips_actions values(fg_attackid) as signature_ids by fg_devid fg_vd fg_dstip fg_attack
+| where detection_events>=5 AND distinct_sources>=3
+| eval investigation_type="fortigate_campaign"

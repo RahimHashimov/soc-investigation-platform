@@ -1,0 +1,5 @@
+index=security action=allowed severity=high earliest=-5m@m latest=@m
+| stats latest(_time) as _time count as matched_events values(dest_ip) as destinations values(attack_type) as reported_types by src_ip
+| eval investigation_type="network"
+| where matched_events>0
+| table _time investigation_type src_ip matched_events destinations reported_types

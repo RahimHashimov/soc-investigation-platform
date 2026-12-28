@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "case_id": "a9349238fc6a1217a7fb5af4",
+  "alert": {
+    "sid": "regression-network-001",
+    "name": "High severity allowed traffic",
+    "kind": "network",
+    "entity": "203.0.113.25",
+    "event_time": "2026-12-15T14:22:05+00:00",
+    "host": null,
+    "process_id": null
+  },
+  "created_at": "2026-12-15T15:32:05+01:00",
+  "backend": "ReplayBackend",
+  "status": "evidence_collected",
+  "search": {
+    "name": "network_context",
+    "spl": "search index=security src_ip=\"203.0.113.25\"\n| sort 0 _time\n| table _time src_ip dest_ip dest_port protocol action attack_type severity\n| head 1001",
+    "earliest": "2026-12-15T14:07:05+00:00",
+    "latest_exclusive": "2026-12-15T14:27:05+00:00",
+    "row_limit": 1000
+  },
+  "evidence_count": 5,
+  "evidence": [
+    {
+      "timestamp": "2026-12-15T15:20:01+01:00",
+      "src_ip": "203.0.113.25",
+      "dest_ip": "10.0.20.100",
+      "dest_port": "443",
+      "protocol": "TCP",
+      "action": "allowed",
+      "attack_type": "XSS",
+      "severity": "high",
+      "_time": "2026-12-15T15:20:01+01:00"
+    },
+    {
+      "timestamp": "2026-12-15T15:20:15+01:00",
+      "src_ip": "203.0.113.25",
+      "dest_ip": "10.0.20.100",
+      "dest_port": "443",
+      "protocol": "TCP",
+      "action": "blocked",
+      "attack_type": "XSS",
+      "severity": "high",
+      "_time": "2026-12-15T15:20:15+01:00"
+    },
+    {
+      "timestamp": "2026-12-15T15:21:02+01:00",
+      "src_ip": "203.0.113.25",
+      "dest_ip": "10.0.20.101",
+      "dest_port": "80",
+      "protocol": "TCP",
+      "action": "allowed",
+      "attack_type": "SQLi",
+      "severity": "high",
+      "_time": "2026-12-15T15:21:02+01:00"
+    },
+    {
+      "timestamp": "2026-12-15T15:21:32+01:00",
+      "src_ip": "203.0.113.25",
+      "dest_ip": "10.0.20.102",
+      "dest_port": "22",
+      "protocol": "TCP",
+      "action": "blocked",
+      "attack_type": "Brute Force",
+      "severity": "medium",
+      "_time": "2026-12-15T15:21:32+01:00"
+    },
+    {
+      "timestamp": "2026-12-15T15:22:05+01:00",
+      "src_ip": "203.0.113.25",
+      "dest_ip": "10.0.20.102",
+      "dest_port": "443",
+      "protocol": "TCP",
+      "action": "allowed",
+      "attack_type": "XSS",
+      "severity": "high",
+      "_time": "2026-12-15T15:22:05+01:00"
+    }
+  ],
+  "coverage_gaps": [],
+  "features": {
+    "total_events": 5,
+    "affected_assets": 3,
+    "allowed_events": 3,
+    "blocked_events": 2,
+    "allowed_high": 3,
+    "distinct_attack_types": 3
+  },
+  "context": {
+    "destinations": [
+      "10.0.20.100",
+      "10.0.20.101",
+      "10.0.20.102"
+    ],
+    "reported_attack_types": [
+      "Brute Force",
+      "SQLi",
+      "XSS"
+    ],
+    "actions": {
+      "allowed": 3,
+      "blocked": 2
+    }
+  },
+  "triage": {
+    "score": 70,
+    "priority": "high",
+    "factors": [
+      {
+        "reason": "High-severity activity allowed by a network control",
+        "points": 45
+      },
+      {
+        "reason": "Multiple destination assets in the investigation window",
+        "points": 15
+      },
+      {
+        "reason": "Multiple reported attack categories",
+        "points": 10
+      }
+    ],
+    "method": "transparent heuristic v1; not probability or ML",
+    "disposition": "analyst_review_required",
+    "recommended_actions": [
+      "Confirm application impact using destination web/application and endpoint logs.",
+      "Review control action semantics, asset criticality and related authentication events.",
+      "Escalate after corroboration; allowed traffic alone does not establish exploitation."
+    ]
+  }
+}

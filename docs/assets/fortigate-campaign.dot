@@ -1,0 +1,19 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="#0e1828",pad=0.4,nodesep=0.42,ranksep=0.55,fontname="DejaVu Sans",labelloc=t,label="FortiGate campaign | evidence-correlated network investigation",fontcolor="#ebf3ff",fontsize=24];
+ node [shape=box,style="rounded,filled",fillcolor="#172b42",color="#3b6b89",fontcolor="#e9f2ff",fontname="DejaVu Sans",fontsize=13,margin="0.22,0.17"];
+ edge [color="#8baacb",fontcolor="#d0e0f1",fontname="DejaVu Sans",fontsize=11,penwidth=1.6];
+ sources [label="40 distinct IPS sources\n57 detections\n32 critical · 1 high · 24 low"];
+ vip [label="Firewall VIP / DNAT\nTranslated destination and port"];
+ dmz [label="DMZ-WEB-01\nTargeted web service\nPorts 80 / 443"];
+ control [label="IPS + traffic association\n56/57 (98.25%)\n56 corroborated blocks",fillcolor="#12372e",color="#3cae8c"];
+ gap [label="1 unmatched scanner event\nEvidence gap, not a control bypass",fillcolor="#3c3020",color="#d39e47"];
+ inside [label="Internal HTTPS destination\n19 records → 9 sessions\nNo observed target-to-WAN rows"];
+ dns [label="58 DNS events\nSeparate source · excluded",fillcolor="#242d3e",color="#66768b"];
+ sources->vip [label="inbound observations"];
+ vip->dmz [label="DNAT"];
+ vip->control [label="session + tuple + lifetime"];
+ control->gap [style=dashed,label="unresolved"];
+ dmz->inside [label="server-originated\nnot evidence of compromise"];
+ {rank=same; sources;dns}; {rank=same; dmz;control}; {rank=same;inside;gap};
+ dns->vip [style=dashed,arrowhead=none,label="not correlated",color="#66768b"];
+}

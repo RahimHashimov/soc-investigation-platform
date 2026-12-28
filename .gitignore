@@ -1,0 +1,29 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.sqlite*
+data/
+dist/
+*.pyc
+*.bak
+
+# Private raw telemetry and analysis output
+private-logs/
+raw-exports/
+179*.csv
+
+# Local-only operational notes
+private/
+docs/live-lab.md
+
+# Private archive inputs and case outputs
+*.evtx
+malware-investigation.log
+private-case.json
+private_case.json

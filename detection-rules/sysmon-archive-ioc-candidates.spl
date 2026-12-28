@@ -1,0 +1,10 @@
+index=malware_research sourcetype="soc:sysmon:archive" EventCode IN (1,3,22)
+| rex field=Hashes "(?i)SHA256=(?<file_sha256>[a-f0-9]{64})"
+| eval event_id=tonumber(EventCode)
+| eval indicator_type=case(event_id=1,"sha256",event_id=3,"ip",event_id=22,"domain")
+| eval indicator=case(event_id=1,lower(coalesce(file_sha256,SHA256)),event_id=3,DestinationIp,event_id=22,lower(QueryName))
+| where isnotnull(indicator) AND indicator!="-"
+| where indicator_type!="domain" OR match(indicator,"(?i)^[a-z0-9][a-z0-9.-]*[.][a-z]{2,63}[.]?$")
+| stats count as event_count values(Image) as associated_processes values(ProcessGuid) as process_guids min(_time) as first_seen max(_time) as last_seen by Computer indicator_type indicator
+| convert ctime(first_seen) ctime(last_seen)
+| sort indicator_type -event_count

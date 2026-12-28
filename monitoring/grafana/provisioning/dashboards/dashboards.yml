@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: SOC Operations
+    type: file
+    folder: SOC
+    options:
+      path: /var/lib/grafana/dashboards

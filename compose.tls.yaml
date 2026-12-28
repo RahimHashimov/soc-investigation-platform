@@ -1,0 +1,25 @@
+# Optional CA overlay. The certificate must be issued/approved by the SIEM administrator
+# and must validate the server name used in SPLUNK_URL. Do not mount a private key.
+services:
+  api:
+    environment:
+      SPLUNK_CA_BUNDLE: /run/splunk/ca.pem
+      SPLUNK_INSECURE_LAB: 'false'
+    volumes:
+      - type: bind
+        source: ./private/splunk-ca.pem
+        target: /run/splunk/ca.pem
+        read_only: true
+        bind:
+          create_host_path: false
+  worker:
+    environment:
+      SPLUNK_CA_BUNDLE: /run/splunk/ca.pem
+      SPLUNK_INSECURE_LAB: 'false'
+    volumes:
+      - type: bind
+        source: ./private/splunk-ca.pem
+        target: /run/splunk/ca.pem
+        read_only: true
+        bind:
+          create_host_path: false

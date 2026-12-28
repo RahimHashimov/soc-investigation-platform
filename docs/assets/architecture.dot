@@ -1,0 +1,21 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="#0e1828",pad=0.36,nodesep=0.48,ranksep=0.55,fontname="DejaVu Sans",labelloc=t,label="SOC investigation service | logical architecture",fontcolor="#ebf3ff",fontsize=24];
+ node [shape=box,style="rounded,filled",fillcolor="#172b42",color="#3b6b89",fontcolor="#e9f2ff",fontname="DejaVu Sans",fontsize=13,margin="0.24,0.17"];
+ edge [color="#8baacb",fontcolor="#d0e0f1",fontname="DejaVu Sans",fontsize=11,penwidth=1.5];
+ sources [label="Telemetry sources\nFortiGate UTM + traffic · Windows Security"];
+ splunk [label="Splunk SIEM\nIndexed evidence + detection searches"];
+ api [label="Flask investigation API\n/alert · /campaigns\nAuthorization + validation"];
+ planner [label="Bounded query planning\nFixed SPL · time window · result caps"];
+ rest [label="Splunk REST export\nTLS · streaming · error handling"];
+ replay [label="Offline evidence replay\nSanitized export / regression inputs"];
+ engines [label="Investigation engines\nDNAT/session correlation · process context\nControl outcomes · detection rules",fillcolor="#12372e",color="#3cae8c"];
+ report [label="Evidence-linked case report\nFindings · chronology · coverage gaps"];
+ db [label="SQLite snapshots\nAuthenticated retrieval"];
+ analyst [label="SOC analyst\nReview · escalation · response"];
+ sources->splunk [label="telemetry"];
+ splunk->api [label="SIEM alert / investigation request"];
+ api->planner;planner->rest;rest->splunk [style=dashed,constraint=false,label="HTTPS search"];
+ rest->engines [label="query results"];replay->engines [label="reproducible inputs"];
+ engines->report;report->db;report->analyst;
+ {rank=same;rest;replay}; {rank=same;db;analyst};
+}

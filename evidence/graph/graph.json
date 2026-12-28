@@ -1,0 +1,5977 @@
+{
+  "directed": true,
+  "edges": [
+    {
+      "evidence": "outbound:0001",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0001"
+    },
+    {
+      "evidence": "outbound:0002",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0002"
+    },
+    {
+      "evidence": "outbound:0003",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0003"
+    },
+    {
+      "evidence": "outbound:0004",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0004"
+    },
+    {
+      "evidence": "outbound:0005",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0005"
+    },
+    {
+      "evidence": "outbound:0006",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0006"
+    },
+    {
+      "evidence": "outbound:0007",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0007"
+    },
+    {
+      "evidence": "outbound:0008",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0008"
+    },
+    {
+      "evidence": "outbound:0009",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0009"
+    },
+    {
+      "evidence": "outbound:0010",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0010"
+    },
+    {
+      "evidence": "outbound:0011",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0011"
+    },
+    {
+      "evidence": "outbound:0012",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0012"
+    },
+    {
+      "evidence": "outbound:0013",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0013"
+    },
+    {
+      "evidence": "outbound:0014",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0014"
+    },
+    {
+      "evidence": "outbound:0015",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0015"
+    },
+    {
+      "evidence": "outbound:0016",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0016"
+    },
+    {
+      "evidence": "outbound:0017",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0017"
+    },
+    {
+      "evidence": "outbound:0018",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0018"
+    },
+    {
+      "evidence": "outbound:0019",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:DMZ-WEB-01",
+      "target": "event:outbound:0019"
+    },
+    {
+      "evidence": "utm:0001",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0001",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0001|inbound:0001",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0001",
+      "target": "event:inbound:0001"
+    },
+    {
+      "evidence": "utm:0001",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-13",
+      "target": "event:utm:0001"
+    },
+    {
+      "evidence": "utm:0049",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-13",
+      "target": "event:utm:0049"
+    },
+    {
+      "evidence": "inbound:0001",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-13",
+      "target": "event:inbound:0001"
+    },
+    {
+      "evidence": "inbound:0026",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-13",
+      "target": "event:inbound:0026"
+    },
+    {
+      "evidence": "utm:0002",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0002",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0002|inbound:0002",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0002",
+      "target": "event:inbound:0002"
+    },
+    {
+      "evidence": "utm:0002",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-07",
+      "target": "event:utm:0002"
+    },
+    {
+      "evidence": "inbound:0002",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-07",
+      "target": "event:inbound:0002"
+    },
+    {
+      "evidence": "utm:0003",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0003",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0003",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0003",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0003",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0003"
+    },
+    {
+      "evidence": "utm:0004",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0004"
+    },
+    {
+      "evidence": "utm:0005",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0005"
+    },
+    {
+      "evidence": "utm:0009",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0009"
+    },
+    {
+      "evidence": "utm:0010",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0010"
+    },
+    {
+      "evidence": "utm:0015",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0015"
+    },
+    {
+      "evidence": "utm:0016",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0016"
+    },
+    {
+      "evidence": "utm:0018",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0018"
+    },
+    {
+      "evidence": "utm:0019",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0019"
+    },
+    {
+      "evidence": "utm:0020",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0020"
+    },
+    {
+      "evidence": "utm:0022",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0022"
+    },
+    {
+      "evidence": "utm:0025",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0025"
+    },
+    {
+      "evidence": "utm:0027",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0027"
+    },
+    {
+      "evidence": "utm:0028",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0028"
+    },
+    {
+      "evidence": "utm:0030",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0030"
+    },
+    {
+      "evidence": "utm:0031",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0031"
+    },
+    {
+      "evidence": "utm:0032",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0032"
+    },
+    {
+      "evidence": "utm:0035",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0035"
+    },
+    {
+      "evidence": "utm:0038",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0038"
+    },
+    {
+      "evidence": "utm:0042",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0042"
+    },
+    {
+      "evidence": "utm:0043",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0043"
+    },
+    {
+      "evidence": "utm:0044",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0044"
+    },
+    {
+      "evidence": "utm:0046",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0046"
+    },
+    {
+      "evidence": "utm:0050",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0050"
+    },
+    {
+      "evidence": "utm:0052",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0052"
+    },
+    {
+      "evidence": "utm:0060",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0060"
+    },
+    {
+      "evidence": "utm:0061",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0061"
+    },
+    {
+      "evidence": "utm:0062",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0062"
+    },
+    {
+      "evidence": "utm:0063",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0063"
+    },
+    {
+      "evidence": "utm:0064",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0064"
+    },
+    {
+      "evidence": "utm:0065",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0065"
+    },
+    {
+      "evidence": "utm:0066",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0066"
+    },
+    {
+      "evidence": "utm:0068",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0068"
+    },
+    {
+      "evidence": "utm:0070",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0070"
+    },
+    {
+      "evidence": "utm:0071",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0071"
+    },
+    {
+      "evidence": "utm:0073",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0073"
+    },
+    {
+      "evidence": "utm:0074",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0074"
+    },
+    {
+      "evidence": "utm:0076",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0076"
+    },
+    {
+      "evidence": "utm:0078",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0078"
+    },
+    {
+      "evidence": "utm:0080",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0080"
+    },
+    {
+      "evidence": "utm:0081",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0081"
+    },
+    {
+      "evidence": "utm:0082",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0082"
+    },
+    {
+      "evidence": "utm:0083",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0083"
+    },
+    {
+      "evidence": "utm:0084",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0084"
+    },
+    {
+      "evidence": "utm:0085",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0085"
+    },
+    {
+      "evidence": "utm:0087",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0087"
+    },
+    {
+      "evidence": "utm:0089",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0089"
+    },
+    {
+      "evidence": "utm:0091",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0091"
+    },
+    {
+      "evidence": "utm:0092",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0092"
+    },
+    {
+      "evidence": "utm:0093",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0093"
+    },
+    {
+      "evidence": "utm:0096",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0096"
+    },
+    {
+      "evidence": "utm:0098",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0098"
+    },
+    {
+      "evidence": "utm:0100",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0100"
+    },
+    {
+      "evidence": "utm:0101",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0101"
+    },
+    {
+      "evidence": "utm:0102",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0102"
+    },
+    {
+      "evidence": "utm:0104",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0104"
+    },
+    {
+      "evidence": "utm:0106",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0106"
+    },
+    {
+      "evidence": "utm:0113",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:LAN-01",
+      "target": "event:utm:0113"
+    },
+    {
+      "evidence": "utm:0004",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0004",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0004",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0004",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0005",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0005",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0005",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0005",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0006",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0006",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0006|inbound:0003",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0006",
+      "target": "event:inbound:0003"
+    },
+    {
+      "evidence": "utm:0006",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-24",
+      "target": "event:utm:0006"
+    },
+    {
+      "evidence": "inbound:0003",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-24",
+      "target": "event:inbound:0003"
+    },
+    {
+      "evidence": "utm:0007",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0007",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0007|inbound:0004",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0007",
+      "target": "event:inbound:0004"
+    },
+    {
+      "evidence": "utm:0007",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-14",
+      "target": "event:utm:0007"
+    },
+    {
+      "evidence": "utm:0045",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-14",
+      "target": "event:utm:0045"
+    },
+    {
+      "evidence": "inbound:0004",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-14",
+      "target": "event:inbound:0004"
+    },
+    {
+      "evidence": "inbound:0023",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-14",
+      "target": "event:inbound:0023"
+    },
+    {
+      "evidence": "utm:0008",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0008",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0008|inbound:0005",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0008",
+      "target": "event:inbound:0005"
+    },
+    {
+      "evidence": "utm:0008",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-23",
+      "target": "event:utm:0008"
+    },
+    {
+      "evidence": "inbound:0005",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-23",
+      "target": "event:inbound:0005"
+    },
+    {
+      "evidence": "utm:0009",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0009",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0009",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0009",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0010",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0010",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0010",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0010",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0011",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0011",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0011|inbound:0006",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0011",
+      "target": "event:inbound:0006"
+    },
+    {
+      "evidence": "utm:0011",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-04",
+      "target": "event:utm:0011"
+    },
+    {
+      "evidence": "utm:0103",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-04",
+      "target": "event:utm:0103"
+    },
+    {
+      "evidence": "inbound:0006",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-04",
+      "target": "event:inbound:0006"
+    },
+    {
+      "evidence": "inbound:0048",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-04",
+      "target": "event:inbound:0048"
+    },
+    {
+      "evidence": "utm:0012",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0012",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0012|inbound:0007",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0012",
+      "target": "event:inbound:0007"
+    },
+    {
+      "evidence": "utm:0012",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-09",
+      "target": "event:utm:0012"
+    },
+    {
+      "evidence": "inbound:0007",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-09",
+      "target": "event:inbound:0007"
+    },
+    {
+      "evidence": "utm:0013",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0013",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0013|inbound:0008",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0013",
+      "target": "event:inbound:0008"
+    },
+    {
+      "evidence": "utm:0013",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-12",
+      "target": "event:utm:0013"
+    },
+    {
+      "evidence": "utm:0014",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-12",
+      "target": "event:utm:0014"
+    },
+    {
+      "evidence": "inbound:0008",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-12",
+      "target": "event:inbound:0008"
+    },
+    {
+      "evidence": "inbound:0009",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-12",
+      "target": "event:inbound:0009"
+    },
+    {
+      "evidence": "utm:0014",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0014",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0014|inbound:0009",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0014",
+      "target": "event:inbound:0009"
+    },
+    {
+      "evidence": "utm:0015",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0015",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0015",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0015",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0016",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0016",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0016",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0016",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0017",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0017",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0017|inbound:0010",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0017",
+      "target": "event:inbound:0010"
+    },
+    {
+      "evidence": "utm:0017",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-18",
+      "target": "event:utm:0017"
+    },
+    {
+      "evidence": "inbound:0010",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-18",
+      "target": "event:inbound:0010"
+    },
+    {
+      "evidence": "utm:0018",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0018",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0018",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0018",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0019",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0019",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0019",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0019",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0020",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0020",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0020",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0020",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0021",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0021",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0021|inbound:0011",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0021",
+      "target": "event:inbound:0011"
+    },
+    {
+      "evidence": "utm:0021",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-31",
+      "target": "event:utm:0021"
+    },
+    {
+      "evidence": "inbound:0011",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-31",
+      "target": "event:inbound:0011"
+    },
+    {
+      "evidence": "utm:0022",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0022",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0022",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0022",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0023",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0023",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0023|inbound:0012",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0023",
+      "target": "event:inbound:0012"
+    },
+    {
+      "evidence": "utm:0023",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-05",
+      "target": "event:utm:0023"
+    },
+    {
+      "evidence": "inbound:0012",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-05",
+      "target": "event:inbound:0012"
+    },
+    {
+      "evidence": "utm:0024",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0024",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0024|inbound:0013",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0024",
+      "target": "event:inbound:0013"
+    },
+    {
+      "evidence": "utm:0024",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-19",
+      "target": "event:utm:0024"
+    },
+    {
+      "evidence": "inbound:0013",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-19",
+      "target": "event:inbound:0013"
+    },
+    {
+      "evidence": "utm:0025",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0025",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0025",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0025",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0026",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0026",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0026|inbound:0014",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0026",
+      "target": "event:inbound:0014"
+    },
+    {
+      "evidence": "utm:0026",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-17",
+      "target": "event:utm:0026"
+    },
+    {
+      "evidence": "inbound:0014",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-17",
+      "target": "event:inbound:0014"
+    },
+    {
+      "evidence": "utm:0027",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0027",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0027",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0027",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0028",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0028",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0028",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0028",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0029",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0029",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0029|inbound:0015",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0029",
+      "target": "event:inbound:0015"
+    },
+    {
+      "evidence": "utm:0029",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-28",
+      "target": "event:utm:0029"
+    },
+    {
+      "evidence": "inbound:0015",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-28",
+      "target": "event:inbound:0015"
+    },
+    {
+      "evidence": "utm:0030",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0030",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0030",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0030",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0031",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0031",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0031",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0031",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0032",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0032",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0032",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0032",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0033",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0033",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0033|inbound:0016",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0033",
+      "target": "event:inbound:0016"
+    },
+    {
+      "evidence": "utm:0033",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-08",
+      "target": "event:utm:0033"
+    },
+    {
+      "evidence": "inbound:0016",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-08",
+      "target": "event:inbound:0016"
+    },
+    {
+      "evidence": "utm:0034",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0034",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0034|inbound:0017",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0034",
+      "target": "event:inbound:0017"
+    },
+    {
+      "evidence": "utm:0034",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-02",
+      "target": "event:utm:0034"
+    },
+    {
+      "evidence": "inbound:0017",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-02",
+      "target": "event:inbound:0017"
+    },
+    {
+      "evidence": "utm:0035",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0035",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0035",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0035",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0036",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0036",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0036|inbound:0018",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0036",
+      "target": "event:inbound:0018"
+    },
+    {
+      "evidence": "utm:0036",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:utm:0036"
+    },
+    {
+      "evidence": "utm:0067",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:utm:0067"
+    },
+    {
+      "evidence": "utm:0086",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:utm:0086"
+    },
+    {
+      "evidence": "utm:0105",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:utm:0105"
+    },
+    {
+      "evidence": "inbound:0018",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:inbound:0018"
+    },
+    {
+      "evidence": "inbound:0035",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:inbound:0035"
+    },
+    {
+      "evidence": "inbound:0041",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:inbound:0041"
+    },
+    {
+      "evidence": "inbound:0049",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-15",
+      "target": "event:inbound:0049"
+    },
+    {
+      "evidence": "utm:0037",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0037",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0037|inbound:0019",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0037",
+      "target": "event:inbound:0019"
+    },
+    {
+      "evidence": "utm:0037",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-27",
+      "target": "event:utm:0037"
+    },
+    {
+      "evidence": "inbound:0019",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-27",
+      "target": "event:inbound:0019"
+    },
+    {
+      "evidence": "utm:0038",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0038",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0038",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0038",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0039",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0039",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0039|inbound:0020",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0039",
+      "target": "event:inbound:0020"
+    },
+    {
+      "evidence": "utm:0039",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-40",
+      "target": "event:utm:0039"
+    },
+    {
+      "evidence": "utm:0047",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-40",
+      "target": "event:utm:0047"
+    },
+    {
+      "evidence": "inbound:0020",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-40",
+      "target": "event:inbound:0020"
+    },
+    {
+      "evidence": "inbound:0024",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-40",
+      "target": "event:inbound:0024"
+    },
+    {
+      "evidence": "utm:0040",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0040",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0040|inbound:0021",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0040",
+      "target": "event:inbound:0021"
+    },
+    {
+      "evidence": "utm:0040",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-21",
+      "target": "event:utm:0040"
+    },
+    {
+      "evidence": "inbound:0021",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-21",
+      "target": "event:inbound:0021"
+    },
+    {
+      "evidence": "utm:0041",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0041",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0041|inbound:0022",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0041",
+      "target": "event:inbound:0022"
+    },
+    {
+      "evidence": "utm:0041",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-01",
+      "target": "event:utm:0041"
+    },
+    {
+      "evidence": "inbound:0022",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-01",
+      "target": "event:inbound:0022"
+    },
+    {
+      "evidence": "utm:0042",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0042",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0042",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0042",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0043",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0043",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0043",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0043",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0044",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0044",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0044",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0044",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0045",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0045",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0045|inbound:0023",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0045",
+      "target": "event:inbound:0023"
+    },
+    {
+      "evidence": "utm:0046",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0046",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0046",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0046",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0047",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0047",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0047|inbound:0024",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0047",
+      "target": "event:inbound:0024"
+    },
+    {
+      "evidence": "utm:0048",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0048",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0048|inbound:0025",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0048",
+      "target": "event:inbound:0025"
+    },
+    {
+      "evidence": "utm:0048",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-20",
+      "target": "event:utm:0048"
+    },
+    {
+      "evidence": "inbound:0025",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-20",
+      "target": "event:inbound:0025"
+    },
+    {
+      "evidence": "utm:0049",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0049",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0049|inbound:0026",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0049",
+      "target": "event:inbound:0026"
+    },
+    {
+      "evidence": "utm:0050",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0050",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0050",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0050",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0051",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0051",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0051|inbound:0027",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0051",
+      "target": "event:inbound:0027"
+    },
+    {
+      "evidence": "utm:0051",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-03",
+      "target": "event:utm:0051"
+    },
+    {
+      "evidence": "inbound:0027",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-03",
+      "target": "event:inbound:0027"
+    },
+    {
+      "evidence": "utm:0052",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0052",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0052",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0052",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0053",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0053",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0053|inbound:0028",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0053",
+      "target": "event:inbound:0028"
+    },
+    {
+      "evidence": "utm:0053",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-10",
+      "target": "event:utm:0053"
+    },
+    {
+      "evidence": "inbound:0028",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-10",
+      "target": "event:inbound:0028"
+    },
+    {
+      "evidence": "utm:0054",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0054",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0054|inbound:0029",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0054",
+      "target": "event:inbound:0029"
+    },
+    {
+      "evidence": "utm:0054",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-35",
+      "target": "event:utm:0054"
+    },
+    {
+      "evidence": "utm:0055",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-35",
+      "target": "event:utm:0055"
+    },
+    {
+      "evidence": "inbound:0029",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-35",
+      "target": "event:inbound:0029"
+    },
+    {
+      "evidence": "inbound:0030",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-35",
+      "target": "event:inbound:0030"
+    },
+    {
+      "evidence": "utm:0055",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0055",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0055|inbound:0030",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0055",
+      "target": "event:inbound:0030"
+    },
+    {
+      "evidence": "utm:0056",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0056",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0056|inbound:0031",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0056",
+      "target": "event:inbound:0031"
+    },
+    {
+      "evidence": "utm:0056",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-36",
+      "target": "event:utm:0056"
+    },
+    {
+      "evidence": "utm:0057",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-36",
+      "target": "event:utm:0057"
+    },
+    {
+      "evidence": "inbound:0031",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-36",
+      "target": "event:inbound:0031"
+    },
+    {
+      "evidence": "inbound:0032",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-36",
+      "target": "event:inbound:0032"
+    },
+    {
+      "evidence": "utm:0057",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0057",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0057|inbound:0032",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0057",
+      "target": "event:inbound:0032"
+    },
+    {
+      "evidence": "utm:0058",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0058",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0058|inbound:0033",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0058",
+      "target": "event:inbound:0033"
+    },
+    {
+      "evidence": "utm:0058",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-33",
+      "target": "event:utm:0058"
+    },
+    {
+      "evidence": "utm:0059",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-33",
+      "target": "event:utm:0059"
+    },
+    {
+      "evidence": "inbound:0033",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-33",
+      "target": "event:inbound:0033"
+    },
+    {
+      "evidence": "inbound:0034",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-33",
+      "target": "event:inbound:0034"
+    },
+    {
+      "evidence": "utm:0059",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0059",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0059|inbound:0034",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0059",
+      "target": "event:inbound:0034"
+    },
+    {
+      "evidence": "utm:0060",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0060",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0060",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0060",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0061",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0061",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0061",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0061",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0062",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0062",
+      "target": "asset:EXTERNAL-30"
+    },
+    {
+      "evidence": "utm:0062",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0062",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0063",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0063",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0063",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0063",
+      "target": "dns:DOMAIN-002"
+    },
+    {
+      "evidence": "utm:0064",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0064",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0064",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0064",
+      "target": "dns:DOMAIN-002"
+    },
+    {
+      "evidence": "utm:0065",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0065",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0065",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0065",
+      "target": "dns:DOMAIN-003"
+    },
+    {
+      "evidence": "utm:0066",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0066",
+      "target": "asset:EXTERNAL-30"
+    },
+    {
+      "evidence": "utm:0066",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0066",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0067",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0067",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0067|inbound:0035",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0067",
+      "target": "event:inbound:0035"
+    },
+    {
+      "evidence": "utm:0068",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0068",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0068",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0068",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0069",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0069",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0069|inbound:0036",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0069",
+      "target": "event:inbound:0036"
+    },
+    {
+      "evidence": "utm:0069",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-41",
+      "target": "event:utm:0069"
+    },
+    {
+      "evidence": "inbound:0036",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-41",
+      "target": "event:inbound:0036"
+    },
+    {
+      "evidence": "utm:0070",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0070",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0070",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0070",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0071",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0071",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0071",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0071",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0072",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0072",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0072|inbound:0037",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0072",
+      "target": "event:inbound:0037"
+    },
+    {
+      "evidence": "utm:0072",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-42",
+      "target": "event:utm:0072"
+    },
+    {
+      "evidence": "utm:0094",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-42",
+      "target": "event:utm:0094"
+    },
+    {
+      "evidence": "inbound:0037",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-42",
+      "target": "event:inbound:0037"
+    },
+    {
+      "evidence": "inbound:0044",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-42",
+      "target": "event:inbound:0044"
+    },
+    {
+      "evidence": "utm:0073",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0073",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0073",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0073",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0074",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0074",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0074",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0074",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0075",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0075",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0075|inbound:0038",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0075",
+      "target": "event:inbound:0038"
+    },
+    {
+      "evidence": "utm:0075",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-06",
+      "target": "event:utm:0075"
+    },
+    {
+      "evidence": "utm:0088",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-06",
+      "target": "event:utm:0088"
+    },
+    {
+      "evidence": "inbound:0038",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-06",
+      "target": "event:inbound:0038"
+    },
+    {
+      "evidence": "inbound:0042",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-06",
+      "target": "event:inbound:0042"
+    },
+    {
+      "evidence": "utm:0076",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0076",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0076",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0076",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0077",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0077",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0077|inbound:0039",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0077",
+      "target": "event:inbound:0039"
+    },
+    {
+      "evidence": "utm:0077",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-25",
+      "target": "event:utm:0077"
+    },
+    {
+      "evidence": "inbound:0039",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-25",
+      "target": "event:inbound:0039"
+    },
+    {
+      "evidence": "utm:0078",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0078",
+      "target": "asset:EXTERNAL-30"
+    },
+    {
+      "evidence": "utm:0078",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0078",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0079",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0079",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0079|inbound:0040",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0079",
+      "target": "event:inbound:0040"
+    },
+    {
+      "evidence": "utm:0079",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-32",
+      "target": "event:utm:0079"
+    },
+    {
+      "evidence": "inbound:0040",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-32",
+      "target": "event:inbound:0040"
+    },
+    {
+      "evidence": "utm:0080",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0080",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0080",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0080",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0081",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0081",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0081",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0081",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0082",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0082",
+      "target": "asset:EXTERNAL-30"
+    },
+    {
+      "evidence": "utm:0082",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0082",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0083",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0083",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0083",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0083",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0084",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0084",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0084",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0084",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0085",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0085",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0085",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0085",
+      "target": "dns:DOMAIN-004"
+    },
+    {
+      "evidence": "utm:0086",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0086",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0086|inbound:0041",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0086",
+      "target": "event:inbound:0041"
+    },
+    {
+      "evidence": "utm:0087",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0087",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0087",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0087",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0088",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0088",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0088|inbound:0042",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0088",
+      "target": "event:inbound:0042"
+    },
+    {
+      "evidence": "utm:0089",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0089",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0089",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0089",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0090",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0090",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0090|inbound:0043",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0090",
+      "target": "event:inbound:0043"
+    },
+    {
+      "evidence": "utm:0090",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-26",
+      "target": "event:utm:0090"
+    },
+    {
+      "evidence": "inbound:0043",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-26",
+      "target": "event:inbound:0043"
+    },
+    {
+      "evidence": "utm:0091",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0091",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0091",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0091",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0092",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0092",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0092",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0092",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0093",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0093",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0093",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0093",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0094",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0094",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0094|inbound:0044",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0094",
+      "target": "event:inbound:0044"
+    },
+    {
+      "evidence": "utm:0095",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0095",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0095|inbound:0045",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0095",
+      "target": "event:inbound:0045"
+    },
+    {
+      "evidence": "utm:0095",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-22",
+      "target": "event:utm:0095"
+    },
+    {
+      "evidence": "inbound:0045",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-22",
+      "target": "event:inbound:0045"
+    },
+    {
+      "evidence": "utm:0096",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0096",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0096",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0096",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0097",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0097",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0097|inbound:0046",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0097",
+      "target": "event:inbound:0046"
+    },
+    {
+      "evidence": "utm:0097",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-16",
+      "target": "event:utm:0097"
+    },
+    {
+      "evidence": "inbound:0046",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-16",
+      "target": "event:inbound:0046"
+    },
+    {
+      "evidence": "utm:0098",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0098",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0098",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0098",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0099",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0099",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0099|inbound:0047",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0099",
+      "target": "event:inbound:0047"
+    },
+    {
+      "evidence": "utm:0099",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-11",
+      "target": "event:utm:0099"
+    },
+    {
+      "evidence": "inbound:0047",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-11",
+      "target": "event:inbound:0047"
+    },
+    {
+      "evidence": "utm:0100",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0100",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0100",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0100",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0101",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0101",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0101",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0101",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0102",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0102",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0102",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0102",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0103",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0103",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0103|inbound:0048",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0103",
+      "target": "event:inbound:0048"
+    },
+    {
+      "evidence": "utm:0104",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0104",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0104",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0104",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0105",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0105",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0105|inbound:0049",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0105",
+      "target": "event:inbound:0049"
+    },
+    {
+      "evidence": "utm:0106",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0106",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0106",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0106",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0107",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0107",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0107|inbound:0050",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0107",
+      "target": "event:inbound:0050"
+    },
+    {
+      "evidence": "utm:0107",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-34",
+      "target": "event:utm:0107"
+    },
+    {
+      "evidence": "utm:0108",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-34",
+      "target": "event:utm:0108"
+    },
+    {
+      "evidence": "inbound:0050",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-34",
+      "target": "event:inbound:0050"
+    },
+    {
+      "evidence": "inbound:0051",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-34",
+      "target": "event:inbound:0051"
+    },
+    {
+      "evidence": "utm:0108",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0108",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0108|inbound:0051",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0108",
+      "target": "event:inbound:0051"
+    },
+    {
+      "evidence": "utm:0109",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0109",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0109|inbound:0052",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0109",
+      "target": "event:inbound:0052"
+    },
+    {
+      "evidence": "utm:0109",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-39",
+      "target": "event:utm:0109"
+    },
+    {
+      "evidence": "utm:0110",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-39",
+      "target": "event:utm:0110"
+    },
+    {
+      "evidence": "inbound:0052",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-39",
+      "target": "event:inbound:0052"
+    },
+    {
+      "evidence": "inbound:0053",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-39",
+      "target": "event:inbound:0053"
+    },
+    {
+      "evidence": "utm:0110",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0110",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0110|inbound:0053",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0110",
+      "target": "event:inbound:0053"
+    },
+    {
+      "evidence": "utm:0111",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0111",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0111|inbound:0054",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0111",
+      "target": "event:inbound:0054"
+    },
+    {
+      "evidence": "utm:0111",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-37",
+      "target": "event:utm:0111"
+    },
+    {
+      "evidence": "utm:0112",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-37",
+      "target": "event:utm:0112"
+    },
+    {
+      "evidence": "inbound:0054",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-37",
+      "target": "event:inbound:0054"
+    },
+    {
+      "evidence": "inbound:0055",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-37",
+      "target": "event:inbound:0055"
+    },
+    {
+      "evidence": "utm:0112",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0112",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0112|inbound:0055",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0112",
+      "target": "event:inbound:0055"
+    },
+    {
+      "evidence": "utm:0113",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0113",
+      "target": "asset:EXTERNAL-29"
+    },
+    {
+      "evidence": "utm:0113",
+      "key": 0,
+      "relationship": "recorded_dns_name",
+      "source": "event:utm:0113",
+      "target": "dns:DOMAIN-001"
+    },
+    {
+      "evidence": "utm:0114",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0114",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "basis": "device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime",
+      "control_outcome": "corroborated_block",
+      "evidence": "utm:0114|inbound:0056",
+      "key": 0,
+      "relationship": "validated_session_association",
+      "source": "event:utm:0114",
+      "target": "event:inbound:0056"
+    },
+    {
+      "evidence": "utm:0114",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-38",
+      "target": "event:utm:0114"
+    },
+    {
+      "evidence": "utm:0115",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-38",
+      "target": "event:utm:0115"
+    },
+    {
+      "evidence": "inbound:0056",
+      "key": 0,
+      "relationship": "recorded_source",
+      "source": "asset:EXTERNAL-38",
+      "target": "event:inbound:0056"
+    },
+    {
+      "evidence": "utm:0115",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:utm:0115",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0001",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0001",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0001",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0001",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0002",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0002",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0002",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0002",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0003",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0003",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0003",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0003",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0004",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0004",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0004",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0004",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0005",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0005",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0005",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0005",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0006",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0006",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0006",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0006",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0007",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0007",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0007",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0007",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0008",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0008",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0008",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0008",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0009",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0009",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0009",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0009",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0010",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0010",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0010",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0010",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0011",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0011",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0011",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0011",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0012",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0012",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0012",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0012",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0013",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0013",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0013",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0013",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0014",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0014",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0014",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0014",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0015",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0015",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0015",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0015",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0016",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0016",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0016",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0016",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0017",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0017",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0017",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0017",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0018",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0018",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0018",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0018",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0019",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0019",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0019",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0019",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0020",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0020",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0020",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0020",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0021",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0021",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0021",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0021",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0022",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0022",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0022",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0022",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0023",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0023",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0023",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0023",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0024",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0024",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0024",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0024",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0025",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0025",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0025",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0025",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0026",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0026",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0026",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0026",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0027",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0027",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0027",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0027",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0028",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0028",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0028",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0028",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0029",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0029",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0029",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0029",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0030",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0030",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0030",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0030",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0031",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0031",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0031",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0031",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0032",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0032",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0032",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0032",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0033",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0033",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0033",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0033",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0034",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0034",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0034",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0034",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0035",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0035",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0035",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0035",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0036",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0036",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0036",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0036",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0037",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0037",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0037",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0037",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0038",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0038",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0038",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0038",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0039",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0039",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0039",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0039",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0040",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0040",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0040",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0040",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0041",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0041",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0041",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0041",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0042",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0042",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0042",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0042",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0043",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0043",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0043",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0043",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0044",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0044",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0044",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0044",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0045",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0045",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0045",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0045",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0046",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0046",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0046",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0046",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0047",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0047",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0047",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0047",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0048",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0048",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0048",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0048",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0049",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0049",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0049",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0049",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0050",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0050",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0050",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0050",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0051",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0051",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0051",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0051",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0052",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0052",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0052",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0052",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0053",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0053",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0053",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0053",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0054",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0054",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0054",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0054",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0055",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0055",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0055",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0055",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "inbound:0056",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:inbound:0056",
+      "target": "asset:VIP-01"
+    },
+    {
+      "evidence": "inbound:0056",
+      "key": 0,
+      "relationship": "recorded_translated_destination",
+      "source": "event:inbound:0056",
+      "target": "asset:DMZ-WEB-01"
+    },
+    {
+      "evidence": "outbound:0001",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0001",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0002",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0002",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0003",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0003",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0004",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0004",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0005",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0005",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0006",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0006",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0007",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0007",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0008",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0008",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0009",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0009",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0010",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0010",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0011",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0011",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0012",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0012",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0013",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0013",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0014",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0014",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0015",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0015",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0016",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0016",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0017",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0017",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0018",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0018",
+      "target": "asset:LAN-02"
+    },
+    {
+      "evidence": "outbound:0019",
+      "key": 0,
+      "relationship": "recorded_destination",
+      "source": "event:outbound:0019",
+      "target": "asset:LAN-02"
+    }
+  ],
+  "graph": {},
+  "multigraph": true,
+  "nodes": [
+    {
+      "id": "asset:DMZ-WEB-01",
+      "kind": "asset",
+      "label": "DMZ-WEB-01",
+      "target": true
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0001",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0001",
+      "source": "utm",
+      "time": "2026-12-23T20:29:26+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-13",
+      "kind": "asset",
+      "label": "EXTERNAL-13",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0002",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0002",
+      "source": "utm",
+      "time": "2026-12-23T20:35:56+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-07",
+      "kind": "asset",
+      "label": "EXTERNAL-07",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0003",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0003",
+      "source": "utm",
+      "time": "2026-12-23T20:44:54+00:00"
+    },
+    {
+      "id": "asset:LAN-01",
+      "kind": "asset",
+      "label": "LAN-01",
+      "target": false
+    },
+    {
+      "id": "asset:EXTERNAL-29",
+      "kind": "asset",
+      "label": "EXTERNAL-29",
+      "target": false
+    },
+    {
+      "id": "dns:DOMAIN-001",
+      "kind": "dns_alias",
+      "label": "DOMAIN-001"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0004",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0004",
+      "source": "utm",
+      "time": "2026-12-23T21:45:48+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0005",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0005",
+      "source": "utm",
+      "time": "2026-12-23T21:53:28+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0006",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0006",
+      "source": "utm",
+      "time": "2026-12-23T22:14:50+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-24",
+      "kind": "asset",
+      "label": "EXTERNAL-24",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0007",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0007",
+      "source": "utm",
+      "time": "2026-12-23T22:24:02+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-14",
+      "kind": "asset",
+      "label": "EXTERNAL-14",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0008",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0008",
+      "source": "utm",
+      "time": "2026-12-23T22:34:42+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-23",
+      "kind": "asset",
+      "label": "EXTERNAL-23",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0009",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0009",
+      "source": "utm",
+      "time": "2026-12-23T22:46:02+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0010",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0010",
+      "source": "utm",
+      "time": "2026-12-23T22:55:29+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0011",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0011",
+      "source": "utm",
+      "time": "2026-12-23T23:05:35+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-04",
+      "kind": "asset",
+      "label": "EXTERNAL-04",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0012",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0012",
+      "source": "utm",
+      "time": "2026-12-23T23:11:41+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-09",
+      "kind": "asset",
+      "label": "EXTERNAL-09",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0013",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0013",
+      "source": "utm",
+      "time": "2026-12-23T23:20:49+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-12",
+      "kind": "asset",
+      "label": "EXTERNAL-12",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0014",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0014",
+      "source": "utm",
+      "time": "2026-12-23T23:21:04+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0015",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0015",
+      "source": "utm",
+      "time": "2026-12-23T23:46:19+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0016",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0016",
+      "source": "utm",
+      "time": "2026-12-23T23:57:32+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0017",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0017",
+      "source": "utm",
+      "time": "2026-12-24T00:19:08+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-18",
+      "kind": "asset",
+      "label": "EXTERNAL-18",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0018",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0018",
+      "source": "utm",
+      "time": "2026-12-24T00:46:33+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0019",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0019",
+      "source": "utm",
+      "time": "2026-12-24T00:59:33+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0020",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0020",
+      "source": "utm",
+      "time": "2026-12-24T01:46:49+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0021",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0021",
+      "source": "utm",
+      "time": "2026-12-24T02:13:42+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-31",
+      "kind": "asset",
+      "label": "EXTERNAL-31",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0022",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0022",
+      "source": "utm",
+      "time": "2026-12-24T02:47:05+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0023",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0023",
+      "source": "utm",
+      "time": "2026-12-24T02:56:44+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-05",
+      "kind": "asset",
+      "label": "EXTERNAL-05",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0024",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0024",
+      "source": "utm",
+      "time": "2026-12-24T03:02:45+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-19",
+      "kind": "asset",
+      "label": "EXTERNAL-19",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0025",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0025",
+      "source": "utm",
+      "time": "2026-12-24T03:03:37+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0026",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0026",
+      "source": "utm",
+      "time": "2026-12-24T03:20:08+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-17",
+      "kind": "asset",
+      "label": "EXTERNAL-17",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0027",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0027",
+      "source": "utm",
+      "time": "2026-12-24T03:47:20+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0028",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0028",
+      "source": "utm",
+      "time": "2026-12-24T04:05:39+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0029",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0029",
+      "source": "utm",
+      "time": "2026-12-24T04:36:48+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-28",
+      "kind": "asset",
+      "label": "EXTERNAL-28",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0030",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0030",
+      "source": "utm",
+      "time": "2026-12-24T04:47:37+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0031",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0031",
+      "source": "utm",
+      "time": "2026-12-24T05:07:41+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0032",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0032",
+      "source": "utm",
+      "time": "2026-12-24T05:47:52+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0033",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0033",
+      "source": "utm",
+      "time": "2026-12-24T05:51:23+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-08",
+      "kind": "asset",
+      "label": "EXTERNAL-08",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0034",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0034",
+      "source": "utm",
+      "time": "2026-12-24T05:54:34+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-02",
+      "kind": "asset",
+      "label": "EXTERNAL-02",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0035",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0035",
+      "source": "utm",
+      "time": "2026-12-24T06:03:09+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0036",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0036",
+      "source": "utm",
+      "time": "2026-12-24T06:13:02+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-15",
+      "kind": "asset",
+      "label": "EXTERNAL-15",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0037",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0037",
+      "source": "utm",
+      "time": "2026-12-24T06:38:19+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-27",
+      "kind": "asset",
+      "label": "EXTERNAL-27",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0038",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0038",
+      "source": "utm",
+      "time": "2026-12-24T06:48:07+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0039",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0039",
+      "source": "utm",
+      "time": "2026-12-24T06:50:23+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-40",
+      "kind": "asset",
+      "label": "EXTERNAL-40",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0040",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0040",
+      "source": "utm",
+      "time": "2026-12-24T06:58:44+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-21",
+      "kind": "asset",
+      "label": "EXTERNAL-21",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0041",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0041",
+      "source": "utm",
+      "time": "2026-12-24T07:00:21+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-01",
+      "kind": "asset",
+      "label": "EXTERNAL-01",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0042",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0042",
+      "source": "utm",
+      "time": "2026-12-24T07:05:11+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0043",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0043",
+      "source": "utm",
+      "time": "2026-12-24T07:48:24+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0044",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0044",
+      "source": "utm",
+      "time": "2026-12-24T08:07:13+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0045",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0045",
+      "source": "utm",
+      "time": "2026-12-24T08:23:34+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0046",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0046",
+      "source": "utm",
+      "time": "2026-12-24T08:48:39+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0047",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0047",
+      "source": "utm",
+      "time": "2026-12-24T08:51:17+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0048",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0048",
+      "source": "utm",
+      "time": "2026-12-24T08:52:48+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-20",
+      "kind": "asset",
+      "label": "EXTERNAL-20",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0049",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0049",
+      "source": "utm",
+      "time": "2026-12-24T09:08:13+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0050",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0050",
+      "source": "utm",
+      "time": "2026-12-24T09:09:14+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0051",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0051",
+      "source": "utm",
+      "time": "2026-12-24T09:14:11+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-03",
+      "kind": "asset",
+      "label": "EXTERNAL-03",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0052",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0052",
+      "source": "utm",
+      "time": "2026-12-24T09:15:48+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0053",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0053",
+      "source": "utm",
+      "time": "2026-12-24T09:24:14+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-10",
+      "kind": "asset",
+      "label": "EXTERNAL-10",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0054",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0054",
+      "source": "utm",
+      "time": "2026-12-24T09:32:31+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-35",
+      "kind": "asset",
+      "label": "EXTERNAL-35",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0055",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0055",
+      "source": "utm",
+      "time": "2026-12-24T09:33:03+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0056",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0056",
+      "source": "utm",
+      "time": "2026-12-24T09:33:40+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-36",
+      "kind": "asset",
+      "label": "EXTERNAL-36",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0057",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0057",
+      "source": "utm",
+      "time": "2026-12-24T09:34:21+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0058",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0058",
+      "source": "utm",
+      "time": "2026-12-24T09:34:31+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-33",
+      "kind": "asset",
+      "label": "EXTERNAL-33",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0059",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0059",
+      "source": "utm",
+      "time": "2026-12-24T09:35:09+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0060",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0060",
+      "source": "utm",
+      "time": "2026-12-24T09:48:54+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0061",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0061",
+      "source": "utm",
+      "time": "2026-12-24T10:11:16+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0062",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0062",
+      "source": "utm",
+      "time": "2026-12-24T10:17:50+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-30",
+      "kind": "asset",
+      "label": "EXTERNAL-30",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0063",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0063",
+      "source": "utm",
+      "time": "2026-12-24T10:30:28+00:00"
+    },
+    {
+      "id": "dns:DOMAIN-002",
+      "kind": "dns_alias",
+      "label": "DOMAIN-002"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0064",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0064",
+      "source": "utm",
+      "time": "2026-12-24T10:30:28+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0065",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0065",
+      "source": "utm",
+      "time": "2026-12-24T10:30:31+00:00"
+    },
+    {
+      "id": "dns:DOMAIN-003",
+      "kind": "dns_alias",
+      "label": "DOMAIN-003"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0066",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0066",
+      "source": "utm",
+      "time": "2026-12-24T10:32:15+00:00"
+    },
+    {
+      "id": "dns:DOMAIN-004",
+      "kind": "dns_alias",
+      "label": "DOMAIN-004"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0067",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0067",
+      "source": "utm",
+      "time": "2026-12-24T10:33:41+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0068",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0068",
+      "source": "utm",
+      "time": "2026-12-24T10:42:15+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0069",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0069",
+      "source": "utm",
+      "time": "2026-12-24T10:47:24+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-41",
+      "kind": "asset",
+      "label": "EXTERNAL-41",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0070",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0070",
+      "source": "utm",
+      "time": "2026-12-24T10:49:09+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0071",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0071",
+      "source": "utm",
+      "time": "2026-12-24T10:52:15+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0072",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0072",
+      "source": "utm",
+      "time": "2026-12-24T11:04:24+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-42",
+      "kind": "asset",
+      "label": "EXTERNAL-42",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0073",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0073",
+      "source": "utm",
+      "time": "2026-12-24T11:13:19+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0074",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0074",
+      "source": "utm",
+      "time": "2026-12-24T11:19:52+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0075",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0075",
+      "source": "utm",
+      "time": "2026-12-24T11:34:40+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-06",
+      "kind": "asset",
+      "label": "EXTERNAL-06",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0076",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0076",
+      "source": "utm",
+      "time": "2026-12-24T11:49:24+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0077",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0077",
+      "source": "utm",
+      "time": "2026-12-24T12:01:13+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-25",
+      "kind": "asset",
+      "label": "EXTERNAL-25",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0078",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0078",
+      "source": "utm",
+      "time": "2026-12-24T12:02:15+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0079",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0079",
+      "source": "utm",
+      "time": "2026-12-24T12:08:49+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-32",
+      "kind": "asset",
+      "label": "EXTERNAL-32",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0080",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0080",
+      "source": "utm",
+      "time": "2026-12-24T12:12:15+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0081",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0081",
+      "source": "utm",
+      "time": "2026-12-24T12:22:15+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0082",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0082",
+      "source": "utm",
+      "time": "2026-12-24T12:32:15+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0083",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0083",
+      "source": "utm",
+      "time": "2026-12-24T12:42:15+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0084",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0084",
+      "source": "utm",
+      "time": "2026-12-24T12:49:38+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0085",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0085",
+      "source": "utm",
+      "time": "2026-12-24T12:52:15+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0086",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0086",
+      "source": "utm",
+      "time": "2026-12-24T13:03:17+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0087",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0087",
+      "source": "utm",
+      "time": "2026-12-24T13:17:22+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0088",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0088",
+      "source": "utm",
+      "time": "2026-12-24T13:38:58+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0089",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0089",
+      "source": "utm",
+      "time": "2026-12-24T13:49:54+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0090",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0090",
+      "source": "utm",
+      "time": "2026-12-24T14:05:18+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-26",
+      "kind": "asset",
+      "label": "EXTERNAL-26",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0091",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0091",
+      "source": "utm",
+      "time": "2026-12-24T14:19:24+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0092",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0092",
+      "source": "utm",
+      "time": "2026-12-24T14:50:10+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0093",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0093",
+      "source": "utm",
+      "time": "2026-12-24T15:21:26+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0094",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0094",
+      "source": "utm",
+      "time": "2026-12-24T15:48:44+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0095",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0095",
+      "source": "utm",
+      "time": "2026-12-24T16:14:01+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-22",
+      "kind": "asset",
+      "label": "EXTERNAL-22",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0096",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0096",
+      "source": "utm",
+      "time": "2026-12-24T16:23:27+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0097",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0097",
+      "source": "utm",
+      "time": "2026-12-24T16:46:57+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-16",
+      "kind": "asset",
+      "label": "EXTERNAL-16",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0098",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0098",
+      "source": "utm",
+      "time": "2026-12-24T16:50:40+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0099",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0099",
+      "source": "utm",
+      "time": "2026-12-24T17:15:37+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-11",
+      "kind": "asset",
+      "label": "EXTERNAL-11",
+      "target": false
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0100",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0100",
+      "source": "utm",
+      "time": "2026-12-24T17:25:30+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0101",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0101",
+      "source": "utm",
+      "time": "2026-12-24T17:50:57+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0102",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0102",
+      "source": "utm",
+      "time": "2026-12-24T18:27:31+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0103",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0103",
+      "source": "utm",
+      "time": "2026-12-24T18:28:49+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0104",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0104",
+      "source": "utm",
+      "time": "2026-12-24T18:51:12+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0105",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0105",
+      "source": "utm",
+      "time": "2026-12-24T18:51:58+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0106",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0106",
+      "source": "utm",
+      "time": "2026-12-24T19:29:33+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0107",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0107",
+      "source": "utm",
+      "time": "2026-12-24T19:32:01+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-34",
+      "kind": "asset",
+      "label": "EXTERNAL-34",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0108",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0108",
+      "source": "utm",
+      "time": "2026-12-24T19:32:42+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0109",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0109",
+      "source": "utm",
+      "time": "2026-12-24T19:33:08+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-39",
+      "kind": "asset",
+      "label": "EXTERNAL-39",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0110",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0110",
+      "source": "utm",
+      "time": "2026-12-24T19:33:47+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0111",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0111",
+      "source": "utm",
+      "time": "2026-12-24T19:33:51+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-37",
+      "kind": "asset",
+      "label": "EXTERNAL-37",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0112",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0112",
+      "source": "utm",
+      "time": "2026-12-24T19:34:25+00:00"
+    },
+    {
+      "event_type": "utm/dns",
+      "id": "event:utm:0113",
+      "in_scope": false,
+      "kind": "event",
+      "label": "utm:0113",
+      "source": "utm",
+      "time": "2026-12-24T19:51:28+00:00"
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0114",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0114",
+      "source": "utm",
+      "time": "2026-12-24T20:14:07+00:00"
+    },
+    {
+      "id": "asset:EXTERNAL-38",
+      "kind": "asset",
+      "label": "EXTERNAL-38",
+      "target": false
+    },
+    {
+      "event_type": "utm/ips",
+      "id": "event:utm:0115",
+      "in_scope": true,
+      "kind": "event",
+      "label": "utm:0115",
+      "source": "utm",
+      "time": "2026-12-24T20:14:44+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0001",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0001",
+      "source": "inbound",
+      "time": "2026-12-23T20:31:34+00:00"
+    },
+    {
+      "id": "asset:VIP-01",
+      "kind": "asset",
+      "label": "VIP-01",
+      "target": false
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0002",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0002",
+      "source": "inbound",
+      "time": "2026-12-23T20:38:16+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0003",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0003",
+      "source": "inbound",
+      "time": "2026-12-23T22:16:53+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0004",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0004",
+      "source": "inbound",
+      "time": "2026-12-23T22:26:07+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0005",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0005",
+      "source": "inbound",
+      "time": "2026-12-23T22:36:44+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0006",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0006",
+      "source": "inbound",
+      "time": "2026-12-23T23:07:46+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0007",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0007",
+      "source": "inbound",
+      "time": "2026-12-23T23:13:55+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0008",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0008",
+      "source": "inbound",
+      "time": "2026-12-23T23:23:11+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0009",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0009",
+      "source": "inbound",
+      "time": "2026-12-23T23:23:26+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0010",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0010",
+      "source": "inbound",
+      "time": "2026-12-24T00:21:36+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0011",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0011",
+      "source": "inbound",
+      "time": "2026-12-24T02:13:56+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0012",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0012",
+      "source": "inbound",
+      "time": "2026-12-24T02:57:47+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0013",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0013",
+      "source": "inbound",
+      "time": "2026-12-24T03:04:52+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0014",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0014",
+      "source": "inbound",
+      "time": "2026-12-24T03:22:32+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0015",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0015",
+      "source": "inbound",
+      "time": "2026-12-24T04:39:09+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0016",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0016",
+      "source": "inbound",
+      "time": "2026-12-24T05:53:37+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0017",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0017",
+      "source": "inbound",
+      "time": "2026-12-24T05:56:46+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0018",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0018",
+      "source": "inbound",
+      "time": "2026-12-24T06:15:09+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0019",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0019",
+      "source": "inbound",
+      "time": "2026-12-24T06:40:35+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0020",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0020",
+      "source": "inbound",
+      "time": "2026-12-24T06:52:25+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0021",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0021",
+      "source": "inbound",
+      "time": "2026-12-24T07:00:46+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0022",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0022",
+      "source": "inbound",
+      "time": "2026-12-24T07:02:40+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0023",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0023",
+      "source": "inbound",
+      "time": "2026-12-24T08:25:39+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0024",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0024",
+      "source": "inbound",
+      "time": "2026-12-24T08:53:19+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0025",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0025",
+      "source": "inbound",
+      "time": "2026-12-24T08:55:07+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0026",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0026",
+      "source": "inbound",
+      "time": "2026-12-24T09:10:19+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0027",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0027",
+      "source": "inbound",
+      "time": "2026-12-24T09:16:16+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0028",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0028",
+      "source": "inbound",
+      "time": "2026-12-24T09:25:16+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0029",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0029",
+      "source": "inbound",
+      "time": "2026-12-24T09:34:47+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0030",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0030",
+      "source": "inbound",
+      "time": "2026-12-24T09:35:18+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0031",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0031",
+      "source": "inbound",
+      "time": "2026-12-24T09:35:58+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0032",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0032",
+      "source": "inbound",
+      "time": "2026-12-24T09:36:40+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0033",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0033",
+      "source": "inbound",
+      "time": "2026-12-24T09:36:46+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0034",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0034",
+      "source": "inbound",
+      "time": "2026-12-24T09:37:23+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0035",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0035",
+      "source": "inbound",
+      "time": "2026-12-24T10:35:48+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0036",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0036",
+      "source": "inbound",
+      "time": "2026-12-24T10:49:26+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0037",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0037",
+      "source": "inbound",
+      "time": "2026-12-24T11:06:48+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0038",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0038",
+      "source": "inbound",
+      "time": "2026-12-24T11:37:01+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0039",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0039",
+      "source": "inbound",
+      "time": "2026-12-24T12:03:15+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0040",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0040",
+      "source": "inbound",
+      "time": "2026-12-24T12:09:51+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0041",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0041",
+      "source": "inbound",
+      "time": "2026-12-24T13:05:23+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0042",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0042",
+      "source": "inbound",
+      "time": "2026-12-24T13:41:15+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0043",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0043",
+      "source": "inbound",
+      "time": "2026-12-24T14:07:19+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0044",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0044",
+      "source": "inbound",
+      "time": "2026-12-24T15:51:12+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0045",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0045",
+      "source": "inbound",
+      "time": "2026-12-24T16:16:04+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0046",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0046",
+      "source": "inbound",
+      "time": "2026-12-24T16:49:20+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0047",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0047",
+      "source": "inbound",
+      "time": "2026-12-24T17:17:47+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0048",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0048",
+      "source": "inbound",
+      "time": "2026-12-24T18:30:56+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0049",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0049",
+      "source": "inbound",
+      "time": "2026-12-24T18:54:05+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0050",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0050",
+      "source": "inbound",
+      "time": "2026-12-24T19:34:13+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0051",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0051",
+      "source": "inbound",
+      "time": "2026-12-24T19:34:55+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0052",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0052",
+      "source": "inbound",
+      "time": "2026-12-24T19:35:17+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0053",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0053",
+      "source": "inbound",
+      "time": "2026-12-24T19:36:06+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0054",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0054",
+      "source": "inbound",
+      "time": "2026-12-24T19:36:12+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0055",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0055",
+      "source": "inbound",
+      "time": "2026-12-24T19:36:35+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:inbound:0056",
+      "in_scope": true,
+      "kind": "event",
+      "label": "inbound:0056",
+      "source": "inbound",
+      "time": "2026-12-24T20:16:26+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0001",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0001",
+      "source": "outbound",
+      "time": "2026-12-23T20:30:31+00:00"
+    },
+    {
+      "id": "asset:LAN-02",
+      "kind": "asset",
+      "label": "LAN-02",
+      "target": false
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0002",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0002",
+      "source": "outbound",
+      "time": "2026-12-23T20:30:37+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0003",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0003",
+      "source": "outbound",
+      "time": "2026-12-23T20:35:41+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0004",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0004",
+      "source": "outbound",
+      "time": "2026-12-23T20:35:47+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0005",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0005",
+      "source": "outbound",
+      "time": "2026-12-23T20:56:24+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0006",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0006",
+      "source": "outbound",
+      "time": "2026-12-23T20:56:30+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0007",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0007",
+      "source": "outbound",
+      "time": "2026-12-24T05:38:11+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0008",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0008",
+      "source": "outbound",
+      "time": "2026-12-24T05:38:30+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0009",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0009",
+      "source": "outbound",
+      "time": "2026-12-24T05:41:59+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0010",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0010",
+      "source": "outbound",
+      "time": "2026-12-24T05:42:18+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0011",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0011",
+      "source": "outbound",
+      "time": "2026-12-24T10:23:08+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0012",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0012",
+      "source": "outbound",
+      "time": "2026-12-24T10:23:14+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0013",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0013",
+      "source": "outbound",
+      "time": "2026-12-24T14:25:46+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0014",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0014",
+      "source": "outbound",
+      "time": "2026-12-24T14:25:52+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0015",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0015",
+      "source": "outbound",
+      "time": "2026-12-24T14:49:21+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0016",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0016",
+      "source": "outbound",
+      "time": "2026-12-24T14:49:43+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0017",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0017",
+      "source": "outbound",
+      "time": "2026-12-24T15:44:21+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0018",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0018",
+      "source": "outbound",
+      "time": "2026-12-24T15:46:30+00:00"
+    },
+    {
+      "event_type": "traffic/forward",
+      "id": "event:outbound:0019",
+      "in_scope": true,
+      "kind": "event",
+      "label": "outbound:0019",
+      "source": "outbound",
+      "time": "2026-12-24T15:46:49+00:00"
+    }
+  ]
+}

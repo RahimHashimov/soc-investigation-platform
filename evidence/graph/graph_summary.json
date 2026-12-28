@@ -1,0 +1,15 @@
+{
+  "causal_chain_status": "not inferred; graph encodes observed relationships and verified context only",
+  "components": 2,
+  "edges": 550,
+  "event_counts": {
+    "inbound": 56,
+    "outbound": 19,
+    "utm": 115
+  },
+  "nodes": 240,
+  "session_associations": 56,
+  "supplemental_accepted": 0,
+  "supplemental_rejected": [],
+  "target_component_nodes": 175
+}

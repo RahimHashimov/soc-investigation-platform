@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "case_id": "669a91597edcf0298b1815f0",
+  "alert": {
+    "sid": "regression-endpoint-001",
+    "name": "Privileged process context review",
+    "kind": "endpoint",
+    "entity": "endpoint-01:11144",
+    "event_time": "2026-12-23T22:07:59+00:00",
+    "host": "endpoint-01",
+    "process_id": 11144
+  },
+  "created_at": "2026-12-23T23:17:59+01:00",
+  "backend": "ReplayBackend",
+  "status": "evidence_collected",
+  "search": {
+    "name": "endpoint_context",
+    "spl": "search index=windows host=\"endpoint-01\" (EventCode=4688 OR EventID=4688)\n| eval process_id=coalesce(NewProcessId, New_Process_ID, process_id), parent_id=coalesce(ProcessId, Creator_Process_ID, parent_id), image=coalesce(NewProcessName, New_Process_Name, image), parent_image=coalesce(ParentProcessName, Creator_Process_Name, parent_image), command_line=coalesce(CommandLine, Process_Command_Line, command_line), user=coalesce(SubjectUserName, Account_Name, user), integrity=coalesce(MandatoryLabel, integrity), elevation=coalesce(TokenElevationType, elevation)\n| sort 0 _time\n| table _time host process_id parent_id image parent_image command_line user integrity elevation\n| head 1001",
+    "earliest": "2026-12-23T21:52:59+00:00",
+    "latest_exclusive": "2026-12-23T22:12:59+00:00",
+    "row_limit": 1000
+  },
+  "evidence_count": 5,
+  "evidence": [
+    {
+      "_time": "2026-12-23T23:07:56+01:00",
+      "host": "endpoint-01",
+      "process_id": "0x2da8",
+      "parent_id": "0x2bd0",
+      "image": "C:\\Program Files (x86)\\Microsoft\\Copilot\\Application\\copilotapp.exe",
+      "parent_image": "C:\\Program Files (x86)\\Microsoft\\Copilot\\Application\\copilotapp.exe",
+      "command_line": "copilotapp.exe --type=renderer",
+      "integrity": "S-1-16-4096",
+      "elevation": "3",
+      "user": "operator-01"
+    },
+    {
+      "_time": "2026-12-23T23:07:58+01:00",
+      "host": "endpoint-01",
+      "process_id": "0x5ac",
+      "parent_id": "0x6a8",
+      "image": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "parent_image": "C:\\Windows\\System32\\svchost.exe",
+      "command_line": "MicrosoftEdgeUpdate.exe /c",
+      "integrity": "S-1-16-16384",
+      "elevation": "1",
+      "user": "SYSTEM"
+    },
+    {
+      "_time": "2026-12-23T23:07:58+01:00",
+      "host": "endpoint-01",
+      "process_id": "0x5a8",
+      "parent_id": "0x6a8",
+      "image": "C:\\Windows\\System32\\taskhostw.exe",
+      "parent_image": "C:\\Windows\\System32\\svchost.exe",
+      "command_line": "taskhostw.exe $(Arg0)",
+      "integrity": "S-1-16-12288",
+      "elevation": "2",
+      "user": "SYSTEM"
+    },
+    {
+      "_time": "2026-12-23T23:07:59+01:00",
+      "host": "endpoint-01",
+      "process_id": "0x2b88",
+      "parent_id": "0x5ac",
+      "image": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "parent_image": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "command_line": "MicrosoftEdgeUpdate.exe /ua /installsource core",
+      "integrity": "S-1-16-16384",
+      "elevation": "1",
+      "user": "SYSTEM"
+    },
+    {
+      "_time": "2026-12-23T23:08:01+01:00",
+      "host": "endpoint-01",
+      "process_id": "0x2c88",
+      "parent_id": "0x2280",
+      "image": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "parent_image": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "command_line": "msedge.exe --type=utility --utility-sub-type=chrome.mojom.UtilWin",
+      "integrity": "S-1-16-8192",
+      "elevation": "3",
+      "user": "operator-01"
+    }
+  ],
+  "coverage_gaps": [],
+  "features": {
+    "window_process_events": 5,
+    "parsed_process_events": 5,
+    "anchor_candidates": 1,
+    "candidate_parent_links": 1,
+    "image": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+    "parent_image": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+    "integrity": "S-1-16-16384",
+    "token_elevation": "1",
+    "command_line_length": 47
+  },
+  "context": {
+    "anchor": {
+      "_time": "2026-12-23T23:07:59+01:00",
+      "host": "endpoint-01",
+      "process_id": "0x2b88",
+      "parent_id": "0x5ac",
+      "image": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "parent_image": "C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe",
+      "command_line": "MicrosoftEdgeUpdate.exe /ua /installsource core",
+      "integrity": "S-1-16-16384",
+      "elevation": "1",
+      "user": "SYSTEM"
+    },
+    "candidate_parent_links": [
+      {
+        "parent_pid": 1452,
+        "child_pid": 11144,
+        "basis": "same host, compatible recorded image and preceding creation; candidate only"
+      }
+    ]
+  },
+  "triage": {
+    "score": 20,
+    "priority": "low",
+    "factors": [
+      {
+        "reason": "Privileged execution context warrants contextual review",
+        "points": 20
+      }
+    ],
+    "method": "transparent heuristic v1; not probability or ML",
+    "disposition": "analyst_review_required",
+    "recommended_actions": [
+      "Correlate with Sysmon Event ID 1 ProcessGuid and ParentProcessGuid to resolve process identity.",
+      "Check file reputation, signature, command line and scheduled task or service provenance.",
+      "Use authentication and network telemetry to establish scope before containment."
+    ]
+  }
+}

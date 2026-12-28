@@ -1,0 +1,137 @@
+{
+  "by_action": [
+    {
+      "events": 675,
+      "ml_action": "client-rst",
+      "received_bytes": 707369232,
+      "sent_bytes": 10974699
+    },
+    {
+      "events": 533,
+      "ml_action": "close",
+      "received_bytes": 772609579,
+      "sent_bytes": 24140041
+    },
+    {
+      "events": 86,
+      "ml_action": "deny",
+      "received_bytes": 0,
+      "sent_bytes": 0
+    },
+    {
+      "events": 51,
+      "ml_action": "server-rst",
+      "received_bytes": 439111007,
+      "sent_bytes": 10785686
+    },
+    {
+      "events": 22,
+      "ml_action": "timeout",
+      "received_bytes": 416,
+      "sent_bytes": 3068
+    }
+  ],
+  "by_destination_role": [
+    {
+      "events": 86,
+      "ml_dstrole": "undefined",
+      "received_bytes": 0,
+      "sent_bytes": 0
+    },
+    {
+      "events": 1281,
+      "ml_dstrole": "wan",
+      "received_bytes": 1919090234,
+      "sent_bytes": 45903494
+    }
+  ],
+  "by_port": [
+    {
+      "events": 81,
+      "ml_port": "137",
+      "received_bytes": 0,
+      "sent_bytes": 0
+    },
+    {
+      "events": 5,
+      "ml_port": "138",
+      "received_bytes": 0,
+      "sent_bytes": 0
+    },
+    {
+      "events": 1144,
+      "ml_port": "443",
+      "received_bytes": 1072312462,
+      "sent_bytes": 27780985
+    },
+    {
+      "events": 137,
+      "ml_port": "80",
+      "received_bytes": 846777772,
+      "sent_bytes": 18122509
+    }
+  ],
+  "by_utm_action": [
+    {
+      "events": 6,
+      "ml_utm": "allow",
+      "received_bytes": 19068,
+      "sent_bytes": 348989
+    },
+    {
+      "events": 1361,
+      "ml_utm": "unknown",
+      "received_bytes": 1919071166,
+      "sent_bytes": 45554505
+    }
+  ],
+  "comparisons": {
+    "denied_events": {
+      "difference": 0,
+      "expected": 86,
+      "observed": 86
+    },
+    "distinct_destinations": {
+      "difference": 0,
+      "expected": 187,
+      "observed": 187
+    },
+    "distinct_ports": {
+      "difference": 0,
+      "expected": 4,
+      "observed": 4
+    },
+    "received_bytes": {
+      "difference": 0,
+      "expected": 1919090234,
+      "observed": 1919090234
+    },
+    "sent_bytes": {
+      "difference": 0,
+      "expected": 45903494,
+      "observed": 45903494
+    },
+    "total_events": {
+      "difference": 0,
+      "expected": 1367,
+      "observed": 1367
+    }
+  },
+  "destination_concentration": {
+    "largest_destination_received_fraction": 0.251467138152296,
+    "top_five_destinations_received_fraction": 0.9080656850448023
+  },
+  "disposition": "unreviewed_independent_evidence_required",
+  "duplicate_group_keys": 0,
+  "earliest": "2026-12-21T12:00:00+00:00",
+  "entity_ref": "ENTITY-00009",
+  "feature_count": 6,
+  "grouped_rows": 245,
+  "interpretation": "Matching a pivot to the original feature row corroborates aggregation, not maliciousness. Traffic lifecycle, reported UTM action and port are not application or endpoint verdicts.",
+  "latest_exclusive": "2026-12-21T13:00:00+00:00",
+  "matching_features": 6,
+  "missing_values": 0,
+  "scope": "authorized one-hour grouped FortiGate traffic pivot; aggregate reconciliation",
+  "source_sha256": "c42f73b1c7922dcedd069feb66c08b8b53a06fd7915b2efa73bcbad0e80036ee",
+  "status": "feature_reconciled"
+}

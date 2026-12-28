@@ -1,0 +1,23 @@
+index=fortinet (sourcetype=fortigate_utm OR sourcetype=fortigate_traffic)
+| rex field=_raw "\bsubtype=\"?(?<fg_subtype>[^\s\"]+)"
+| rex field=_raw "\baction=\"?(?<fg_action>[^\s\"]+)"
+| rex field=_raw "\butmaction=\"?(?<fg_utmaction>[^\s\"]+)"
+| rex field=_raw "\btrandisp=\"?(?<fg_trandisp>[^\s\"]+)"
+| rex field=_raw "\btranip=\"?(?<fg_tranip>[^\s\"]+)"
+| rex field=_raw "\btranport=\"?(?<fg_tranport>[^\s\"]+)"
+| rex field=_raw "\bdstip=\"?(?<fg_dstip>[^\s\"]+)"
+| rex field=_raw "\bdstport=\"?(?<fg_dstport>[^\s\"]+)"
+| rex field=_raw "\battack=\"?(?<fg_attack>[^\s\"]+)"
+| rex field=_raw "\bdevid=\"?(?<fg_devid>[^\s\"]+)"
+| rex field=_raw "\bvd=\"?(?<fg_vd>[^\s\"]+)"
+| rex field=_raw "\bsessionid=\"?(?<fg_sessionid>[^\s\"]+)"
+| rex field=_raw "\bsrcip=\"?(?<fg_srcip>[^\s\"]+)"
+| rex field=_raw "\bsrcport=\"?(?<fg_srcport>[^\s\"]+)"
+| rex field=_raw "\bproto=\"?(?<fg_proto>[^\s\"]+)"
+| rex field=_raw "\bpolicyid=\"?(?<fg_policyid>[^\s\"]+)"
+| where (sourcetype="fortigate_utm" AND fg_subtype="ips") OR sourcetype="fortigate_traffic"
+| eval ips_event=if(sourcetype="fortigate_utm",1,0), traffic_event=if(sourcetype="fortigate_traffic",1,0), ips_action=if(ips_event=1,fg_action,null()), traffic_utm_action=if(traffic_event=1,fg_utmaction,null()), effective_dst=if(fg_trandisp="dnat",fg_tranip,fg_dstip), effective_port=if(fg_trandisp="dnat",fg_tranport,fg_dstport)
+| stats sum(ips_event) as ips_events sum(traffic_event) as traffic_events values(ips_action) as ips_actions values(traffic_utm_action) as traffic_utm_actions values(fg_attack) as signatures min(_time) as first_record max(_time) as last_record by fg_devid fg_vd fg_sessionid fg_srcip fg_srcport fg_proto fg_policyid effective_dst effective_port
+| where ips_events>0
+| eval review_reason=case(traffic_events=0,"missing traffic summary",mvfind(ips_actions,"^dropped$")>=0 AND isnull(mvfind(traffic_utm_actions,"^block$")),"control outcome review",true(),"correlation candidate")
+| where review_reason!="correlation candidate"

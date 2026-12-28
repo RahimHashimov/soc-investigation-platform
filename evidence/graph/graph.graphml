@@ -1,0 +1,4091 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d10" for="edge" attr.name="control_outcome" attr.type="string"/>
+<key id="d9" for="edge" attr.name="basis" attr.type="string"/>
+<key id="d8" for="edge" attr.name="evidence" attr.type="string"/>
+<key id="d7" for="edge" attr.name="relationship" attr.type="string"/>
+<key id="d6" for="node" attr.name="in_scope" attr.type="boolean"/>
+<key id="d5" for="node" attr.name="event_type" attr.type="string"/>
+<key id="d4" for="node" attr.name="source" attr.type="string"/>
+<key id="d3" for="node" attr.name="time" attr.type="string"/>
+<key id="d2" for="node" attr.name="target" attr.type="boolean"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="kind" attr.type="string"/>
+<graph edgedefault="directed"><node id="asset:DMZ-WEB-01">
+  <data key="d0">asset</data>
+  <data key="d1">DMZ-WEB-01</data>
+  <data key="d2">True</data>
+</node>
+<node id="event:utm:0001">
+  <data key="d0">event</data>
+  <data key="d1">utm:0001</data>
+  <data key="d3">2026-12-23T20:29:26+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-13">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-13</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0002">
+  <data key="d0">event</data>
+  <data key="d1">utm:0002</data>
+  <data key="d3">2026-12-23T20:35:56+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-07">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-07</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0003">
+  <data key="d0">event</data>
+  <data key="d1">utm:0003</data>
+  <data key="d3">2026-12-23T20:44:54+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="asset:LAN-01">
+  <data key="d0">asset</data>
+  <data key="d1">LAN-01</data>
+  <data key="d2">False</data>
+</node>
+<node id="asset:EXTERNAL-29">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-29</data>
+  <data key="d2">False</data>
+</node>
+<node id="dns:DOMAIN-001">
+  <data key="d0">dns_alias</data>
+  <data key="d1">DOMAIN-001</data>
+</node>
+<node id="event:utm:0004">
+  <data key="d0">event</data>
+  <data key="d1">utm:0004</data>
+  <data key="d3">2026-12-23T21:45:48+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0005">
+  <data key="d0">event</data>
+  <data key="d1">utm:0005</data>
+  <data key="d3">2026-12-23T21:53:28+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0006">
+  <data key="d0">event</data>
+  <data key="d1">utm:0006</data>
+  <data key="d3">2026-12-23T22:14:50+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-24">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-24</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0007">
+  <data key="d0">event</data>
+  <data key="d1">utm:0007</data>
+  <data key="d3">2026-12-23T22:24:02+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-14">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-14</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0008">
+  <data key="d0">event</data>
+  <data key="d1">utm:0008</data>
+  <data key="d3">2026-12-23T22:34:42+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-23">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-23</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0009">
+  <data key="d0">event</data>
+  <data key="d1">utm:0009</data>
+  <data key="d3">2026-12-23T22:46:02+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0010">
+  <data key="d0">event</data>
+  <data key="d1">utm:0010</data>
+  <data key="d3">2026-12-23T22:55:29+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0011">
+  <data key="d0">event</data>
+  <data key="d1">utm:0011</data>
+  <data key="d3">2026-12-23T23:05:35+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-04">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-04</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0012">
+  <data key="d0">event</data>
+  <data key="d1">utm:0012</data>
+  <data key="d3">2026-12-23T23:11:41+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-09">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-09</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0013">
+  <data key="d0">event</data>
+  <data key="d1">utm:0013</data>
+  <data key="d3">2026-12-23T23:20:49+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-12">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-12</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0014">
+  <data key="d0">event</data>
+  <data key="d1">utm:0014</data>
+  <data key="d3">2026-12-23T23:21:04+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0015">
+  <data key="d0">event</data>
+  <data key="d1">utm:0015</data>
+  <data key="d3">2026-12-23T23:46:19+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0016">
+  <data key="d0">event</data>
+  <data key="d1">utm:0016</data>
+  <data key="d3">2026-12-23T23:57:32+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0017">
+  <data key="d0">event</data>
+  <data key="d1">utm:0017</data>
+  <data key="d3">2026-12-24T00:19:08+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-18">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-18</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0018">
+  <data key="d0">event</data>
+  <data key="d1">utm:0018</data>
+  <data key="d3">2026-12-24T00:46:33+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0019">
+  <data key="d0">event</data>
+  <data key="d1">utm:0019</data>
+  <data key="d3">2026-12-24T00:59:33+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0020">
+  <data key="d0">event</data>
+  <data key="d1">utm:0020</data>
+  <data key="d3">2026-12-24T01:46:49+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0021">
+  <data key="d0">event</data>
+  <data key="d1">utm:0021</data>
+  <data key="d3">2026-12-24T02:13:42+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-31">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-31</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0022">
+  <data key="d0">event</data>
+  <data key="d1">utm:0022</data>
+  <data key="d3">2026-12-24T02:47:05+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0023">
+  <data key="d0">event</data>
+  <data key="d1">utm:0023</data>
+  <data key="d3">2026-12-24T02:56:44+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-05">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-05</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0024">
+  <data key="d0">event</data>
+  <data key="d1">utm:0024</data>
+  <data key="d3">2026-12-24T03:02:45+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-19">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-19</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0025">
+  <data key="d0">event</data>
+  <data key="d1">utm:0025</data>
+  <data key="d3">2026-12-24T03:03:37+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0026">
+  <data key="d0">event</data>
+  <data key="d1">utm:0026</data>
+  <data key="d3">2026-12-24T03:20:08+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-17">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-17</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0027">
+  <data key="d0">event</data>
+  <data key="d1">utm:0027</data>
+  <data key="d3">2026-12-24T03:47:20+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0028">
+  <data key="d0">event</data>
+  <data key="d1">utm:0028</data>
+  <data key="d3">2026-12-24T04:05:39+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0029">
+  <data key="d0">event</data>
+  <data key="d1">utm:0029</data>
+  <data key="d3">2026-12-24T04:36:48+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-28">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-28</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0030">
+  <data key="d0">event</data>
+  <data key="d1">utm:0030</data>
+  <data key="d3">2026-12-24T04:47:37+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0031">
+  <data key="d0">event</data>
+  <data key="d1">utm:0031</data>
+  <data key="d3">2026-12-24T05:07:41+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0032">
+  <data key="d0">event</data>
+  <data key="d1">utm:0032</data>
+  <data key="d3">2026-12-24T05:47:52+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0033">
+  <data key="d0">event</data>
+  <data key="d1">utm:0033</data>
+  <data key="d3">2026-12-24T05:51:23+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-08">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-08</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0034">
+  <data key="d0">event</data>
+  <data key="d1">utm:0034</data>
+  <data key="d3">2026-12-24T05:54:34+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-02">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-02</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0035">
+  <data key="d0">event</data>
+  <data key="d1">utm:0035</data>
+  <data key="d3">2026-12-24T06:03:09+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0036">
+  <data key="d0">event</data>
+  <data key="d1">utm:0036</data>
+  <data key="d3">2026-12-24T06:13:02+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-15">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-15</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0037">
+  <data key="d0">event</data>
+  <data key="d1">utm:0037</data>
+  <data key="d3">2026-12-24T06:38:19+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-27">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-27</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0038">
+  <data key="d0">event</data>
+  <data key="d1">utm:0038</data>
+  <data key="d3">2026-12-24T06:48:07+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0039">
+  <data key="d0">event</data>
+  <data key="d1">utm:0039</data>
+  <data key="d3">2026-12-24T06:50:23+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-40">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-40</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0040">
+  <data key="d0">event</data>
+  <data key="d1">utm:0040</data>
+  <data key="d3">2026-12-24T06:58:44+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-21">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-21</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0041">
+  <data key="d0">event</data>
+  <data key="d1">utm:0041</data>
+  <data key="d3">2026-12-24T07:00:21+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-01">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-01</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0042">
+  <data key="d0">event</data>
+  <data key="d1">utm:0042</data>
+  <data key="d3">2026-12-24T07:05:11+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0043">
+  <data key="d0">event</data>
+  <data key="d1">utm:0043</data>
+  <data key="d3">2026-12-24T07:48:24+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0044">
+  <data key="d0">event</data>
+  <data key="d1">utm:0044</data>
+  <data key="d3">2026-12-24T08:07:13+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0045">
+  <data key="d0">event</data>
+  <data key="d1">utm:0045</data>
+  <data key="d3">2026-12-24T08:23:34+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0046">
+  <data key="d0">event</data>
+  <data key="d1">utm:0046</data>
+  <data key="d3">2026-12-24T08:48:39+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0047">
+  <data key="d0">event</data>
+  <data key="d1">utm:0047</data>
+  <data key="d3">2026-12-24T08:51:17+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0048">
+  <data key="d0">event</data>
+  <data key="d1">utm:0048</data>
+  <data key="d3">2026-12-24T08:52:48+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-20">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-20</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0049">
+  <data key="d0">event</data>
+  <data key="d1">utm:0049</data>
+  <data key="d3">2026-12-24T09:08:13+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0050">
+  <data key="d0">event</data>
+  <data key="d1">utm:0050</data>
+  <data key="d3">2026-12-24T09:09:14+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0051">
+  <data key="d0">event</data>
+  <data key="d1">utm:0051</data>
+  <data key="d3">2026-12-24T09:14:11+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-03">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-03</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0052">
+  <data key="d0">event</data>
+  <data key="d1">utm:0052</data>
+  <data key="d3">2026-12-24T09:15:48+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0053">
+  <data key="d0">event</data>
+  <data key="d1">utm:0053</data>
+  <data key="d3">2026-12-24T09:24:14+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-10">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-10</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0054">
+  <data key="d0">event</data>
+  <data key="d1">utm:0054</data>
+  <data key="d3">2026-12-24T09:32:31+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-35">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-35</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0055">
+  <data key="d0">event</data>
+  <data key="d1">utm:0055</data>
+  <data key="d3">2026-12-24T09:33:03+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0056">
+  <data key="d0">event</data>
+  <data key="d1">utm:0056</data>
+  <data key="d3">2026-12-24T09:33:40+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-36">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-36</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0057">
+  <data key="d0">event</data>
+  <data key="d1">utm:0057</data>
+  <data key="d3">2026-12-24T09:34:21+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0058">
+  <data key="d0">event</data>
+  <data key="d1">utm:0058</data>
+  <data key="d3">2026-12-24T09:34:31+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-33">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-33</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0059">
+  <data key="d0">event</data>
+  <data key="d1">utm:0059</data>
+  <data key="d3">2026-12-24T09:35:09+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0060">
+  <data key="d0">event</data>
+  <data key="d1">utm:0060</data>
+  <data key="d3">2026-12-24T09:48:54+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0061">
+  <data key="d0">event</data>
+  <data key="d1">utm:0061</data>
+  <data key="d3">2026-12-24T10:11:16+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0062">
+  <data key="d0">event</data>
+  <data key="d1">utm:0062</data>
+  <data key="d3">2026-12-24T10:17:50+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="asset:EXTERNAL-30">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-30</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0063">
+  <data key="d0">event</data>
+  <data key="d1">utm:0063</data>
+  <data key="d3">2026-12-24T10:30:28+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="dns:DOMAIN-002">
+  <data key="d0">dns_alias</data>
+  <data key="d1">DOMAIN-002</data>
+</node>
+<node id="event:utm:0064">
+  <data key="d0">event</data>
+  <data key="d1">utm:0064</data>
+  <data key="d3">2026-12-24T10:30:28+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0065">
+  <data key="d0">event</data>
+  <data key="d1">utm:0065</data>
+  <data key="d3">2026-12-24T10:30:31+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="dns:DOMAIN-003">
+  <data key="d0">dns_alias</data>
+  <data key="d1">DOMAIN-003</data>
+</node>
+<node id="event:utm:0066">
+  <data key="d0">event</data>
+  <data key="d1">utm:0066</data>
+  <data key="d3">2026-12-24T10:32:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="dns:DOMAIN-004">
+  <data key="d0">dns_alias</data>
+  <data key="d1">DOMAIN-004</data>
+</node>
+<node id="event:utm:0067">
+  <data key="d0">event</data>
+  <data key="d1">utm:0067</data>
+  <data key="d3">2026-12-24T10:33:41+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0068">
+  <data key="d0">event</data>
+  <data key="d1">utm:0068</data>
+  <data key="d3">2026-12-24T10:42:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0069">
+  <data key="d0">event</data>
+  <data key="d1">utm:0069</data>
+  <data key="d3">2026-12-24T10:47:24+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-41">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-41</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0070">
+  <data key="d0">event</data>
+  <data key="d1">utm:0070</data>
+  <data key="d3">2026-12-24T10:49:09+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0071">
+  <data key="d0">event</data>
+  <data key="d1">utm:0071</data>
+  <data key="d3">2026-12-24T10:52:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0072">
+  <data key="d0">event</data>
+  <data key="d1">utm:0072</data>
+  <data key="d3">2026-12-24T11:04:24+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-42">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-42</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0073">
+  <data key="d0">event</data>
+  <data key="d1">utm:0073</data>
+  <data key="d3">2026-12-24T11:13:19+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0074">
+  <data key="d0">event</data>
+  <data key="d1">utm:0074</data>
+  <data key="d3">2026-12-24T11:19:52+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0075">
+  <data key="d0">event</data>
+  <data key="d1">utm:0075</data>
+  <data key="d3">2026-12-24T11:34:40+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-06">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-06</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0076">
+  <data key="d0">event</data>
+  <data key="d1">utm:0076</data>
+  <data key="d3">2026-12-24T11:49:24+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0077">
+  <data key="d0">event</data>
+  <data key="d1">utm:0077</data>
+  <data key="d3">2026-12-24T12:01:13+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-25">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-25</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0078">
+  <data key="d0">event</data>
+  <data key="d1">utm:0078</data>
+  <data key="d3">2026-12-24T12:02:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0079">
+  <data key="d0">event</data>
+  <data key="d1">utm:0079</data>
+  <data key="d3">2026-12-24T12:08:49+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-32">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-32</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0080">
+  <data key="d0">event</data>
+  <data key="d1">utm:0080</data>
+  <data key="d3">2026-12-24T12:12:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0081">
+  <data key="d0">event</data>
+  <data key="d1">utm:0081</data>
+  <data key="d3">2026-12-24T12:22:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0082">
+  <data key="d0">event</data>
+  <data key="d1">utm:0082</data>
+  <data key="d3">2026-12-24T12:32:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0083">
+  <data key="d0">event</data>
+  <data key="d1">utm:0083</data>
+  <data key="d3">2026-12-24T12:42:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0084">
+  <data key="d0">event</data>
+  <data key="d1">utm:0084</data>
+  <data key="d3">2026-12-24T12:49:38+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0085">
+  <data key="d0">event</data>
+  <data key="d1">utm:0085</data>
+  <data key="d3">2026-12-24T12:52:15+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0086">
+  <data key="d0">event</data>
+  <data key="d1">utm:0086</data>
+  <data key="d3">2026-12-24T13:03:17+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0087">
+  <data key="d0">event</data>
+  <data key="d1">utm:0087</data>
+  <data key="d3">2026-12-24T13:17:22+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0088">
+  <data key="d0">event</data>
+  <data key="d1">utm:0088</data>
+  <data key="d3">2026-12-24T13:38:58+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0089">
+  <data key="d0">event</data>
+  <data key="d1">utm:0089</data>
+  <data key="d3">2026-12-24T13:49:54+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0090">
+  <data key="d0">event</data>
+  <data key="d1">utm:0090</data>
+  <data key="d3">2026-12-24T14:05:18+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-26">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-26</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0091">
+  <data key="d0">event</data>
+  <data key="d1">utm:0091</data>
+  <data key="d3">2026-12-24T14:19:24+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0092">
+  <data key="d0">event</data>
+  <data key="d1">utm:0092</data>
+  <data key="d3">2026-12-24T14:50:10+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0093">
+  <data key="d0">event</data>
+  <data key="d1">utm:0093</data>
+  <data key="d3">2026-12-24T15:21:26+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0094">
+  <data key="d0">event</data>
+  <data key="d1">utm:0094</data>
+  <data key="d3">2026-12-24T15:48:44+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0095">
+  <data key="d0">event</data>
+  <data key="d1">utm:0095</data>
+  <data key="d3">2026-12-24T16:14:01+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-22">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-22</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0096">
+  <data key="d0">event</data>
+  <data key="d1">utm:0096</data>
+  <data key="d3">2026-12-24T16:23:27+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0097">
+  <data key="d0">event</data>
+  <data key="d1">utm:0097</data>
+  <data key="d3">2026-12-24T16:46:57+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-16">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-16</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0098">
+  <data key="d0">event</data>
+  <data key="d1">utm:0098</data>
+  <data key="d3">2026-12-24T16:50:40+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0099">
+  <data key="d0">event</data>
+  <data key="d1">utm:0099</data>
+  <data key="d3">2026-12-24T17:15:37+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-11">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-11</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0100">
+  <data key="d0">event</data>
+  <data key="d1">utm:0100</data>
+  <data key="d3">2026-12-24T17:25:30+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0101">
+  <data key="d0">event</data>
+  <data key="d1">utm:0101</data>
+  <data key="d3">2026-12-24T17:50:57+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0102">
+  <data key="d0">event</data>
+  <data key="d1">utm:0102</data>
+  <data key="d3">2026-12-24T18:27:31+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0103">
+  <data key="d0">event</data>
+  <data key="d1">utm:0103</data>
+  <data key="d3">2026-12-24T18:28:49+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0104">
+  <data key="d0">event</data>
+  <data key="d1">utm:0104</data>
+  <data key="d3">2026-12-24T18:51:12+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0105">
+  <data key="d0">event</data>
+  <data key="d1">utm:0105</data>
+  <data key="d3">2026-12-24T18:51:58+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0106">
+  <data key="d0">event</data>
+  <data key="d1">utm:0106</data>
+  <data key="d3">2026-12-24T19:29:33+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0107">
+  <data key="d0">event</data>
+  <data key="d1">utm:0107</data>
+  <data key="d3">2026-12-24T19:32:01+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-34">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-34</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0108">
+  <data key="d0">event</data>
+  <data key="d1">utm:0108</data>
+  <data key="d3">2026-12-24T19:32:42+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0109">
+  <data key="d0">event</data>
+  <data key="d1">utm:0109</data>
+  <data key="d3">2026-12-24T19:33:08+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-39">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-39</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0110">
+  <data key="d0">event</data>
+  <data key="d1">utm:0110</data>
+  <data key="d3">2026-12-24T19:33:47+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0111">
+  <data key="d0">event</data>
+  <data key="d1">utm:0111</data>
+  <data key="d3">2026-12-24T19:33:51+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-37">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-37</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0112">
+  <data key="d0">event</data>
+  <data key="d1">utm:0112</data>
+  <data key="d3">2026-12-24T19:34:25+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:utm:0113">
+  <data key="d0">event</data>
+  <data key="d1">utm:0113</data>
+  <data key="d3">2026-12-24T19:51:28+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/dns</data>
+  <data key="d6">False</data>
+</node>
+<node id="event:utm:0114">
+  <data key="d0">event</data>
+  <data key="d1">utm:0114</data>
+  <data key="d3">2026-12-24T20:14:07+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:EXTERNAL-38">
+  <data key="d0">asset</data>
+  <data key="d1">EXTERNAL-38</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:utm:0115">
+  <data key="d0">event</data>
+  <data key="d1">utm:0115</data>
+  <data key="d3">2026-12-24T20:14:44+00:00</data>
+  <data key="d4">utm</data>
+  <data key="d5">utm/ips</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0001">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0001</data>
+  <data key="d3">2026-12-23T20:31:34+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:VIP-01">
+  <data key="d0">asset</data>
+  <data key="d1">VIP-01</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:inbound:0002">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0002</data>
+  <data key="d3">2026-12-23T20:38:16+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0003">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0003</data>
+  <data key="d3">2026-12-23T22:16:53+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0004">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0004</data>
+  <data key="d3">2026-12-23T22:26:07+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0005">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0005</data>
+  <data key="d3">2026-12-23T22:36:44+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0006">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0006</data>
+  <data key="d3">2026-12-23T23:07:46+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0007">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0007</data>
+  <data key="d3">2026-12-23T23:13:55+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0008">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0008</data>
+  <data key="d3">2026-12-23T23:23:11+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0009">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0009</data>
+  <data key="d3">2026-12-23T23:23:26+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0010">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0010</data>
+  <data key="d3">2026-12-24T00:21:36+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0011">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0011</data>
+  <data key="d3">2026-12-24T02:13:56+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0012">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0012</data>
+  <data key="d3">2026-12-24T02:57:47+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0013">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0013</data>
+  <data key="d3">2026-12-24T03:04:52+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0014">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0014</data>
+  <data key="d3">2026-12-24T03:22:32+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0015">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0015</data>
+  <data key="d3">2026-12-24T04:39:09+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0016">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0016</data>
+  <data key="d3">2026-12-24T05:53:37+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0017">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0017</data>
+  <data key="d3">2026-12-24T05:56:46+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0018">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0018</data>
+  <data key="d3">2026-12-24T06:15:09+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0019">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0019</data>
+  <data key="d3">2026-12-24T06:40:35+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0020">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0020</data>
+  <data key="d3">2026-12-24T06:52:25+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0021">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0021</data>
+  <data key="d3">2026-12-24T07:00:46+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0022">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0022</data>
+  <data key="d3">2026-12-24T07:02:40+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0023">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0023</data>
+  <data key="d3">2026-12-24T08:25:39+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0024">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0024</data>
+  <data key="d3">2026-12-24T08:53:19+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0025">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0025</data>
+  <data key="d3">2026-12-24T08:55:07+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0026">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0026</data>
+  <data key="d3">2026-12-24T09:10:19+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0027">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0027</data>
+  <data key="d3">2026-12-24T09:16:16+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0028">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0028</data>
+  <data key="d3">2026-12-24T09:25:16+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0029">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0029</data>
+  <data key="d3">2026-12-24T09:34:47+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0030">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0030</data>
+  <data key="d3">2026-12-24T09:35:18+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0031">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0031</data>
+  <data key="d3">2026-12-24T09:35:58+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0032">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0032</data>
+  <data key="d3">2026-12-24T09:36:40+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0033">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0033</data>
+  <data key="d3">2026-12-24T09:36:46+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0034">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0034</data>
+  <data key="d3">2026-12-24T09:37:23+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0035">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0035</data>
+  <data key="d3">2026-12-24T10:35:48+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0036">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0036</data>
+  <data key="d3">2026-12-24T10:49:26+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0037">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0037</data>
+  <data key="d3">2026-12-24T11:06:48+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0038">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0038</data>
+  <data key="d3">2026-12-24T11:37:01+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0039">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0039</data>
+  <data key="d3">2026-12-24T12:03:15+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0040">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0040</data>
+  <data key="d3">2026-12-24T12:09:51+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0041">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0041</data>
+  <data key="d3">2026-12-24T13:05:23+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0042">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0042</data>
+  <data key="d3">2026-12-24T13:41:15+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0043">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0043</data>
+  <data key="d3">2026-12-24T14:07:19+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0044">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0044</data>
+  <data key="d3">2026-12-24T15:51:12+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0045">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0045</data>
+  <data key="d3">2026-12-24T16:16:04+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0046">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0046</data>
+  <data key="d3">2026-12-24T16:49:20+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0047">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0047</data>
+  <data key="d3">2026-12-24T17:17:47+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0048">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0048</data>
+  <data key="d3">2026-12-24T18:30:56+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0049">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0049</data>
+  <data key="d3">2026-12-24T18:54:05+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0050">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0050</data>
+  <data key="d3">2026-12-24T19:34:13+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0051">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0051</data>
+  <data key="d3">2026-12-24T19:34:55+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0052">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0052</data>
+  <data key="d3">2026-12-24T19:35:17+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0053">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0053</data>
+  <data key="d3">2026-12-24T19:36:06+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0054">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0054</data>
+  <data key="d3">2026-12-24T19:36:12+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0055">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0055</data>
+  <data key="d3">2026-12-24T19:36:35+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:inbound:0056">
+  <data key="d0">event</data>
+  <data key="d1">inbound:0056</data>
+  <data key="d3">2026-12-24T20:16:26+00:00</data>
+  <data key="d4">inbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0001">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0001</data>
+  <data key="d3">2026-12-23T20:30:31+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="asset:LAN-02">
+  <data key="d0">asset</data>
+  <data key="d1">LAN-02</data>
+  <data key="d2">False</data>
+</node>
+<node id="event:outbound:0002">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0002</data>
+  <data key="d3">2026-12-23T20:30:37+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0003">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0003</data>
+  <data key="d3">2026-12-23T20:35:41+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0004">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0004</data>
+  <data key="d3">2026-12-23T20:35:47+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0005">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0005</data>
+  <data key="d3">2026-12-23T20:56:24+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0006">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0006</data>
+  <data key="d3">2026-12-23T20:56:30+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0007">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0007</data>
+  <data key="d3">2026-12-24T05:38:11+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0008">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0008</data>
+  <data key="d3">2026-12-24T05:38:30+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0009">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0009</data>
+  <data key="d3">2026-12-24T05:41:59+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0010">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0010</data>
+  <data key="d3">2026-12-24T05:42:18+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0011">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0011</data>
+  <data key="d3">2026-12-24T10:23:08+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0012">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0012</data>
+  <data key="d3">2026-12-24T10:23:14+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0013">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0013</data>
+  <data key="d3">2026-12-24T14:25:46+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0014">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0014</data>
+  <data key="d3">2026-12-24T14:25:52+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0015">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0015</data>
+  <data key="d3">2026-12-24T14:49:21+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0016">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0016</data>
+  <data key="d3">2026-12-24T14:49:43+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0017">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0017</data>
+  <data key="d3">2026-12-24T15:44:21+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0018">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0018</data>
+  <data key="d3">2026-12-24T15:46:30+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<node id="event:outbound:0019">
+  <data key="d0">event</data>
+  <data key="d1">outbound:0019</data>
+  <data key="d3">2026-12-24T15:46:49+00:00</data>
+  <data key="d4">outbound</data>
+  <data key="d5">traffic/forward</data>
+  <data key="d6">True</data>
+</node>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0001" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0001</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0002" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0002</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0003" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0003</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0004" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0004</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0005" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0005</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0006" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0006</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0007" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0007</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0008" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0008</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0009" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0009</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0010" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0010</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0011" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0011</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0012" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0012</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0013" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0013</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0014" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0014</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0015" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0015</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0016" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0016</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0017" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0017</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0018" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0018</data>
+</edge>
+<edge source="asset:DMZ-WEB-01" target="event:outbound:0019" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">outbound:0019</data>
+</edge>
+<edge source="event:utm:0001" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0001</data>
+</edge>
+<edge source="event:utm:0001" target="event:inbound:0001" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0001|inbound:0001</data>
+</edge>
+<edge source="asset:EXTERNAL-13" target="event:utm:0001" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0001</data>
+</edge>
+<edge source="asset:EXTERNAL-13" target="event:utm:0049" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0049</data>
+</edge>
+<edge source="asset:EXTERNAL-13" target="event:inbound:0001" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0001</data>
+</edge>
+<edge source="asset:EXTERNAL-13" target="event:inbound:0026" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0026</data>
+</edge>
+<edge source="event:utm:0002" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0002</data>
+</edge>
+<edge source="event:utm:0002" target="event:inbound:0002" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0002|inbound:0002</data>
+</edge>
+<edge source="asset:EXTERNAL-07" target="event:utm:0002" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0002</data>
+</edge>
+<edge source="asset:EXTERNAL-07" target="event:inbound:0002" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0002</data>
+</edge>
+<edge source="event:utm:0003" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0003</data>
+</edge>
+<edge source="event:utm:0003" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0003</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0003" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0003</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0004" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0004</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0005" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0005</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0009" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0009</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0010" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0010</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0015" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0015</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0016" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0016</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0018" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0018</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0019" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0019</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0020" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0020</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0022" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0022</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0025" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0025</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0027" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0027</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0028" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0028</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0030" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0030</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0031" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0031</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0032" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0032</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0035" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0035</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0038" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0038</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0042" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0042</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0043" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0043</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0044" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0044</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0046" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0046</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0050" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0050</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0052" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0052</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0060" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0060</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0061" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0061</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0062" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0062</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0063" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0063</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0064" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0064</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0065" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0065</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0066" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0066</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0068" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0068</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0070" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0070</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0071" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0071</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0073" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0073</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0074" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0074</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0076" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0076</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0078" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0078</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0080" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0080</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0081" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0081</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0082" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0082</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0083" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0083</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0084" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0084</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0085" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0085</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0087" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0087</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0089" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0089</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0091" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0091</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0092" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0092</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0093" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0093</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0096" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0096</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0098" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0098</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0100" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0100</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0101" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0101</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0102" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0102</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0104" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0104</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0106" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0106</data>
+</edge>
+<edge source="asset:LAN-01" target="event:utm:0113" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0113</data>
+</edge>
+<edge source="event:utm:0004" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0004</data>
+</edge>
+<edge source="event:utm:0004" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0004</data>
+</edge>
+<edge source="event:utm:0005" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0005</data>
+</edge>
+<edge source="event:utm:0005" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0005</data>
+</edge>
+<edge source="event:utm:0006" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0006</data>
+</edge>
+<edge source="event:utm:0006" target="event:inbound:0003" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0006|inbound:0003</data>
+</edge>
+<edge source="asset:EXTERNAL-24" target="event:utm:0006" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0006</data>
+</edge>
+<edge source="asset:EXTERNAL-24" target="event:inbound:0003" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0003</data>
+</edge>
+<edge source="event:utm:0007" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0007</data>
+</edge>
+<edge source="event:utm:0007" target="event:inbound:0004" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0007|inbound:0004</data>
+</edge>
+<edge source="asset:EXTERNAL-14" target="event:utm:0007" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0007</data>
+</edge>
+<edge source="asset:EXTERNAL-14" target="event:utm:0045" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0045</data>
+</edge>
+<edge source="asset:EXTERNAL-14" target="event:inbound:0004" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0004</data>
+</edge>
+<edge source="asset:EXTERNAL-14" target="event:inbound:0023" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0023</data>
+</edge>
+<edge source="event:utm:0008" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0008</data>
+</edge>
+<edge source="event:utm:0008" target="event:inbound:0005" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0008|inbound:0005</data>
+</edge>
+<edge source="asset:EXTERNAL-23" target="event:utm:0008" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0008</data>
+</edge>
+<edge source="asset:EXTERNAL-23" target="event:inbound:0005" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0005</data>
+</edge>
+<edge source="event:utm:0009" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0009</data>
+</edge>
+<edge source="event:utm:0009" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0009</data>
+</edge>
+<edge source="event:utm:0010" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0010</data>
+</edge>
+<edge source="event:utm:0010" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0010</data>
+</edge>
+<edge source="event:utm:0011" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0011</data>
+</edge>
+<edge source="event:utm:0011" target="event:inbound:0006" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0011|inbound:0006</data>
+</edge>
+<edge source="asset:EXTERNAL-04" target="event:utm:0011" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0011</data>
+</edge>
+<edge source="asset:EXTERNAL-04" target="event:utm:0103" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0103</data>
+</edge>
+<edge source="asset:EXTERNAL-04" target="event:inbound:0006" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0006</data>
+</edge>
+<edge source="asset:EXTERNAL-04" target="event:inbound:0048" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0048</data>
+</edge>
+<edge source="event:utm:0012" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0012</data>
+</edge>
+<edge source="event:utm:0012" target="event:inbound:0007" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0012|inbound:0007</data>
+</edge>
+<edge source="asset:EXTERNAL-09" target="event:utm:0012" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0012</data>
+</edge>
+<edge source="asset:EXTERNAL-09" target="event:inbound:0007" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0007</data>
+</edge>
+<edge source="event:utm:0013" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0013</data>
+</edge>
+<edge source="event:utm:0013" target="event:inbound:0008" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0013|inbound:0008</data>
+</edge>
+<edge source="asset:EXTERNAL-12" target="event:utm:0013" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0013</data>
+</edge>
+<edge source="asset:EXTERNAL-12" target="event:utm:0014" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0014</data>
+</edge>
+<edge source="asset:EXTERNAL-12" target="event:inbound:0008" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0008</data>
+</edge>
+<edge source="asset:EXTERNAL-12" target="event:inbound:0009" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0009</data>
+</edge>
+<edge source="event:utm:0014" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0014</data>
+</edge>
+<edge source="event:utm:0014" target="event:inbound:0009" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0014|inbound:0009</data>
+</edge>
+<edge source="event:utm:0015" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0015</data>
+</edge>
+<edge source="event:utm:0015" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0015</data>
+</edge>
+<edge source="event:utm:0016" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0016</data>
+</edge>
+<edge source="event:utm:0016" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0016</data>
+</edge>
+<edge source="event:utm:0017" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0017</data>
+</edge>
+<edge source="event:utm:0017" target="event:inbound:0010" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0017|inbound:0010</data>
+</edge>
+<edge source="asset:EXTERNAL-18" target="event:utm:0017" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0017</data>
+</edge>
+<edge source="asset:EXTERNAL-18" target="event:inbound:0010" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0010</data>
+</edge>
+<edge source="event:utm:0018" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0018</data>
+</edge>
+<edge source="event:utm:0018" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0018</data>
+</edge>
+<edge source="event:utm:0019" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0019</data>
+</edge>
+<edge source="event:utm:0019" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0019</data>
+</edge>
+<edge source="event:utm:0020" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0020</data>
+</edge>
+<edge source="event:utm:0020" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0020</data>
+</edge>
+<edge source="event:utm:0021" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0021</data>
+</edge>
+<edge source="event:utm:0021" target="event:inbound:0011" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0021|inbound:0011</data>
+</edge>
+<edge source="asset:EXTERNAL-31" target="event:utm:0021" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0021</data>
+</edge>
+<edge source="asset:EXTERNAL-31" target="event:inbound:0011" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0011</data>
+</edge>
+<edge source="event:utm:0022" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0022</data>
+</edge>
+<edge source="event:utm:0022" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0022</data>
+</edge>
+<edge source="event:utm:0023" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0023</data>
+</edge>
+<edge source="event:utm:0023" target="event:inbound:0012" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0023|inbound:0012</data>
+</edge>
+<edge source="asset:EXTERNAL-05" target="event:utm:0023" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0023</data>
+</edge>
+<edge source="asset:EXTERNAL-05" target="event:inbound:0012" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0012</data>
+</edge>
+<edge source="event:utm:0024" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0024</data>
+</edge>
+<edge source="event:utm:0024" target="event:inbound:0013" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0024|inbound:0013</data>
+</edge>
+<edge source="asset:EXTERNAL-19" target="event:utm:0024" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0024</data>
+</edge>
+<edge source="asset:EXTERNAL-19" target="event:inbound:0013" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0013</data>
+</edge>
+<edge source="event:utm:0025" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0025</data>
+</edge>
+<edge source="event:utm:0025" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0025</data>
+</edge>
+<edge source="event:utm:0026" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0026</data>
+</edge>
+<edge source="event:utm:0026" target="event:inbound:0014" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0026|inbound:0014</data>
+</edge>
+<edge source="asset:EXTERNAL-17" target="event:utm:0026" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0026</data>
+</edge>
+<edge source="asset:EXTERNAL-17" target="event:inbound:0014" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0014</data>
+</edge>
+<edge source="event:utm:0027" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0027</data>
+</edge>
+<edge source="event:utm:0027" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0027</data>
+</edge>
+<edge source="event:utm:0028" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0028</data>
+</edge>
+<edge source="event:utm:0028" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0028</data>
+</edge>
+<edge source="event:utm:0029" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0029</data>
+</edge>
+<edge source="event:utm:0029" target="event:inbound:0015" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0029|inbound:0015</data>
+</edge>
+<edge source="asset:EXTERNAL-28" target="event:utm:0029" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0029</data>
+</edge>
+<edge source="asset:EXTERNAL-28" target="event:inbound:0015" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0015</data>
+</edge>
+<edge source="event:utm:0030" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0030</data>
+</edge>
+<edge source="event:utm:0030" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0030</data>
+</edge>
+<edge source="event:utm:0031" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0031</data>
+</edge>
+<edge source="event:utm:0031" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0031</data>
+</edge>
+<edge source="event:utm:0032" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0032</data>
+</edge>
+<edge source="event:utm:0032" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0032</data>
+</edge>
+<edge source="event:utm:0033" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0033</data>
+</edge>
+<edge source="event:utm:0033" target="event:inbound:0016" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0033|inbound:0016</data>
+</edge>
+<edge source="asset:EXTERNAL-08" target="event:utm:0033" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0033</data>
+</edge>
+<edge source="asset:EXTERNAL-08" target="event:inbound:0016" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0016</data>
+</edge>
+<edge source="event:utm:0034" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0034</data>
+</edge>
+<edge source="event:utm:0034" target="event:inbound:0017" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0034|inbound:0017</data>
+</edge>
+<edge source="asset:EXTERNAL-02" target="event:utm:0034" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0034</data>
+</edge>
+<edge source="asset:EXTERNAL-02" target="event:inbound:0017" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0017</data>
+</edge>
+<edge source="event:utm:0035" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0035</data>
+</edge>
+<edge source="event:utm:0035" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0035</data>
+</edge>
+<edge source="event:utm:0036" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0036</data>
+</edge>
+<edge source="event:utm:0036" target="event:inbound:0018" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0036|inbound:0018</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:utm:0036" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0036</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:utm:0067" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0067</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:utm:0086" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0086</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:utm:0105" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0105</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:inbound:0018" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0018</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:inbound:0035" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0035</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:inbound:0041" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0041</data>
+</edge>
+<edge source="asset:EXTERNAL-15" target="event:inbound:0049" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0049</data>
+</edge>
+<edge source="event:utm:0037" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0037</data>
+</edge>
+<edge source="event:utm:0037" target="event:inbound:0019" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0037|inbound:0019</data>
+</edge>
+<edge source="asset:EXTERNAL-27" target="event:utm:0037" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0037</data>
+</edge>
+<edge source="asset:EXTERNAL-27" target="event:inbound:0019" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0019</data>
+</edge>
+<edge source="event:utm:0038" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0038</data>
+</edge>
+<edge source="event:utm:0038" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0038</data>
+</edge>
+<edge source="event:utm:0039" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0039</data>
+</edge>
+<edge source="event:utm:0039" target="event:inbound:0020" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0039|inbound:0020</data>
+</edge>
+<edge source="asset:EXTERNAL-40" target="event:utm:0039" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0039</data>
+</edge>
+<edge source="asset:EXTERNAL-40" target="event:utm:0047" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0047</data>
+</edge>
+<edge source="asset:EXTERNAL-40" target="event:inbound:0020" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0020</data>
+</edge>
+<edge source="asset:EXTERNAL-40" target="event:inbound:0024" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0024</data>
+</edge>
+<edge source="event:utm:0040" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0040</data>
+</edge>
+<edge source="event:utm:0040" target="event:inbound:0021" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0040|inbound:0021</data>
+</edge>
+<edge source="asset:EXTERNAL-21" target="event:utm:0040" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0040</data>
+</edge>
+<edge source="asset:EXTERNAL-21" target="event:inbound:0021" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0021</data>
+</edge>
+<edge source="event:utm:0041" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0041</data>
+</edge>
+<edge source="event:utm:0041" target="event:inbound:0022" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0041|inbound:0022</data>
+</edge>
+<edge source="asset:EXTERNAL-01" target="event:utm:0041" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0041</data>
+</edge>
+<edge source="asset:EXTERNAL-01" target="event:inbound:0022" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0022</data>
+</edge>
+<edge source="event:utm:0042" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0042</data>
+</edge>
+<edge source="event:utm:0042" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0042</data>
+</edge>
+<edge source="event:utm:0043" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0043</data>
+</edge>
+<edge source="event:utm:0043" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0043</data>
+</edge>
+<edge source="event:utm:0044" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0044</data>
+</edge>
+<edge source="event:utm:0044" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0044</data>
+</edge>
+<edge source="event:utm:0045" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0045</data>
+</edge>
+<edge source="event:utm:0045" target="event:inbound:0023" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0045|inbound:0023</data>
+</edge>
+<edge source="event:utm:0046" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0046</data>
+</edge>
+<edge source="event:utm:0046" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0046</data>
+</edge>
+<edge source="event:utm:0047" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0047</data>
+</edge>
+<edge source="event:utm:0047" target="event:inbound:0024" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0047|inbound:0024</data>
+</edge>
+<edge source="event:utm:0048" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0048</data>
+</edge>
+<edge source="event:utm:0048" target="event:inbound:0025" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0048|inbound:0025</data>
+</edge>
+<edge source="asset:EXTERNAL-20" target="event:utm:0048" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0048</data>
+</edge>
+<edge source="asset:EXTERNAL-20" target="event:inbound:0025" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0025</data>
+</edge>
+<edge source="event:utm:0049" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0049</data>
+</edge>
+<edge source="event:utm:0049" target="event:inbound:0026" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0049|inbound:0026</data>
+</edge>
+<edge source="event:utm:0050" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0050</data>
+</edge>
+<edge source="event:utm:0050" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0050</data>
+</edge>
+<edge source="event:utm:0051" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0051</data>
+</edge>
+<edge source="event:utm:0051" target="event:inbound:0027" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0051|inbound:0027</data>
+</edge>
+<edge source="asset:EXTERNAL-03" target="event:utm:0051" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0051</data>
+</edge>
+<edge source="asset:EXTERNAL-03" target="event:inbound:0027" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0027</data>
+</edge>
+<edge source="event:utm:0052" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0052</data>
+</edge>
+<edge source="event:utm:0052" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0052</data>
+</edge>
+<edge source="event:utm:0053" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0053</data>
+</edge>
+<edge source="event:utm:0053" target="event:inbound:0028" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0053|inbound:0028</data>
+</edge>
+<edge source="asset:EXTERNAL-10" target="event:utm:0053" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0053</data>
+</edge>
+<edge source="asset:EXTERNAL-10" target="event:inbound:0028" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0028</data>
+</edge>
+<edge source="event:utm:0054" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0054</data>
+</edge>
+<edge source="event:utm:0054" target="event:inbound:0029" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0054|inbound:0029</data>
+</edge>
+<edge source="asset:EXTERNAL-35" target="event:utm:0054" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0054</data>
+</edge>
+<edge source="asset:EXTERNAL-35" target="event:utm:0055" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0055</data>
+</edge>
+<edge source="asset:EXTERNAL-35" target="event:inbound:0029" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0029</data>
+</edge>
+<edge source="asset:EXTERNAL-35" target="event:inbound:0030" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0030</data>
+</edge>
+<edge source="event:utm:0055" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0055</data>
+</edge>
+<edge source="event:utm:0055" target="event:inbound:0030" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0055|inbound:0030</data>
+</edge>
+<edge source="event:utm:0056" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0056</data>
+</edge>
+<edge source="event:utm:0056" target="event:inbound:0031" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0056|inbound:0031</data>
+</edge>
+<edge source="asset:EXTERNAL-36" target="event:utm:0056" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0056</data>
+</edge>
+<edge source="asset:EXTERNAL-36" target="event:utm:0057" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0057</data>
+</edge>
+<edge source="asset:EXTERNAL-36" target="event:inbound:0031" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0031</data>
+</edge>
+<edge source="asset:EXTERNAL-36" target="event:inbound:0032" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0032</data>
+</edge>
+<edge source="event:utm:0057" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0057</data>
+</edge>
+<edge source="event:utm:0057" target="event:inbound:0032" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0057|inbound:0032</data>
+</edge>
+<edge source="event:utm:0058" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0058</data>
+</edge>
+<edge source="event:utm:0058" target="event:inbound:0033" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0058|inbound:0033</data>
+</edge>
+<edge source="asset:EXTERNAL-33" target="event:utm:0058" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0058</data>
+</edge>
+<edge source="asset:EXTERNAL-33" target="event:utm:0059" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0059</data>
+</edge>
+<edge source="asset:EXTERNAL-33" target="event:inbound:0033" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0033</data>
+</edge>
+<edge source="asset:EXTERNAL-33" target="event:inbound:0034" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0034</data>
+</edge>
+<edge source="event:utm:0059" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0059</data>
+</edge>
+<edge source="event:utm:0059" target="event:inbound:0034" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0059|inbound:0034</data>
+</edge>
+<edge source="event:utm:0060" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0060</data>
+</edge>
+<edge source="event:utm:0060" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0060</data>
+</edge>
+<edge source="event:utm:0061" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0061</data>
+</edge>
+<edge source="event:utm:0061" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0061</data>
+</edge>
+<edge source="event:utm:0062" target="asset:EXTERNAL-30" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0062</data>
+</edge>
+<edge source="event:utm:0062" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0062</data>
+</edge>
+<edge source="event:utm:0063" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0063</data>
+</edge>
+<edge source="event:utm:0063" target="dns:DOMAIN-002" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0063</data>
+</edge>
+<edge source="event:utm:0064" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0064</data>
+</edge>
+<edge source="event:utm:0064" target="dns:DOMAIN-002" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0064</data>
+</edge>
+<edge source="event:utm:0065" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0065</data>
+</edge>
+<edge source="event:utm:0065" target="dns:DOMAIN-003" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0065</data>
+</edge>
+<edge source="event:utm:0066" target="asset:EXTERNAL-30" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0066</data>
+</edge>
+<edge source="event:utm:0066" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0066</data>
+</edge>
+<edge source="event:utm:0067" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0067</data>
+</edge>
+<edge source="event:utm:0067" target="event:inbound:0035" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0067|inbound:0035</data>
+</edge>
+<edge source="event:utm:0068" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0068</data>
+</edge>
+<edge source="event:utm:0068" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0068</data>
+</edge>
+<edge source="event:utm:0069" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0069</data>
+</edge>
+<edge source="event:utm:0069" target="event:inbound:0036" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0069|inbound:0036</data>
+</edge>
+<edge source="asset:EXTERNAL-41" target="event:utm:0069" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0069</data>
+</edge>
+<edge source="asset:EXTERNAL-41" target="event:inbound:0036" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0036</data>
+</edge>
+<edge source="event:utm:0070" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0070</data>
+</edge>
+<edge source="event:utm:0070" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0070</data>
+</edge>
+<edge source="event:utm:0071" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0071</data>
+</edge>
+<edge source="event:utm:0071" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0071</data>
+</edge>
+<edge source="event:utm:0072" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0072</data>
+</edge>
+<edge source="event:utm:0072" target="event:inbound:0037" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0072|inbound:0037</data>
+</edge>
+<edge source="asset:EXTERNAL-42" target="event:utm:0072" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0072</data>
+</edge>
+<edge source="asset:EXTERNAL-42" target="event:utm:0094" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0094</data>
+</edge>
+<edge source="asset:EXTERNAL-42" target="event:inbound:0037" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0037</data>
+</edge>
+<edge source="asset:EXTERNAL-42" target="event:inbound:0044" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0044</data>
+</edge>
+<edge source="event:utm:0073" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0073</data>
+</edge>
+<edge source="event:utm:0073" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0073</data>
+</edge>
+<edge source="event:utm:0074" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0074</data>
+</edge>
+<edge source="event:utm:0074" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0074</data>
+</edge>
+<edge source="event:utm:0075" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0075</data>
+</edge>
+<edge source="event:utm:0075" target="event:inbound:0038" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0075|inbound:0038</data>
+</edge>
+<edge source="asset:EXTERNAL-06" target="event:utm:0075" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0075</data>
+</edge>
+<edge source="asset:EXTERNAL-06" target="event:utm:0088" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0088</data>
+</edge>
+<edge source="asset:EXTERNAL-06" target="event:inbound:0038" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0038</data>
+</edge>
+<edge source="asset:EXTERNAL-06" target="event:inbound:0042" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0042</data>
+</edge>
+<edge source="event:utm:0076" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0076</data>
+</edge>
+<edge source="event:utm:0076" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0076</data>
+</edge>
+<edge source="event:utm:0077" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0077</data>
+</edge>
+<edge source="event:utm:0077" target="event:inbound:0039" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0077|inbound:0039</data>
+</edge>
+<edge source="asset:EXTERNAL-25" target="event:utm:0077" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0077</data>
+</edge>
+<edge source="asset:EXTERNAL-25" target="event:inbound:0039" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0039</data>
+</edge>
+<edge source="event:utm:0078" target="asset:EXTERNAL-30" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0078</data>
+</edge>
+<edge source="event:utm:0078" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0078</data>
+</edge>
+<edge source="event:utm:0079" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0079</data>
+</edge>
+<edge source="event:utm:0079" target="event:inbound:0040" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0079|inbound:0040</data>
+</edge>
+<edge source="asset:EXTERNAL-32" target="event:utm:0079" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0079</data>
+</edge>
+<edge source="asset:EXTERNAL-32" target="event:inbound:0040" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0040</data>
+</edge>
+<edge source="event:utm:0080" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0080</data>
+</edge>
+<edge source="event:utm:0080" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0080</data>
+</edge>
+<edge source="event:utm:0081" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0081</data>
+</edge>
+<edge source="event:utm:0081" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0081</data>
+</edge>
+<edge source="event:utm:0082" target="asset:EXTERNAL-30" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0082</data>
+</edge>
+<edge source="event:utm:0082" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0082</data>
+</edge>
+<edge source="event:utm:0083" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0083</data>
+</edge>
+<edge source="event:utm:0083" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0083</data>
+</edge>
+<edge source="event:utm:0084" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0084</data>
+</edge>
+<edge source="event:utm:0084" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0084</data>
+</edge>
+<edge source="event:utm:0085" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0085</data>
+</edge>
+<edge source="event:utm:0085" target="dns:DOMAIN-004" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0085</data>
+</edge>
+<edge source="event:utm:0086" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0086</data>
+</edge>
+<edge source="event:utm:0086" target="event:inbound:0041" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0086|inbound:0041</data>
+</edge>
+<edge source="event:utm:0087" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0087</data>
+</edge>
+<edge source="event:utm:0087" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0087</data>
+</edge>
+<edge source="event:utm:0088" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0088</data>
+</edge>
+<edge source="event:utm:0088" target="event:inbound:0042" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0088|inbound:0042</data>
+</edge>
+<edge source="event:utm:0089" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0089</data>
+</edge>
+<edge source="event:utm:0089" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0089</data>
+</edge>
+<edge source="event:utm:0090" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0090</data>
+</edge>
+<edge source="event:utm:0090" target="event:inbound:0043" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0090|inbound:0043</data>
+</edge>
+<edge source="asset:EXTERNAL-26" target="event:utm:0090" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0090</data>
+</edge>
+<edge source="asset:EXTERNAL-26" target="event:inbound:0043" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0043</data>
+</edge>
+<edge source="event:utm:0091" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0091</data>
+</edge>
+<edge source="event:utm:0091" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0091</data>
+</edge>
+<edge source="event:utm:0092" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0092</data>
+</edge>
+<edge source="event:utm:0092" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0092</data>
+</edge>
+<edge source="event:utm:0093" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0093</data>
+</edge>
+<edge source="event:utm:0093" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0093</data>
+</edge>
+<edge source="event:utm:0094" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0094</data>
+</edge>
+<edge source="event:utm:0094" target="event:inbound:0044" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0094|inbound:0044</data>
+</edge>
+<edge source="event:utm:0095" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0095</data>
+</edge>
+<edge source="event:utm:0095" target="event:inbound:0045" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0095|inbound:0045</data>
+</edge>
+<edge source="asset:EXTERNAL-22" target="event:utm:0095" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0095</data>
+</edge>
+<edge source="asset:EXTERNAL-22" target="event:inbound:0045" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0045</data>
+</edge>
+<edge source="event:utm:0096" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0096</data>
+</edge>
+<edge source="event:utm:0096" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0096</data>
+</edge>
+<edge source="event:utm:0097" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0097</data>
+</edge>
+<edge source="event:utm:0097" target="event:inbound:0046" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0097|inbound:0046</data>
+</edge>
+<edge source="asset:EXTERNAL-16" target="event:utm:0097" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0097</data>
+</edge>
+<edge source="asset:EXTERNAL-16" target="event:inbound:0046" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0046</data>
+</edge>
+<edge source="event:utm:0098" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0098</data>
+</edge>
+<edge source="event:utm:0098" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0098</data>
+</edge>
+<edge source="event:utm:0099" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0099</data>
+</edge>
+<edge source="event:utm:0099" target="event:inbound:0047" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0099|inbound:0047</data>
+</edge>
+<edge source="asset:EXTERNAL-11" target="event:utm:0099" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0099</data>
+</edge>
+<edge source="asset:EXTERNAL-11" target="event:inbound:0047" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0047</data>
+</edge>
+<edge source="event:utm:0100" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0100</data>
+</edge>
+<edge source="event:utm:0100" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0100</data>
+</edge>
+<edge source="event:utm:0101" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0101</data>
+</edge>
+<edge source="event:utm:0101" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0101</data>
+</edge>
+<edge source="event:utm:0102" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0102</data>
+</edge>
+<edge source="event:utm:0102" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0102</data>
+</edge>
+<edge source="event:utm:0103" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0103</data>
+</edge>
+<edge source="event:utm:0103" target="event:inbound:0048" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0103|inbound:0048</data>
+</edge>
+<edge source="event:utm:0104" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0104</data>
+</edge>
+<edge source="event:utm:0104" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0104</data>
+</edge>
+<edge source="event:utm:0105" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0105</data>
+</edge>
+<edge source="event:utm:0105" target="event:inbound:0049" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0105|inbound:0049</data>
+</edge>
+<edge source="event:utm:0106" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0106</data>
+</edge>
+<edge source="event:utm:0106" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0106</data>
+</edge>
+<edge source="event:utm:0107" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0107</data>
+</edge>
+<edge source="event:utm:0107" target="event:inbound:0050" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0107|inbound:0050</data>
+</edge>
+<edge source="asset:EXTERNAL-34" target="event:utm:0107" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0107</data>
+</edge>
+<edge source="asset:EXTERNAL-34" target="event:utm:0108" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0108</data>
+</edge>
+<edge source="asset:EXTERNAL-34" target="event:inbound:0050" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0050</data>
+</edge>
+<edge source="asset:EXTERNAL-34" target="event:inbound:0051" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0051</data>
+</edge>
+<edge source="event:utm:0108" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0108</data>
+</edge>
+<edge source="event:utm:0108" target="event:inbound:0051" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0108|inbound:0051</data>
+</edge>
+<edge source="event:utm:0109" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0109</data>
+</edge>
+<edge source="event:utm:0109" target="event:inbound:0052" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0109|inbound:0052</data>
+</edge>
+<edge source="asset:EXTERNAL-39" target="event:utm:0109" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0109</data>
+</edge>
+<edge source="asset:EXTERNAL-39" target="event:utm:0110" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0110</data>
+</edge>
+<edge source="asset:EXTERNAL-39" target="event:inbound:0052" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0052</data>
+</edge>
+<edge source="asset:EXTERNAL-39" target="event:inbound:0053" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0053</data>
+</edge>
+<edge source="event:utm:0110" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0110</data>
+</edge>
+<edge source="event:utm:0110" target="event:inbound:0053" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0110|inbound:0053</data>
+</edge>
+<edge source="event:utm:0111" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0111</data>
+</edge>
+<edge source="event:utm:0111" target="event:inbound:0054" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0111|inbound:0054</data>
+</edge>
+<edge source="asset:EXTERNAL-37" target="event:utm:0111" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0111</data>
+</edge>
+<edge source="asset:EXTERNAL-37" target="event:utm:0112" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0112</data>
+</edge>
+<edge source="asset:EXTERNAL-37" target="event:inbound:0054" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0054</data>
+</edge>
+<edge source="asset:EXTERNAL-37" target="event:inbound:0055" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0055</data>
+</edge>
+<edge source="event:utm:0112" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0112</data>
+</edge>
+<edge source="event:utm:0112" target="event:inbound:0055" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0112|inbound:0055</data>
+</edge>
+<edge source="event:utm:0113" target="asset:EXTERNAL-29" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0113</data>
+</edge>
+<edge source="event:utm:0113" target="dns:DOMAIN-001" id="0">
+  <data key="d7">recorded_dns_name</data>
+  <data key="d8">utm:0113</data>
+</edge>
+<edge source="event:utm:0114" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0114</data>
+</edge>
+<edge source="event:utm:0114" target="event:inbound:0056" id="0">
+  <data key="d7">validated_session_association</data>
+  <data key="d9">device/vdom/session + src/port/protocol/policy + NAT target/port + lifetime</data>
+  <data key="d10">corroborated_block</data>
+  <data key="d8">utm:0114|inbound:0056</data>
+</edge>
+<edge source="asset:EXTERNAL-38" target="event:utm:0114" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0114</data>
+</edge>
+<edge source="asset:EXTERNAL-38" target="event:utm:0115" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">utm:0115</data>
+</edge>
+<edge source="asset:EXTERNAL-38" target="event:inbound:0056" id="0">
+  <data key="d7">recorded_source</data>
+  <data key="d8">inbound:0056</data>
+</edge>
+<edge source="event:utm:0115" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">utm:0115</data>
+</edge>
+<edge source="event:inbound:0001" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0001</data>
+</edge>
+<edge source="event:inbound:0001" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0001</data>
+</edge>
+<edge source="event:inbound:0002" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0002</data>
+</edge>
+<edge source="event:inbound:0002" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0002</data>
+</edge>
+<edge source="event:inbound:0003" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0003</data>
+</edge>
+<edge source="event:inbound:0003" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0003</data>
+</edge>
+<edge source="event:inbound:0004" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0004</data>
+</edge>
+<edge source="event:inbound:0004" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0004</data>
+</edge>
+<edge source="event:inbound:0005" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0005</data>
+</edge>
+<edge source="event:inbound:0005" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0005</data>
+</edge>
+<edge source="event:inbound:0006" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0006</data>
+</edge>
+<edge source="event:inbound:0006" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0006</data>
+</edge>
+<edge source="event:inbound:0007" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0007</data>
+</edge>
+<edge source="event:inbound:0007" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0007</data>
+</edge>
+<edge source="event:inbound:0008" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0008</data>
+</edge>
+<edge source="event:inbound:0008" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0008</data>
+</edge>
+<edge source="event:inbound:0009" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0009</data>
+</edge>
+<edge source="event:inbound:0009" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0009</data>
+</edge>
+<edge source="event:inbound:0010" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0010</data>
+</edge>
+<edge source="event:inbound:0010" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0010</data>
+</edge>
+<edge source="event:inbound:0011" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0011</data>
+</edge>
+<edge source="event:inbound:0011" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0011</data>
+</edge>
+<edge source="event:inbound:0012" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0012</data>
+</edge>
+<edge source="event:inbound:0012" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0012</data>
+</edge>
+<edge source="event:inbound:0013" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0013</data>
+</edge>
+<edge source="event:inbound:0013" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0013</data>
+</edge>
+<edge source="event:inbound:0014" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0014</data>
+</edge>
+<edge source="event:inbound:0014" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0014</data>
+</edge>
+<edge source="event:inbound:0015" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0015</data>
+</edge>
+<edge source="event:inbound:0015" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0015</data>
+</edge>
+<edge source="event:inbound:0016" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0016</data>
+</edge>
+<edge source="event:inbound:0016" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0016</data>
+</edge>
+<edge source="event:inbound:0017" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0017</data>
+</edge>
+<edge source="event:inbound:0017" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0017</data>
+</edge>
+<edge source="event:inbound:0018" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0018</data>
+</edge>
+<edge source="event:inbound:0018" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0018</data>
+</edge>
+<edge source="event:inbound:0019" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0019</data>
+</edge>
+<edge source="event:inbound:0019" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0019</data>
+</edge>
+<edge source="event:inbound:0020" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0020</data>
+</edge>
+<edge source="event:inbound:0020" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0020</data>
+</edge>
+<edge source="event:inbound:0021" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0021</data>
+</edge>
+<edge source="event:inbound:0021" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0021</data>
+</edge>
+<edge source="event:inbound:0022" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0022</data>
+</edge>
+<edge source="event:inbound:0022" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0022</data>
+</edge>
+<edge source="event:inbound:0023" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0023</data>
+</edge>
+<edge source="event:inbound:0023" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0023</data>
+</edge>
+<edge source="event:inbound:0024" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0024</data>
+</edge>
+<edge source="event:inbound:0024" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0024</data>
+</edge>
+<edge source="event:inbound:0025" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0025</data>
+</edge>
+<edge source="event:inbound:0025" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0025</data>
+</edge>
+<edge source="event:inbound:0026" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0026</data>
+</edge>
+<edge source="event:inbound:0026" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0026</data>
+</edge>
+<edge source="event:inbound:0027" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0027</data>
+</edge>
+<edge source="event:inbound:0027" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0027</data>
+</edge>
+<edge source="event:inbound:0028" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0028</data>
+</edge>
+<edge source="event:inbound:0028" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0028</data>
+</edge>
+<edge source="event:inbound:0029" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0029</data>
+</edge>
+<edge source="event:inbound:0029" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0029</data>
+</edge>
+<edge source="event:inbound:0030" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0030</data>
+</edge>
+<edge source="event:inbound:0030" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0030</data>
+</edge>
+<edge source="event:inbound:0031" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0031</data>
+</edge>
+<edge source="event:inbound:0031" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0031</data>
+</edge>
+<edge source="event:inbound:0032" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0032</data>
+</edge>
+<edge source="event:inbound:0032" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0032</data>
+</edge>
+<edge source="event:inbound:0033" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0033</data>
+</edge>
+<edge source="event:inbound:0033" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0033</data>
+</edge>
+<edge source="event:inbound:0034" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0034</data>
+</edge>
+<edge source="event:inbound:0034" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0034</data>
+</edge>
+<edge source="event:inbound:0035" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0035</data>
+</edge>
+<edge source="event:inbound:0035" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0035</data>
+</edge>
+<edge source="event:inbound:0036" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0036</data>
+</edge>
+<edge source="event:inbound:0036" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0036</data>
+</edge>
+<edge source="event:inbound:0037" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0037</data>
+</edge>
+<edge source="event:inbound:0037" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0037</data>
+</edge>
+<edge source="event:inbound:0038" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0038</data>
+</edge>
+<edge source="event:inbound:0038" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0038</data>
+</edge>
+<edge source="event:inbound:0039" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0039</data>
+</edge>
+<edge source="event:inbound:0039" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0039</data>
+</edge>
+<edge source="event:inbound:0040" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0040</data>
+</edge>
+<edge source="event:inbound:0040" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0040</data>
+</edge>
+<edge source="event:inbound:0041" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0041</data>
+</edge>
+<edge source="event:inbound:0041" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0041</data>
+</edge>
+<edge source="event:inbound:0042" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0042</data>
+</edge>
+<edge source="event:inbound:0042" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0042</data>
+</edge>
+<edge source="event:inbound:0043" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0043</data>
+</edge>
+<edge source="event:inbound:0043" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0043</data>
+</edge>
+<edge source="event:inbound:0044" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0044</data>
+</edge>
+<edge source="event:inbound:0044" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0044</data>
+</edge>
+<edge source="event:inbound:0045" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0045</data>
+</edge>
+<edge source="event:inbound:0045" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0045</data>
+</edge>
+<edge source="event:inbound:0046" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0046</data>
+</edge>
+<edge source="event:inbound:0046" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0046</data>
+</edge>
+<edge source="event:inbound:0047" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0047</data>
+</edge>
+<edge source="event:inbound:0047" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0047</data>
+</edge>
+<edge source="event:inbound:0048" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0048</data>
+</edge>
+<edge source="event:inbound:0048" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0048</data>
+</edge>
+<edge source="event:inbound:0049" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0049</data>
+</edge>
+<edge source="event:inbound:0049" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0049</data>
+</edge>
+<edge source="event:inbound:0050" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0050</data>
+</edge>
+<edge source="event:inbound:0050" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0050</data>
+</edge>
+<edge source="event:inbound:0051" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0051</data>
+</edge>
+<edge source="event:inbound:0051" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0051</data>
+</edge>
+<edge source="event:inbound:0052" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0052</data>
+</edge>
+<edge source="event:inbound:0052" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0052</data>
+</edge>
+<edge source="event:inbound:0053" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0053</data>
+</edge>
+<edge source="event:inbound:0053" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0053</data>
+</edge>
+<edge source="event:inbound:0054" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0054</data>
+</edge>
+<edge source="event:inbound:0054" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0054</data>
+</edge>
+<edge source="event:inbound:0055" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0055</data>
+</edge>
+<edge source="event:inbound:0055" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0055</data>
+</edge>
+<edge source="event:inbound:0056" target="asset:VIP-01" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">inbound:0056</data>
+</edge>
+<edge source="event:inbound:0056" target="asset:DMZ-WEB-01" id="0">
+  <data key="d7">recorded_translated_destination</data>
+  <data key="d8">inbound:0056</data>
+</edge>
+<edge source="event:outbound:0001" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0001</data>
+</edge>
+<edge source="event:outbound:0002" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0002</data>
+</edge>
+<edge source="event:outbound:0003" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0003</data>
+</edge>
+<edge source="event:outbound:0004" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0004</data>
+</edge>
+<edge source="event:outbound:0005" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0005</data>
+</edge>
+<edge source="event:outbound:0006" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0006</data>
+</edge>
+<edge source="event:outbound:0007" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0007</data>
+</edge>
+<edge source="event:outbound:0008" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0008</data>
+</edge>
+<edge source="event:outbound:0009" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0009</data>
+</edge>
+<edge source="event:outbound:0010" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0010</data>
+</edge>
+<edge source="event:outbound:0011" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0011</data>
+</edge>
+<edge source="event:outbound:0012" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0012</data>
+</edge>
+<edge source="event:outbound:0013" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0013</data>
+</edge>
+<edge source="event:outbound:0014" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0014</data>
+</edge>
+<edge source="event:outbound:0015" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0015</data>
+</edge>
+<edge source="event:outbound:0016" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0016</data>
+</edge>
+<edge source="event:outbound:0017" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0017</data>
+</edge>
+<edge source="event:outbound:0018" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0018</data>
+</edge>
+<edge source="event:outbound:0019" target="asset:LAN-02" id="0">
+  <data key="d7">recorded_destination</data>
+  <data key="d8">outbound:0019</data>
+</edge>
+</graph></graphml>

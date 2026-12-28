@@ -1,0 +1,9 @@
+timestamp,src_ip,dest_ip,dest_port,protocol,action,attack_type,severity
+2026-12-15T15:20:01+01:00,203.0.113.25,10.0.20.100,443,TCP,allowed,XSS,high
+2026-12-15T15:20:15+01:00,203.0.113.25,10.0.20.100,443,TCP,blocked,XSS,high
+2026-12-15T15:21:02+01:00,203.0.113.25,10.0.20.101,80,TCP,allowed,SQLi,high
+2026-12-15T15:21:32+01:00,203.0.113.25,10.0.20.102,22,TCP,blocked,Brute Force,medium
+2026-12-15T15:22:05+01:00,203.0.113.25,10.0.20.102,443,TCP,allowed,XSS,high
+2026-12-15T15:22:12+01:00,10.0.20.50,10.0.20.100,443,TCP,allowed,Normal,low
+2026-12-15T15:23:15+01:00,198.51.100.40,10.0.20.101,443,TCP,blocked,SQLi,high
+2026-12-15T15:24:20+01:00,10.0.20.60,10.0.20.102,443,TCP,allowed,Normal,low

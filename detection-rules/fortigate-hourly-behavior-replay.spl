@@ -1,0 +1,14 @@
+index=fortinet sourcetype=fortigate_traffic
+| rex field=_raw "\bsrcip=\"?(?<ml_src>[^\s\"]+)"
+| rex field=_raw "\bdstip=\"?(?<ml_dst>[^\s\"]+)"
+| rex field=_raw "\bdstport=\"?(?<ml_port>\d+)"
+| rex field=_raw "\baction=\"?(?<ml_action>[^\s\"]+)"
+| rex field=_raw "\bsrcintfrole=\"?(?<ml_role>[^\s\"]+)"
+| rex field=_raw "\butmaction=\"?(?<ml_utm>[^\s\"]+)"
+| rex field=_raw "\bsentbyte=\"?(?<ml_sent>\d+)"
+| rex field=_raw "\brcvdbyte=\"?(?<ml_received>\d+)"
+| where ml_role IN ("lan","dmz") AND ml_action IN ("close","client-rst","server-rst","timeout","deny")
+| bin _time span=1h
+| stats count as total_events dc(ml_dst) as distinct_destinations dc(ml_port) as distinct_ports count(eval(ml_action="deny" OR ml_utm="block")) as denied_events sum(ml_sent) as sent_bytes sum(ml_received) as received_bytes by _time ml_src
+| rename ml_src as entity
+| sort 0 _time

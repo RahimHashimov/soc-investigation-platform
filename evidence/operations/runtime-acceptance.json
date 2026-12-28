@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "checks": {
+    "api_worker_restart_persistence_and_new_work": true,
+    "authentication_and_validation": true,
+    "completed_queue_gauge": true,
+    "concurrent_submission_and_deduplication": true,
+    "gunicorn_http_readiness": true,
+    "metrics_token_and_queued_gauge": true,
+    "separate_worker_and_persisted_evidence": true
+  },
+  "counts": {
+    "initial_cases_retrieved": 12,
+    "initial_duplicates": 4,
+    "initial_requests": 16,
+    "initial_unique_jobs": 12,
+    "jobs_completed_after_restart": 1
+  },
+  "limitations": "Controlled replay fixtures; no live Splunk, container runtime, Prometheus scrape, Grafana runtime or production capacity claim.",
+  "scope": "local Linux actual Gunicorn HTTP + separate worker; replay backend",
+  "versions": {
+    "flask": "3.1.3",
+    "gunicorn": "27.0.1",
+    "python": "3.12.16"
+  }
+}

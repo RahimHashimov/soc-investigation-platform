@@ -1,0 +1,7 @@
+index=windows (EventCode=4688 OR EventID=4688) earliest=-5m@m latest=@m
+| eval process_id=coalesce(NewProcessId,New_Process_ID,process_id), image=coalesce(NewProcessName,New_Process_Name,image), integrity=coalesce(MandatoryLabel,integrity)
+| where integrity IN ("S-1-16-12288","S-1-16-16384")
+| where match(lower(image),"(?i)[/\\\\]users[/\\\\].*[/\\\\](appdata|downloads)[/\\\\]")
+| where isnotnull(process_id)
+| eval investigation_type="endpoint"
+| table _time investigation_type host process_id image integrity

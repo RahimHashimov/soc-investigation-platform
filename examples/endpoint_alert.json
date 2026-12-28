@@ -1,0 +1,1 @@
+{"sid":"regression-endpoint-001","search_name":"Privileged process context review","result":{"investigation_type":"endpoint","_time":"2026-12-23T23:07:59+01:00","host":"endpoint-01","process_id":"0x2b88"}}

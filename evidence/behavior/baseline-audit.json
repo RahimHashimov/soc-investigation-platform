@@ -1,0 +1,36 @@
+{
+  "aggregate": {
+    "denied_events": 31612,
+    "entity_hours_with_denials": 186,
+    "received_bytes": 764192307,
+    "sent_bytes": 140538686,
+    "total_events": 68333
+  },
+  "data": {
+    "duplicate_entity_hours": 0,
+    "entities": 23,
+    "entities_observed_every_hour": 16,
+    "entities_observed_once": 1,
+    "independent_labels_supplied": false,
+    "missing_values": 0,
+    "observed_hour_bins": 25,
+    "rows": 425,
+    "span_hours": 24.0
+  },
+  "interpretation": "Coverage and schema audit only. Aggregate counts are reported traffic records and counters, not deduplicated sessions or independent attack labels.",
+  "model_trained": false,
+  "readiness": {
+    "checks": {
+      "minimum_duration": false,
+      "minimum_observed_hours": false,
+      "minimum_rows": true
+    },
+    "eligible_for_evaluation": false,
+    "minimum_elapsed_days": 6.95,
+    "minimum_observed_hour_bins": 72,
+    "minimum_rows": 200,
+    "partitions": null
+  },
+  "schema_version": 1,
+  "source_sha256": "eb4cba9364f2521f121de55fb613d98b6725ba87fcf0850f13b5c6800ffe190e"
+}

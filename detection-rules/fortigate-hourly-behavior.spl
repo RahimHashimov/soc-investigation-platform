@@ -1,0 +1,16 @@
+index=fortinet sourcetype=fortigate_traffic
+| rex field=_raw "\bsubtype=\"?(?<fg_subtype>[^\s\"]+)"
+| rex field=_raw "\bsrcip=\"?(?<fg_srcip>[^\s\"]+)"
+| rex field=_raw "\bdstip=\"?(?<fg_dstip>[^\s\"]+)"
+| rex field=_raw "\bdstport=\"?(?<fg_dstport>[^\s\"]+)"
+| rex field=_raw "\bsrcintfrole=\"?(?<fg_srcintfrole>[^\s\"]+)"
+| rex field=_raw "\baction=\"?(?<fg_action>[^\s\"]+)"
+| rex field=_raw "\butmaction=\"?(?<fg_utmaction>[^\s\"]+)"
+| rex field=_raw "\bsentbyte=\"?(?<fg_sentbyte>[^\s\"]+)"
+| rex field=_raw "\brcvdbyte=\"?(?<fg_rcvdbyte>[^\s\"]+)"
+| where fg_subtype="forward" AND fg_srcintfrole IN ("lan","dmz") AND fg_action IN ("close","client-rst","server-rst","timeout","deny")
+| where isnotnull(fg_srcip) AND isnotnull(fg_dstip) AND isnotnull(fg_dstport) AND isnotnull(fg_sentbyte) AND isnotnull(fg_rcvdbyte)
+| bin _time span=1h
+| stats count as total_events dc(fg_dstip) as distinct_destinations dc(fg_dstport) as distinct_ports count(eval(fg_action="deny" OR fg_utmaction="block")) as denied_events sum(fg_sentbyte) as sent_bytes sum(fg_rcvdbyte) as received_bytes by _time fg_srcip
+| rename fg_srcip as entity
+| sort 0 _time

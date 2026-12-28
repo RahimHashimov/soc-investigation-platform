@@ -1,0 +1,7 @@
+index=malware_research sourcetype="soc:sysmon:archive" EventCode=22
+| where isnotnull(ProcessGuid) AND match(QueryName,"(?i)^[a-z0-9][a-z0-9.-]*[.][a-z]{2,63}[.]?$")
+| eval query=lower(QueryName)
+| sort 0 _time
+| streamstats time_window=120s dc(query) as unique_domains count as queries by Computer ProcessGuid
+| where unique_domains>=5
+| stats max(unique_domains) as peak_distinct_domains max(queries) as peak_queries values(Image) as images min(_time) as first_threshold_hit max(_time) as last_threshold_hit by Computer ProcessGuid

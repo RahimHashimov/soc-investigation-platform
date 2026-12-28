@@ -1,0 +1,48 @@
+{
+  "accounting": {
+    "application_unknown_rows": 5,
+    "application_unscanned_rows": 5,
+    "association_limitation": "Lifecycle export lacks device, vdom and endpoint fields; grouping is within the operator-scoped destination query. Earlier and terminal counters are consistent with cumulative snapshots, not independent transfers.",
+    "broader_received_bytes": 2058458391,
+    "broader_records": 93,
+    "differing_destinations": 1,
+    "fqdn_unknown_rows": 5,
+    "matched_earlier_snapshots": 4,
+    "pivot_received_bytes": 1742659988,
+    "pivot_records": 89,
+    "scope_reconciled": true,
+    "target_additional_accept_records": 4,
+    "target_additional_received_bytes": 315798403,
+    "target_terminal_received_bytes": 316258201,
+    "target_terminal_records": 5,
+    "target_unique_session_ids": 5,
+    "top_five_destinations": 5
+  },
+  "disposition": "unreviewed_independent_evidence_required",
+  "scope": "bounded candidate accounting and SSL session review",
+  "source_sha256": {
+    "application": "293ac72bc08cd5519690f638cc5613bfe37ae6afeef60aa1241932c19d297c98",
+    "lifecycle": "5582f9e10de099adca214633089316f6bec1c3b5b5af0c8058e494566dc2d055",
+    "paired": "947d59526ef790718596664a44b4d5f99b12f070e52020803947ba8a6936b7cd",
+    "pivot": "c42f73b1c7922dcedd069feb66c08b8b53a06fd7915b2efa73bcbad0e80036ee",
+    "ssl": "e55558286834a0a634d8e21ccaa27171564940c1bf2f5d22e05eb93face0d6e1"
+  },
+  "ssl_review": {
+    "candidate_received_fraction": 9.935958019157947e-06,
+    "delay_seconds": {
+      "max": 9.0,
+      "min": 6.0
+    },
+    "destination_count": 2,
+    "interpretation": "Vendor-documented hostname context is not endpoint process or certificate validation. SSL records and traffic are from the same firewall source.",
+    "matched_sessions": 6,
+    "ssl_action": "info",
+    "ssl_records": 6,
+    "traffic_received_bytes": 19068,
+    "traffic_sent_bytes": 348989,
+    "traffic_utm_outcomes": {
+      "allow": 6
+    },
+    "vendor_documented_hostname_matches": 6
+  }
+}

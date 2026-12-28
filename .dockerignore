@@ -1,0 +1,15 @@
+.git
+.env
+.env.*
+private/
+private-logs/
+raw-exports/
+data/
+*.sqlite*
+*.zip
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+179*.csv
