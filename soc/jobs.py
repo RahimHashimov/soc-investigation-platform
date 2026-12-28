@@ -7,6 +7,7 @@ One SQLite file shared by local API and workers. A stalled worker can be retried
 execution is at-least-once, snapshots are first-write, lease tokens fence updates.
 """
 import hashlib,json,sqlite3,time,uuid
+from contextlib import closing
 from pathlib import Path
 from soc.models import Alert
 from soc.fortigate.live import plan_campaign
@@ -18,7 +19,7 @@ class QueueFull(RuntimeError):pass
 class JobStore:
     def __init__(self,path,clock=time.time,max_pending=200,max_attempts=3,lease_seconds=300):
         self.path=Path(path);self.path.parent.mkdir(parents=True,exist_ok=True);self.clock=clock;self.max_pending=max_pending;self.max_attempts=max_attempts;self.lease_seconds=lease_seconds
-        with self.connect() as db:
+        with closing(self.connect()) as db, db:
             db.execute('PRAGMA journal_mode=WAL')
             db.execute('''CREATE TABLE IF NOT EXISTS jobs (id TEXT PRIMARY KEY, kind TEXT NOT NULL, payload TEXT NOT NULL, state TEXT NOT NULL, created REAL NOT NULL, updated REAL NOT NULL, available REAL NOT NULL, attempts INTEGER NOT NULL, lease_until REAL, lease_token TEXT, case_id TEXT, error TEXT)''')
             db.execute('CREATE INDEX IF NOT EXISTS job_claim ON jobs(state,available,created)')
@@ -43,7 +44,7 @@ class JobStore:
 
     def submit(self,kind,payload):
         identity,canonical=self.validate(kind,payload);jid=hashlib.sha256((kind+':'+identity).encode()).hexdigest()[:24];now=self.clock()
-        with self.connect() as db:
+        with closing(self.connect()) as db, db:
             db.execute('BEGIN IMMEDIATE');existing=db.execute('SELECT id FROM jobs WHERE id=?',(jid,)).fetchone()
             if not existing:
                 count=db.execute("SELECT COUNT(*) FROM jobs WHERE state IN ('queued','running')").fetchone()[0]
@@ -52,13 +53,13 @@ class JobStore:
         return self.get(jid),not bool(existing)
 
     def get(self,jid):
-        with self.connect() as db:
+        with closing(self.connect()) as db, db:
             row=db.execute('SELECT id,kind,state,created,updated,attempts,case_id,error FROM jobs WHERE id=?',(jid,)).fetchone()
         return dict(row) if row else None
 
     def claim(self):
         now=self.clock();token=uuid.uuid4().hex
-        with self.connect() as db:
+        with closing(self.connect()) as db, db:
             db.execute('BEGIN IMMEDIATE')
             db.execute("UPDATE jobs SET state='failed',error='retry limit exhausted',updated=?,lease_token=NULL,lease_until=NULL WHERE state='running' AND lease_until<=? AND attempts>=?",(now,now,self.max_attempts))
             row=db.execute("SELECT * FROM jobs WHERE attempts<? AND ((state='queued' AND available<=?) OR (state='running' AND lease_until<=?)) ORDER BY created,id LIMIT 1",(self.max_attempts,now,now)).fetchone()
@@ -69,10 +70,10 @@ class JobStore:
     def finish(self,job,case_id=None,retry=False,error=None):
         now=self.clock();state='succeeded' if case_id else 'queued' if retry and job['attempts']<self.max_attempts else 'failed'
         available=now+min(60,2**job['attempts']) if state=='queued' else now
-        with self.connect() as db:
+        with closing(self.connect()) as db, db:
             n=db.execute("UPDATE jobs SET state=?,case_id=?,error=?,updated=?,available=?,lease_until=NULL,lease_token=NULL WHERE id=? AND state='running' AND lease_token=? AND lease_until>?",(state,case_id,error,now,available,job['id'],job['token'],now)).rowcount
         return n==1
 
     def counts(self):
-        with self.connect() as db:rows=db.execute('SELECT state, COUNT(*) AS n FROM jobs GROUP BY state').fetchall()
+        with closing(self.connect()) as db, db:rows=db.execute('SELECT state, COUNT(*) AS n FROM jobs GROUP BY state').fetchall()
         return {state:next((r['n'] for r in rows if r['state']==state),0) for state in ('queued','running','succeeded','failed')}

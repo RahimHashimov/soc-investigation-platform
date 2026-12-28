@@ -1,5 +1,6 @@
 """Append-only analyst ticket entries, separate from the original evidence snapshot."""
 from datetime import datetime, timezone
+from contextlib import closing
 from pathlib import Path
 import json
 import sqlite3
@@ -12,7 +13,7 @@ class TicketJournal:
     def __init__(self, path):
         self.path = Path(path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             db.execute("""CREATE TABLE IF NOT EXISTS ticket_entries
                 (id INTEGER PRIMARY KEY AUTOINCREMENT, case_id TEXT NOT NULL, recorded_at TEXT NOT NULL,
                  entry TEXT NOT NULL)""")
@@ -35,7 +36,7 @@ class TicketJournal:
             entry["severity"] = body["severity"]
         # A local shared API credential identifies a role, not an individual analyst.
         when = datetime.now(timezone.utc).isoformat()
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             new = db.execute("INSERT INTO ticket_entries(case_id,recorded_at,entry) VALUES (?,?,?)",
                              (case_id, when, json.dumps(entry))).lastrowid
         return {"id": new, "case_id": case_id, "recorded_at": when, **entry}
@@ -44,7 +45,7 @@ class TicketJournal:
         current = dict(case["ticket"])
         if type(after) is not int or after < 0:
             raise ValueError("Invalid ticket cursor")
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             for field, column in (("status", "status"), ("severity", "severity_recommendation")):
                 # SQLite JSON is built into supported modern SQLite; fixed paths only.
                 row = db.execute("SELECT entry FROM ticket_entries WHERE case_id=? AND json_type(entry,?) IS NOT NULL ORDER BY id DESC LIMIT 1",

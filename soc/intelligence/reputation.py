@@ -5,6 +5,7 @@
 from datetime import datetime, timezone
 from ipaddress import ip_address
 from urllib.parse import quote
+from contextlib import closing
 from pathlib import Path
 import hashlib
 import json
@@ -67,7 +68,7 @@ class ReputationClient:
         self.http = http or requests
         self.ttl = ttl
         self.clock = clock
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             db.execute("CREATE TABLE IF NOT EXISTS reputation (key TEXT PRIMARY KEY, expires REAL NOT NULL, result TEXT NOT NULL)")
 
     def lookup(self, indicator, provider, *, consent=False, enabled=False, indicator_type="ip"):
@@ -83,7 +84,7 @@ class ReputationClient:
                 "indicator_sha256": hashlib.sha256(addr.encode()).hexdigest()}
         if not (enabled is True and consent is True):
             return base | {"status": "disabled", "reason": "External indicator disclosure requires explicit opt-in and authorization"}
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             row = db.execute("SELECT result FROM reputation WHERE key=? AND expires>?", (key, self.clock())).fetchone()
         if row:
             return base | json.loads(row[0]) | {"cached": True}
@@ -126,6 +127,6 @@ class ReputationClient:
         result = base | {
             "status": "observed", "retrieved_at": retrieved, "findings": findings, "cached": False,
             "interpretation": "current provider observations; not proof of compromise or historical verdict"}
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             db.execute("INSERT OR REPLACE INTO reputation VALUES (?,?,?)", (key, self.clock() + self.ttl, json.dumps(result)))
         return result
