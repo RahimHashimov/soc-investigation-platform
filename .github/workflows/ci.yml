@@ -1,25 +1,57 @@
+
 name: Investigation regression tests
+
 on:
   push:
   pull_request:
+
 permissions:
   contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
+
     strategy:
+      fail-fast: false
       matrix:
         python-version: ['3.11', '3.12']
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Configure Python
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python-version }}
-      - run: python -m pip install -r requirements-dev.txt
-      - run: python -m pytest -q
-      - run: python -m tools.replay_cases --out data/replay
-      - run: diff -u tests/expected/network_case.json data/replay/network_case.json && diff -u tests/expected/endpoint_case.json data/replay/endpoint_case.json
-      - run: python -m tools.fortigate_campaign --normalized evidence/fortigate/normalized.json --out data/fortigate
-      - run: diff -u evidence/fortigate/campaign.json data/fortigate/campaign.json && diff -u evidence/fortigate/timeline.csv data/fortigate/timeline.csv
-      - run: python -m tools.investigation_graph --normalized evidence/fortigate/normalized.json --out data/graph
-      - run: diff -u evidence/graph/graph_summary.json data/graph/graph_summary.json && diff -u evidence/graph/graph.json data/graph/graph.json
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Execute regression tests
+        run: python -m pytest -v --tb=short
+
+      - name: Replay investigation cases
+        run: python -m tools.replay_cases --out data/replay
+
+      - name: Validate network and endpoint investigations
+        run: |
+          diff -u tests/expected/network_case.json data/replay/network_case.json
+          diff -u tests/expected/endpoint_case.json data/replay/endpoint_case.json
+
+      - name: Reproduce FortiGate campaign analysis
+        run: python -m tools.fortigate_campaign --normalized evidence/fortigate/normalized.json --out data/fortigate
+
+      - name: Validate FortiGate campaign evidence
+        run: |
+          diff -u evidence/fortigate/campaign.json data/fortigate/campaign.json
+          diff -u evidence/fortigate/timeline.csv data/fortigate/timeline.csv
+
+      - name: Generate investigation graph
+        run: python -m tools.investigation_graph --normalized evidence/fortigate/normalized.json --out data/graph
+
+      - name: Validate investigation graph
+        run: |
+          diff -u evidence/graph/graph_summary.json data/graph/graph_summary.json
+          diff -u evidence/graph/graph.json data/graph/graph.json
