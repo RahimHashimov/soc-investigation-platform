@@ -23,20 +23,16 @@ I started with network and endpoint alert investigations and gradually added For
 
 ```mermaid
 flowchart TD
-    A["190 normalized FortiGate records"] --> B["57 IPS detections"]
-    A --> C["56 inbound traffic records"]
-    A --> D["19 server-originated records"]
-    A --> E["58 unrelated DNS records"]
-    B --> F["Match sessions and validate DNAT, policy and timing"]
-    C --> F
-    F --> G["56 corroborated blocks (98.25% matched)"]
-    F --> H["1 unmatched IPS event"]
-    D --> I["9 sessions; no WAN rows observed"]
-    E --> J["Excluded from campaign context"]
-    G --> K["Host compromise not established"]
-    H --> K
-    I --> K
+    A["190 log records"] --> B["57 IPS events"]
+    A --> C["56 traffic records"]
+    B --> D["Session matching"]
+    C --> D
+    D --> E["56 matched"]
+    D --> F["1 unmatched"]
+    E --> G["56 blocks corroborated"]
 ```
+
+The remaining records (19 server-originated traffic rows and 58 unrelated DNS rows) are reviewed separately. The match rate is 98.25%; host compromise remains undetermined.
 
 For this investigation, I worked with 190 FortiGate UTM and traffic records exported from Splunk. I wanted to determine whether the IPS detections were associated with blocked sessions and whether there was any relevant outbound activity from the targeted server.
 
@@ -110,23 +106,32 @@ The detections included PowerShell download activity, possible credential dumpin
 
 ## Architecture
 
+**Main investigation flow**
+
 ```mermaid
 flowchart TD
-    A["Analyst / SIEM alert"] --> B["Flask API"]
-    B -->|Direct investigation| C["Investigation engine"]
-    B -->|Background job| D["SQLite job queue / worker"]
-    D --> C
-    C --> E["Splunk REST client"]
-    E <-->|Bounded SPL over HTTPS| F["Splunk SIEM"]
-    C --> G["Case snapshots in SQLite"]
-    C --> H["NetworkX evidence graph"]
-    B -->|Opt-in lookup| I["IOC reputation client"]
-    I <--> J["VirusTotal / AbuseIPDB"]
-    I --> K["Enrichment journal"]
-    B --> L["Analyst ticket journal"]
-    G --> M["Case reports"]
-    H --> N["Graph JSON / GraphML"]
+    A["SIEM alert"] --> B["Flask API"]
+    B -->|Direct| C["Investigation engine"]
+    B -->|Async| D["Job queue"]
+    D --> E["Worker"]
+    E --> C
+    C --> F["Splunk REST API"]
+    C --> G["SQLite case store"]
+    C --> H["Evidence graph"]
 ```
+
+**Analyst review and enrichment**
+
+```mermaid
+flowchart TD
+    A["Analyst"] --> B["Flask API"]
+    B --> C["Ticket journal"]
+    B -->|Opt-in| D["IOC lookup"]
+    D --> E["External providers"]
+    D --> F["Enrichment journal"]
+```
+
+The external providers are VirusTotal and AbuseIPDB. The case store, job queue, enrichment journal and ticket journal use SQLite; the evidence graph uses NetworkX.
 
 The Flask API receives an alert or investigation request. The Splunk connector retrieves events within the requested scope, and the investigation modules normalize and correlate them before generating a case report. The API and worker use SQLite for case storage and background jobs.
 
